@@ -1,14 +1,14 @@
 
 // TYPE: Fixed
 
-package atxj.categories;
+package atxj.categories.C010Ver1_1;
 
 import java.util.Arrays;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
-import atxj.common.CUAPBasedChild;
-import atxj.common.CUAPBasedParent;
+import atxj.common.UapBasedChild;
+import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
@@ -19,18 +19,18 @@ import atxj.utils.bit;
  * 
  */
 
-class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
+public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
     static final private int SIZE = 2;
 
-    byte[] m_asterix_data;
+    protected byte[] m_asterix_data;
 
-    CUAPBasedParent m_parent;
-    int m_frn;
-    boolean m_empty;
+    protected UapBasedParent m_parent;
+    protected int m_frn;
+    protected boolean m_empty;
 
     private void setEmpty() {
-        if (m_empty && m_parent != null)
+        if (!m_empty && m_parent != null)
             m_parent.resetFRN(m_frn);
         m_empty = true;
     }
@@ -98,10 +98,10 @@ class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
         if (empty())
             return 0; // no data available
 
-        output_stream.mark();
+        int marked_position = output_stream.size();
 
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
-            output_stream.rollback();
+            output_stream.rollback(marked_position);
             return -1;
         } else
             return m_asterix_data.length;
@@ -121,11 +121,11 @@ class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
 
         clear();
 
-        input_stream.mark();
+        int marked_position = input_stream.count();
         int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
 
         if (res < m_asterix_data.length) {
-            input_stream.rollback();
+            input_stream.rollback(marked_position);
             return -1;
         } else {
             setFull();
@@ -173,7 +173,7 @@ class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
-    public void setUAPFRN(CUAPBasedParent parent, int frn) {
+    public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
     }
@@ -190,6 +190,7 @@ class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
      */
     public void setSAC(short SAC) {
         bit.setUnsigned(m_asterix_data, SAC, 16, 9);
+        setFull();
     }
 
     /**
@@ -210,6 +211,7 @@ class Ci001_010_DataSourceIdentifier implements CUAPBasedChild {
      */
     public void setSIC(short SIC) {
         bit.setUnsigned(m_asterix_data, SIC, 8, 1);
+        setFull();
     }
 
     /**

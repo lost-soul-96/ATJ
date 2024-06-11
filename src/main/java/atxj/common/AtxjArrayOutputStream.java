@@ -8,8 +8,6 @@ public class AtxjArrayOutputStream {
 
     protected int m_count;
 
-    protected int m_mark;
-
     /**
      * 
      * @param buffer
@@ -18,7 +16,6 @@ public class AtxjArrayOutputStream {
         m_count = size;
         m_byte_array = new byte[m_count];
         m_current_position = 0;
-        m_mark = 0;
     }
 
     /**
@@ -30,25 +27,17 @@ public class AtxjArrayOutputStream {
     }
 
     /**
+     * restore the size of the stream to the position
      */
-    public void mark() {
-        m_mark = m_current_position;
-    }
-
-    /**
-     * restore the size of the stream to the previous marked position
-     * The marked position is cancelled
-     */
-    public void rollback() {
-        m_current_position = m_mark;
-        m_mark = 0;
+    public void rollback(int position) {
+        if (m_current_position > position)
+            m_current_position = position;
     }
 
     /**
      */
     public void reset() {
         m_current_position = 0;
-        m_mark = 0;
     }
 
     /**

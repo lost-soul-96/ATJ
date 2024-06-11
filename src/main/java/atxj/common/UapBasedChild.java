@@ -1,8 +1,6 @@
 package atxj.common;
 
-import atxj.common.CUAPBasedParent;
-
-public interface CUAPBasedChild {
+public interface UapBasedChild {
 
     /**
      * @brief
@@ -11,5 +9,5 @@ public interface CUAPBasedChild {
      * @param frn    position in the UAP for this child
      */
 
-    public void setUAPFRN(CUAPBasedParent parent, int frn);
+    public void setUAPFRN(UapBasedParent parent, int frn);
 }

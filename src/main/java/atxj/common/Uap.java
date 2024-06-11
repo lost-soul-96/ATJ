@@ -3,7 +3,9 @@ package atxj.common;
 import java.io.ByteArrayInputStream;
 import java.util.Arrays;
 
-public class cuap {
+import utils.utils;
+
+public class Uap {
 
     /**
      * @brief Data of the UAP
@@ -28,7 +30,7 @@ public class cuap {
      *                       setPosition
      *                       or read by a getPosition
      */
-    cuap(int number_of_bits) {
+    public Uap(int number_of_bits) {
 
         m_max_number_of_bits = number_of_bits;
 
@@ -64,7 +66,7 @@ public class cuap {
      * @return false : the bits at position_number has not been set (overflow in
      *         position number ?)
      */
-    boolean setPosition(int position_number) {
+    public boolean setPosition(int position_number) {
 
         if (position_number >= m_max_number_of_bits)
             return false;
@@ -118,7 +120,7 @@ public class cuap {
      * @param position_number if position_number > right-most position a failure is
      *                        raised
      */
-    boolean resetPosition(int position_number) {
+    public boolean resetPosition(int position_number) {
         if (position_number >= m_max_number_of_bits)
             return false;
 
@@ -169,7 +171,7 @@ public class cuap {
      *         Position: 0 15
      * @return 0/1 : the bits at position_number is returned
      */
-    int getPosition(int position_number) {
+    public int getPosition(int position_number) {
         if (position_number >= m_max_number_of_bits)
             return 0;
 
@@ -185,14 +187,12 @@ public class cuap {
      *
      * @return std::string
      */
-    // std::string to_string()
-    // {
-    // std::string result;
+    public String to_string() {
 
-    // result = charVector2BitString( m_uap, m_length );
+        String result = utils.byteVector2BitString(m_uap, m_length);
 
-    // return result;
-    // }
+        return result;
+    }
 
     // std::string to_hex_string() const
     // {
@@ -207,7 +207,7 @@ public class cuap {
      * @brief Reset the object but not the number of bits give in the constructor
      *
      */
-    void clear() {
+    public void clear() {
         m_length = 0;
         Arrays.fill(m_uap, (byte) 0);
     }
@@ -218,7 +218,7 @@ public class cuap {
      * @return -1: overflow. string has not been changed
      * @return n : n octetst added
      */
-    int serialize(AtxjArrayOutputStream output) {
+    public int serialize(AtxjArrayOutputStream output) {
 
         if (m_length > output.available())
             return -1; // overflow
@@ -234,7 +234,7 @@ public class cuap {
      * @return -1: overflow. object not filled out
      * @return n : octets consumed by the the unserialize
      */
-    int unserialize(final ByteArrayInputStream input) {
+    public int unserialize(final ByteArrayInputStream input) {
         this.clear();
 
         input.mark(0);
@@ -263,7 +263,7 @@ public class cuap {
      *         true Empty item (never written)
      *         false
      */
-    boolean empty() {
+    public boolean empty() {
         if (m_length != 0)
             return false;
         else
@@ -275,13 +275,13 @@ public class cuap {
      *
      * @return
      *         0 uap is empty
-     *         n number of octets
+     *         n number of valid octets
      */
-    int size() {
+    public int size() {
         return m_length;
     }
 
-    void setFixedLength(boolean true_false) {
+    public void setFixedLength(boolean true_false) {
         // introduced for field MES in cat 21 2.4 RE record
         m_fixed_length = true_false;
     }

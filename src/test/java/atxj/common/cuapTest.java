@@ -19,7 +19,7 @@ public class cuapTest {
     @Test
     @DisplayName("size of the uap")
     public void checkInitialSize() {
-        cuap uap = new cuap(21);
+        Uap uap = new Uap(21);
         assertTrue(uap.size() == 0);
 
         assertTrue(uap.setPosition(21) == false);
@@ -33,7 +33,7 @@ public class cuapTest {
     @Test
     @DisplayName("set/reset position")
     public void setResetPosition() {
-        cuap uap = new cuap(21);
+        Uap uap = new Uap(21);
 
         assertTrue(uap.setPosition(20) == true);
         assertTrue(uap.size() == 3);
@@ -73,7 +73,7 @@ public class cuapTest {
     @Test
     @DisplayName("get position")
     public void getPosition() {
-        cuap uap = new cuap(21);
+        Uap uap = new Uap(21);
 
         assertTrue(uap.setPosition(20) == true);
         assertTrue(uap.getPosition(20) == 1);
@@ -84,7 +84,7 @@ public class cuapTest {
     @Test
     @DisplayName("clear/empty")
     public void clear() {
-        cuap uap = new cuap(21);
+        Uap uap = new Uap(21);
 
         assert (uap.empty() == true);
 
@@ -99,7 +99,7 @@ public class cuapTest {
     @DisplayName("fixed length")
     public void fixedLength() {
 
-        cuap uap = new cuap(32);
+        Uap uap = new Uap(32);
         uap.setFixedLength(true);
 
         // when setFixedLength = true => only the last FX field can be set
@@ -134,7 +134,7 @@ public class cuapTest {
     @Test
     @DisplayName("Serialize/Unserialize")
     public void serializeUnserialize() {
-        cuap uap = new cuap(32);
+        Uap uap = new Uap(32);
 
         AtxjArrayOutputStream output = new AtxjArrayOutputStream(3);
 
@@ -163,7 +163,7 @@ public class cuapTest {
 
         // unserialize
         ByteArrayInputStream input = new ByteArrayInputStream(dst);
-        cuap dst_uap = new cuap(32);
+        Uap dst_uap = new Uap(32);
         assertTrue(dst_uap.unserialize(input) == 3);
 
         // empty unserialize
@@ -175,7 +175,7 @@ public class cuapTest {
     @DisplayName("Serialize/Unserialize overflow")
     public void serializeUnserializeOverflow() {
 
-        cuap uap = new cuap(32);
+        Uap uap = new Uap(32);
         AtxjArrayOutputStream output = new AtxjArrayOutputStream(4);
 
         uap.setPosition(30);
@@ -186,14 +186,14 @@ public class cuapTest {
         // Overflow: when the length, in octets, of the input uap is greater than
         // cuap.MAX_UAP_LEN
         /////////////////////////////////////////////////////////////////////////
-        cuap dst_uap = new cuap(24);
+        Uap dst_uap = new Uap(24);
         ByteArrayInputStream input = new ByteArrayInputStream(output.toByteArray());
 
         // no overflow
         assertTrue(dst_uap.unserialize(input) == uap.size());
 
         /////////////////////////////////////////////////////////////////////////
-        byte[] ovf_input = new byte[cuap.MAX_UAP_LEN];
+        byte[] ovf_input = new byte[Uap.MAX_UAP_LEN];
         Arrays.fill(ovf_input, (byte) 1);
         input = new ByteArrayInputStream(ovf_input);
 
@@ -201,10 +201,10 @@ public class cuapTest {
         assertTrue(dst_uap.unserialize(input) == -1);
 
         /////////////////////////////////////////////////////////////////////////
-        ovf_input[cuap.MAX_UAP_LEN - 1] = 0;
+        ovf_input[Uap.MAX_UAP_LEN - 1] = 0;
         input = new ByteArrayInputStream(ovf_input);
 
         // NO overflow
-        assertTrue(dst_uap.unserialize(input) == cuap.MAX_UAP_LEN);
+        assertTrue(dst_uap.unserialize(input) == Uap.MAX_UAP_LEN);
     }
 }

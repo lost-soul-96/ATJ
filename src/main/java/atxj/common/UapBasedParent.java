@@ -7,7 +7,7 @@ package atxj.common;
  *        or reset the bit position 'frn' on resetFRN invocation
  *
  */
-public abstract class CUAPBasedParent {
+public abstract class UapBasedParent {
 
     /**
      * @brief set the position frn in the UAP owned by the parent

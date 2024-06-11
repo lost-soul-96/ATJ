@@ -12,9 +12,6 @@ import org.junit.jupiter.api.Test;
 
 //import org.junit.Test;
 
-/**
- * Unit test for simple App.
- */
 public class AtxjArrayOutputStreamTest {
     private final AtxjArrayOutputStream atxjStream = new AtxjArrayOutputStream(512);
 
@@ -43,19 +40,6 @@ public class AtxjArrayOutputStreamTest {
         assertTrue(atxjStream.available() == 0);
 
         assertTrue(atxjStream.write(3) == -1);
-        assertTrue(atxjStream.size() == 512);
-    }
-
-    @Test
-    @DisplayName("reset test")
-    public void insertAndReset() {
-
-        assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
-
-        for (int inx = 0; inx < 512; inx++)
-            assertTrue(atxjStream.write(inx) == 1);
-        assertTrue(atxjStream.available() == 0);
         assertTrue(atxjStream.size() == 512);
     }
 
@@ -129,15 +113,19 @@ public class AtxjArrayOutputStreamTest {
         for (int inx = 0; inx < 12; inx++)
             assertTrue(atxjStream.write(inx) == 1);
 
-        atxjStream.mark();
+        int marked_position = atxjStream.size();
 
         for (int inx = 0; inx < 12; inx++)
             assertTrue(atxjStream.write(inx) == 1);
 
         assertEquals(24, atxjStream.size());
 
-        atxjStream.rollback();
+        atxjStream.rollback(marked_position);
 
+        assertEquals(12, atxjStream.size());
+
+        // won't work: the position is ahead the current position
+        atxjStream.rollback(marked_position + 1);
         assertEquals(12, atxjStream.size());
 
     }

@@ -6,40 +6,28 @@ public class AtxjArrayInputStream {
 
     private int m_current_position;
 
-    private int m_count;
-
-    private int m_mark;
-
     /**
      *
      * @param buffer
      */
     public AtxjArrayInputStream(byte[] buffer) {
         m_byte_array = buffer;
-        m_mark = 0;
         m_current_position = 0;
-        m_count = buffer.length;
     }
 
     /**
      *
-     * @return
+     * @return the nummer of bytes that can be read
      */
     public int available() {
-        return m_count - m_current_position;
+        return m_byte_array.length - m_current_position;
     }
 
     /**
     */
-    public void mark() {
-        m_mark = m_current_position;
-    }
-
-    /**
-    */
-    public void rollback() {
-        m_current_position = m_mark;
-        m_mark = 0;
+    public void rollback(int position) {
+        if (m_current_position > position)
+            m_current_position = position;
     }
 
     /**
@@ -47,7 +35,7 @@ public class AtxjArrayInputStream {
      * @return
      */
     public int read() {
-        if (m_current_position < m_count)
+        if (m_current_position < m_byte_array.length)
             return m_byte_array[m_current_position++] & 0xff;
         else
             return -1;
@@ -61,16 +49,14 @@ public class AtxjArrayInputStream {
      * @return
      */
     public int read(byte[] b, int off, int len) {
-        if (m_current_position == m_count)
+
+        if (len > this.available() || len < 0 || off < 0 || off + len > b.length)
             return -1;
         else {
-            int k = Math.min(len, this.available());
-            if (k > 0) {
-                System.arraycopy(m_byte_array, 0, b, off, k);
-                m_current_position += k;
-                return k;
-            } else
-                return 0;
+            System.arraycopy(m_byte_array, 0, b, off, len);
+            m_current_position += len;
+            return len;
+
         }
     }
 
@@ -83,5 +69,13 @@ public class AtxjArrayInputStream {
         int k = Math.min(n, this.available());
         m_current_position += k;
         return k;
+    }
+
+    /**
+     * 
+     * @return the current read point
+     */
+    public int count() {
+        return m_current_position;
     }
 }
