@@ -1,4 +1,4 @@
-package utils;
+package atxj.utils;
 
 import java.io.ByteArrayOutputStream;
 
@@ -22,8 +22,9 @@ public class utils {
     static final byte mask_8[] = { 0x01, 0x03, 0x07, 0x0f, 0x1f, 0x3f, 0x7f, (byte) 0xff };
 
     //////////////////////////////////////////////////////////
-    public static String byteVector2BitString(byte[] vect, int len) {
-        String result = "";
+    // example {0x01 0x01 0x40} => "00000001 00000001 0100000"
+    public static String byteArray2BitString(byte[] vect, int len) {
+        String result = new String();
 
         for (int inx = 0; inx < len; ++inx)
             result += byte2BinaryString(vect[inx]) + ' ';
@@ -36,10 +37,10 @@ public class utils {
     }
 
     //////////////////////////////////////////////////////////
-    // hexStringToBytes( "00 00" ) to byte{0, 0}
-    public static byte[] hexStringToBytes(String vect) {
+    // example "00 00" ==> {0, 0}
+    public static byte[] hexString2ByteArray(String vect) {
         ByteArrayOutputStream result = new ByteArrayOutputStream();
-        String value = "";
+        String value = new String();
         for (int inx = 0; inx < vect.length(); inx++) {
             if (isxdigit(vect.charAt(inx))) {
                 value += vect.charAt(inx);
@@ -56,6 +57,7 @@ public class utils {
     }
 
     //////////////////////////////////////////////////////////
+    // example {0x20} ==> {"00100000"}
     public static String byte2BinaryString(byte value) {
         String result = new String();
         result += HexDigit2string[(value >> 4) & 0xf];
@@ -64,6 +66,7 @@ public class utils {
     }
 
     //////////////////////////////////////////////////////////
+    // example {0x20} ==> {"20"}
     public static String byte2HexString(byte value) {
         String result = new String();
         result += (Nibble2Hex[(value >> 4) & 0xf]);
@@ -72,8 +75,9 @@ public class utils {
     }
 
     //////////////////////////////////////////////////////////
+    // example {0x20 0x40} ==> {"20 40"}
     public static String byteArray2HexString(byte[] vect, int len) {
-        String result = "";
+        String result = new String();
 
         for (int inx = 0; inx < len; ++inx)
             result += byte2HexString(vect[inx]) + ' ';
@@ -87,21 +91,12 @@ public class utils {
 
     //////////////////////////////////////////////////////////
     public static String byteArray2HexString(byte[] vect) {
-        String result = "";
-
-        for (int inx = 0; inx < vect.length; ++inx)
-            result += byte2HexString(vect[inx]) + ' ';
-
-        // Remove the last ' '
-        if (result.length() != 0)
-            result = result.substring(0, result.length() - 1);
-
-        return result;
+        return byteArray2HexString(vect, vect.length);
     }
 
-    public static String val2Hex(long x, int number_of_bits) {
+    public static String val2HexString(long x, int number_of_bits) {
         assert (number_of_bits > 0);
-        String tmp = "";
+        String tmp = new String();
         for (int inx = 0; inx < number_of_bits / 4; inx++)
             tmp = Nibble2Hex[(int) ((x >> (inx * 4)) & 0xf)] + tmp;
 
@@ -114,9 +109,9 @@ public class utils {
         return tmp;
     }
 
-    public static String val2Octal(long x, int number_of_bits) {
+    public static String val2OctalString(long x, int number_of_bits) {
         assert (number_of_bits > 0);
-        String tmp = "";
+        String tmp = new String();
         for (int inx = 0; inx < number_of_bits / 3; inx++)
             tmp = Nibble2Hex[(int) ((x >> (inx * 3)) & 0x7)] + tmp;
 
@@ -130,18 +125,19 @@ public class utils {
     }
 
     //////////////////////////////////////////////////////////
-    public static String byte2hex(byte x) {
-        String tmp = "";
+    // duplicates public static String byte2HexString(byte value)
+    // public static String byte2hex(byte x) {
+    // String tmp = new String();
 
-        tmp = Nibble2Hex[(x >> 8) & 0xf] + Nibble2Hex[x & 0xf] + tmp;
+    // tmp = Nibble2Hex[(x >> 8) & 0xf] + Nibble2Hex[x & 0xf] + tmp;
 
-        return tmp;
+    // return tmp;
 
-    }
+    // }
 
     //////////////////////////////////////////////////////////
-    public static String long2Hex(long x) {
-        return val2Hex(x, 64);
+    public static String long2HexString(long x) {
+        return val2HexString(x, 64);
     }
 
     //////////////////////////////////////////////////////////

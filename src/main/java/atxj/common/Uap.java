@@ -3,7 +3,7 @@ package atxj.common;
 import java.io.ByteArrayInputStream;
 import java.util.Arrays;
 
-import utils.utils;
+import atxj.utils.utils;
 
 public class Uap {
 
@@ -183,25 +183,28 @@ public class Uap {
     }
 
     /**
-     * @brief converts the m_uap in a string of binary digits
+     * @brief converts the m_uap in strings of binary digits
      *
-     * @return std::string
+     * @return String
      */
     public String to_string() {
 
-        String result = utils.byteVector2BitString(m_uap, m_length);
+        String result = utils.byteArray2BitString(m_uap, m_length);
 
         return result;
     }
 
-    // std::string to_hex_string() const
-    // {
-    // std::string result;
+    /**
+     * @brief converts the m_uap in strings of hex digits
+     *
+     * @return String
+     */
+    public String to_hex_string() {
 
-    // result = charVector2HexString( std::string( m_uap, m_length ) );
+        String result = utils.byteArray2HexString(m_uap, m_length);
 
-    // return result;
-    // }
+        return result;
+    }
 
     /**
      * @brief Reset the object but not the number of bits give in the constructor

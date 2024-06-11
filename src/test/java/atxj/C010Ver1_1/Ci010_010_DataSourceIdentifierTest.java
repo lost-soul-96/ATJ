@@ -13,7 +13,7 @@ import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
 import atxj.common.UapBasedParent;
-import utils.utils;
+import atxj.utils.utils;
 
 public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
 
@@ -211,7 +211,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         item.setUAPFRN(this, 5);
 
         // TEST 4
-        byte[] src0 = utils.hexStringToBytes("00 00");
+        byte[] src0 = utils.hexString2ByteArray("00 00");
         AtxjArrayInputStream unserial0 = new AtxjArrayInputStream(src0);
 
         // unserialize the item
@@ -228,7 +228,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         item.clear();
 
         //////////////////////////////////////////////////////
-        byte[] src1 = utils.hexStringToBytes("ff ff");
+        byte[] src1 = utils.hexString2ByteArray("ff ff");
         AtxjArrayInputStream unserial1 = new AtxjArrayInputStream(src1);
         // unserialize the item
         item.unserialize(unserial1);
@@ -245,7 +245,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
 
         //////////////////////////////////////////////////////
 
-        byte[] src2 = utils.hexStringToBytes("ff");
+        byte[] src2 = utils.hexString2ByteArray("ff");
         AtxjArrayInputStream unserial2 = new AtxjArrayInputStream(src2);
         // unserialize the item
         assertEquals(item.unserialize(unserial2), -1);
