@@ -288,5 +288,4 @@ public class Uap {
         // introduced for field MES in cat 21 2.4 RE record
         m_fixed_length = true_false;
     }
-
 }
