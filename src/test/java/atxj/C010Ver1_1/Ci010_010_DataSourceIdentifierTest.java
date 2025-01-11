@@ -31,7 +31,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
 
         m_zeroed_string = new byte[255];
 
-        Arrays.fill(m_string, (byte) 0);
+        Arrays.fill(m_zeroed_string, (byte) 0);
     }
 
     // Class members declared here can be used by all tests in the test suite
@@ -54,7 +54,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         item.setUAPFRN(this, 5);
 
         // check the item: empty
-        assertEquals(item.empty(), true);
+        assertEquals(item.isEmpty(), true);
 
         AtxjArrayOutputStream str = new AtxjArrayOutputStream(100);
         int len = 0;
@@ -64,7 +64,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         assertEquals(len, 0);
 
         // check that the item is still empty
-        assertEquals(item.empty(), true);
+        assertEquals(item.isEmpty(), true);
 
     }
 
@@ -76,22 +76,21 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // verify that after filling one field of the item the others remain set to 0
         final Ci001_010_DataSourceIdentifier item = new Ci001_010_DataSourceIdentifier();
         item.setUAPFRN(this, 5);
-        assertEquals(item.empty(), true);
+        assertEquals(item.isEmpty(), true);
 
         // Test for SAC
         // test for minimum value
         item.setSAC((short) 0);
         assertEquals(item.getSAC(), 0);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that other fields are empty
         assertEquals(item.getSIC(), 0);
         // test for maximum value
         item.setSAC((short) 255);
         assertEquals(item.getSAC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that other fields are empty
         assertEquals(item.getSIC(), 0);
-
         item.clear();
         // End test for SAC
 
@@ -99,16 +98,15 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // test for minimum value
         item.setSIC((short) 0);
         assertEquals(item.getSIC(), 0);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that other fields are empty
         assertEquals(item.getSAC(), 0);
         // test for maximum value
         item.setSIC((short) 255);
         assertEquals(item.getSIC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that other fields are empty
         assertEquals(item.getSAC(), 0);
-
         item.clear();
 
         // End test for SIC
@@ -125,7 +123,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // Link the item to the UAP
         item.setUAPFRN(this, 5);
         // Verify that the item is empty
-        assertEquals(item.empty(), true);
+        assertEquals(item.isEmpty(), true);
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
@@ -133,7 +131,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // test for maximum value
         item.setSAC((short) 255);
         assertEquals(item.getSAC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that uap is not empty
         assertTrue(!m_uap.to_string().isEmpty());
         item.clear();
@@ -145,12 +143,12 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // test for maximum value
         item.setSIC((short) 255);
         assertEquals(item.getSIC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         // check that uap is not empty
         assertTrue(!m_uap.to_string().isEmpty());
         item.clear();
         // check that uap is empty
-        assertEquals(item.empty(), true);
+        assertEquals(item.isEmpty(), true);
         assertTrue(m_uap.to_string().isEmpty());
         // End test for SIC
     }
@@ -162,8 +160,8 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // TEST 3
         final Ci001_010_DataSourceIdentifier item = new Ci001_010_DataSourceIdentifier();
         item.setUAPFRN(this, 5);
-        assertEquals(item.empty(), true);
-        assertEquals(m_uap.empty(), true);
+        assertEquals(item.isEmpty(), true);
+        assertEquals(m_uap.isEmpty(), true);
 
         //////////////////////////////////////////////////////
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(100);
@@ -176,7 +174,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // test for maximum value
         item.setSAC((short) 255);
         assertEquals(item.getSAC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         serial.reset();
         item.serialize(serial);
         assertEquals(utils.byteArray2HexString(serial.toByteArray()), "ff 00");
@@ -187,7 +185,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // test for maximum value
         item.setSIC((short) 255);
         assertEquals(item.getSIC(), 255);
-        assertEquals(item.empty(), false);
+        assertEquals(item.isEmpty(), false);
         serial.reset();
 
         item.serialize(serial);
@@ -196,6 +194,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // End test for SIC
 
         //////////////////////////////////////////////////////
+        // serialize overflow
         serial = new AtxjArrayOutputStream(1);
         item.setSAC((short) 255);
         assertEquals(item.serialize(serial), -1);
@@ -223,7 +222,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // verify the content of SIC
         assertEquals(item.getSIC(), 0);
         // verify that UAP has been set
-        assertEquals(m_uap.empty(), false);
+        assertEquals(m_uap.isEmpty(), false);
         // clean up
         item.clear();
 
@@ -239,12 +238,12 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // verify the content of SIC
         assertEquals(item.getSIC(), 255);
         // verify that UAP has been set
-        assertEquals(m_uap.empty(), false);
+        assertEquals(m_uap.isEmpty(), false);
         // clean up
         item.clear();
 
         //////////////////////////////////////////////////////
-
+        // deserialize overflow
         byte[] src2 = utils.hexString2ByteArray("ff");
         AtxjArrayInputStream unserial2 = new AtxjArrayInputStream(src2);
         // unserialize the item
@@ -261,7 +260,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // of setting the UAP of the source item
 
         // check that the UAP is empty
-        assertTrue(m_uap.empty());
+        assertTrue(m_uap.isEmpty());
 
         final Ci001_010_DataSourceIdentifier item_src = new Ci001_010_DataSourceIdentifier();
         // link the uap to the item
@@ -271,7 +270,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         item_src.setSAC((short) 254);
         item_src.setSIC((short) 253);
 
-        assertEquals(item_src.empty(), false);
+        assertEquals(item_src.isEmpty(), false);
 
         // verify that the UAP is changed: bit 17 high (17 starting from 0)
         String str = m_uap.to_string();
@@ -279,7 +278,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
 
         // destination item
         final Ci001_010_DataSourceIdentifier item_dst = new Ci001_010_DataSourceIdentifier();
-        assertEquals(item_dst.empty(), true);
+        assertEquals(item_dst.isEmpty(), true);
 
         // assignment
         item_dst.set(item_src);
@@ -290,7 +289,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // verify the content of SIC
         assertEquals(item_dst.getSIC(), 253);
 
-        assertEquals(item_dst.empty(), false);
+        assertEquals(item_dst.isEmpty(), false);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -298,6 +297,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // verify that the UAP is not changed: bit 17 high (17 startingfrom 0)
         assertEquals(m_uap.to_string(), "00000001 00000001 01000000");
 
+        ///////////////////////////////////////
         // Assign to src an empty item
         item_src.set(item_dst);
         // verify that the uao has been cleared
@@ -320,7 +320,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         // Verify that a copy of an item linked to a UAP modify the UAP
 
         // check that the UAP is empty
-        assertTrue(m_uap.empty());
+        assertTrue(m_uap.isEmpty());
 
         final Ci001_010_DataSourceIdentifier item_src = new Ci001_010_DataSourceIdentifier();
         // link the uap to the item
@@ -329,7 +329,7 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
         item_src.setSAC((short) 244);
         item_src.setSIC((short) 243);
 
-        assertEquals(item_src.empty(), false);
+        assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
         assertEquals(m_uap.to_string(), "00000001 00100000");
 
@@ -343,17 +343,17 @@ public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();
-        assertEquals(item_dst.empty(), true);
+        assertEquals(item_dst.isEmpty(), true);
 
         // UAP not changed
         assertEquals(m_uap.to_string(), "00000001 00100000");
 
         // clear the item src and verify that the UAP becomes empty
-        assertEquals(item_src.empty(), false);
+        assertEquals(item_src.isEmpty(), false);
         item_src.clear();
         // verify that the UAP now is empty
         assertTrue(m_uap.to_string().isEmpty());
-        assertTrue(m_uap.empty());
+        assertTrue(m_uap.isEmpty());
     }
 
     ///////////////////////////////////////////////////////////

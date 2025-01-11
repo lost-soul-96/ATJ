@@ -61,7 +61,7 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
-        if (other.empty())
+        if (other.isEmpty())
             setEmpty(); // clear the parent fspec
         else
             setFull(); // set the parent fspec
@@ -95,15 +95,17 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
      */
     public int serialize(AtxjArrayOutputStream output_stream) {
 
-        if (empty())
+        if (isEmpty())
             return 0; // no data available
 
         int marked_position = output_stream.size();
 
+        // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
             output_stream.rollback(marked_position);
             return -1;
         } else
+            // no space to copy this item
             return m_asterix_data.length;
     }
 
@@ -151,7 +153,7 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
      *         true empty item (never written)
      *         0
      */
-    public boolean empty() {
+    public boolean isEmpty() {
         return m_empty;
     }
 
@@ -189,6 +191,8 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
      *            Legal value in [0..255]
      */
     public void setSAC(short SAC) {
+
+        bit.checkUnsignedBitValue(SAC, 8);
         bit.setUnsigned(m_asterix_data, SAC, 16, 9);
         setFull();
     }
@@ -210,6 +214,8 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
      *            Legal value in [0..255]
      */
     public void setSIC(short SIC) {
+
+        bit.checkUnsignedBitValue(SIC, 8);
         bit.setUnsigned(m_asterix_data, SIC, 8, 1);
         setFull();
     }

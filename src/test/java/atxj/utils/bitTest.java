@@ -1,6 +1,5 @@
 package atxj.utils;
 
-// import static org.junit.Assert.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -280,4 +279,33 @@ public class bitTest {
         // assertEquals(-1, output[0]);
         // assertEquals(-1, output[1]);
     }
+
+    @Test
+    @DisplayName("set unsigned into four bytes")
+    public void checkBitsValues() {
+
+        // signed values
+        assertEquals(false, bit.checkSignedBitValue(8, 0));
+        assertEquals(false, bit.checkSignedBitValue(8, 65));
+
+        assertEquals(false, bit.checkSignedBitValue(8, 3));
+        assertEquals(false, bit.checkSignedBitValue(4, 3));
+        assertEquals(false, bit.checkSignedBitValue(-5, 3));
+
+        assertEquals(true, bit.checkSignedBitValue(-4, 3));
+        assertEquals(true, bit.checkSignedBitValue(-1, 64));
+
+        // unsigned values
+        assertEquals(false, bit.checkUnsignedBitValue(8, 0));
+        assertEquals(false, bit.checkUnsignedBitValue(8, 65));
+        assertEquals(false, bit.checkUnsignedBitValue(8, 3));
+
+        assertEquals(true, bit.checkUnsignedBitValue(7, 3));
+        assertEquals(true, bit.checkUnsignedBitValue(15, 4));
+
+        assertEquals(true, bit.checkUnsignedBitValue(65535, 16));
+        assertEquals(true, bit.checkUnsignedBitValue(65535, 64));
+
+    }
+
 }

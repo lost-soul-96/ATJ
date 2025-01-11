@@ -1,14 +1,12 @@
 package atxj.utils;
 
 import static org.junit.Assert.assertTrue;
-// import static org.junit.Assert.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.Arrays;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
-// import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 
 public class utilsTest {
@@ -110,6 +108,16 @@ public class utilsTest {
 
         assertEquals(0xff, utils.make_int((byte) 0x0, (byte) 0xff));
         assertEquals(0x102, utils.make_int((byte) 0x1, (byte) 0x2));
+    }
+
+    @Test
+    @DisplayName("get byte array")
+    public void getByteArrayTest() {
+
+        byte[] res = new byte[] { (byte) 0xff, (byte) 0xff, (byte) 0xff };
+
+        byte[] returned = utils.getByteArray(3, 0xff);
+        assertTrue(Arrays.equals(returned, res));
     }
 
     // @Test

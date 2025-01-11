@@ -1,0 +1,267 @@
+
+// TYPE: Fixed
+
+package atxj.categories.C021Ver2_6;
+
+import java.util.Arrays;
+
+import atxj.common.AtxjArrayInputStream;
+import atxj.common.AtxjArrayOutputStream;
+import atxj.common.UapBasedChild;
+import atxj.common.UapBasedParent;
+import atxj.utils.bit;
+
+/**
+ * @brief Class Ci021_074_TimeofMessageReceptionofPositionHighPrecision 'Data Source Identifier'
+ *        Identification of the radar station from which the data are received.
+ *        Note:
+ *
+ * 
+ */
+
+public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements UapBasedChild {
+
+    static final private int SIZE = 4;
+
+    protected byte[] m_asterix_data;
+
+    protected UapBasedParent m_parent;
+    protected int m_frn;
+    protected boolean m_empty;
+
+    private void setEmpty() {
+        if (!m_empty && m_parent != null)
+            m_parent.resetFRN(m_frn);
+        m_empty = true;
+    }
+
+    private void setFull() {
+        if (m_empty && m_parent != null)
+            m_parent.setFRN(m_frn);
+        m_empty = false;
+    }
+
+    /**
+     * @brief class constructor
+     *
+     */
+    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision() {
+        m_asterix_data = new byte[SIZE];
+        // Arrays.fill(m_asterix_data, (byte) 0);
+        m_parent = null;
+        m_frn = 0xff;
+        m_empty = true;
+    }
+
+
+    /**
+     * @brief copy constructor
+     *
+     */
+    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision(final Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
+
+        m_asterix_data = new byte[SIZE];
+        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
+
+        m_empty = other.m_empty;
+        m_parent = null;
+        m_frn = 0xff;
+    }
+
+    /**
+     * @brief assignment operator
+     *
+     */
+    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision set(final Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
+
+        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
+
+        if (other.isEmpty())
+            setEmpty(); // clear the parent fspec
+        else
+            setFull(); // set the parent fspec
+
+        return this;
+    }
+
+    /**
+     * @brief write the class data into an output string
+     *
+     * @param output_stream:     string where the object shall written to
+     *
+     * @return
+     *         0 ok
+     *         -1 max_length reached writing the output string
+     */
+    public int serialize(AtxjArrayOutputStream output_stream) {
+
+        if (isEmpty())
+            return 0; // no data available
+
+        int marked_position = output_stream.size();
+
+        // Write into the output_stream, if there is enough space
+        if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
+            output_stream.rollback(marked_position);
+            return -1;
+        } else
+            // no space to copy this item
+            return m_asterix_data.length;
+    }
+
+    /**
+     * @brief read the class data from an input string
+     *
+     * @param input_stream:     string containing the input data
+     * 
+     * @return
+     *         0 ok
+     *         -1 Overflow: reached the end of input string
+     */
+    public int unserialize(AtxjArrayInputStream input_stream) {
+
+        clear();
+
+        int marked_position = input_stream.count();
+        int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
+
+        if (res < m_asterix_data.length) {
+            input_stream.rollback(marked_position);
+            return -1;
+        } else {
+            setFull();
+            return m_asterix_data.length;
+        }
+    }
+
+    /**
+     * @brief clear the data of the object
+     *
+     */
+    public void clear() {
+
+        // m_asterix_data = new byte[SIZE];
+        Arrays.fill(m_asterix_data, (byte) 0);
+        setEmpty();
+    }
+
+    /**
+     * @brief checks if the item is empty (no data written)
+     *
+     * @return
+     *         true  empty item (never written)
+     *         false data item contains data
+     */
+    public boolean isEmpty() {
+        return m_empty;
+    }
+
+    /**
+     * @brief checks if this data items is mandatory
+     *
+     * @return
+     *         true mandatory
+     * 
+     */
+    public static boolean mandatory() {
+        return false;
+    }
+
+    /**
+     * @brief set the parent and the frn (Field Reference Number)
+     *        of this data item into the UAP of the parent object
+     *
+     * @param parent object that has a UAP
+     * @param frn    index inside the UAP of the parent
+     */
+    public void setUAPFRN(UapBasedParent parent, int frn) {
+        m_parent = parent;
+        m_frn = frn;
+    }
+
+    // String Ci021_074_TimeofMessageReceptionofPositionHighPrecision::to_string( int ident_chars ) 
+    // {
+    //     String to_be_written; 
+    //     String identation(ident_chars * 3, ' '); 
+    //
+    //     // CLASS_PRINTER
+    //     return to_be_written;
+    // }
+
+    //////////////////////////////
+    // ASTERIX Methods
+    //////////////////////////////
+
+
+    //////////////////////////////////////////////////////////////
+
+/**
+ * @brief setter for Full Second Indication
+ * 
+ * @param FSI :Full Second Indication 
+ *     0   TOMRp whole seconds = (I021/073) Whole seconds
+ *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
+ *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
+ *     3   Reserved
+ *         Legal value in [0..3]
+ */
+public void setFSI( int FSI )
+{
+    bit.checkUnsignedBitValue( FSI, 2 );
+    bit.setUnsigned( m_asterix_data, FSI, 32, 31 );
+
+    setFull();
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief setter for Fractional part of the time of message reception for position in the ground station.
+ * 
+ * @param time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station. 
+ *         LSB: 0.9313225746154785 ns
+ *         Legal value in [0..1073741823]
+ */
+public void settime_reception_position_highprecision( int time_reception_position_highprecision )
+{
+    bit.checkUnsignedBitValue( time_reception_position_highprecision, 30 );
+    bit.setUnsigned( m_asterix_data, time_reception_position_highprecision, 30, 1 );
+
+    setFull();
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief getter for Full Second Indication
+ * 
+ * @return FSI :Full Second Indication 
+ *     0   TOMRp whole seconds = (I021/073) Whole seconds
+ *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
+ *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
+ *     3   Reserved
+ *         Legal value in [0..3]
+ */
+public int getFSI()
+{
+    return ( int )bit.getUnsigned( m_asterix_data, 32, 31 );
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief getter for Fractional part of the time of message reception for position in the ground station.
+ * 
+ * @return time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station. 
+ *         LSB: 0.9313225746154785 ns
+ *         Legal value in [0..1073741823]
+ */
+public int gettime_reception_position_highprecision()
+{
+    return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
+}
+
+
+}
+
+

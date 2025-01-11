@@ -86,12 +86,12 @@ public class cuapTest {
     public void clear() {
         Uap uap = new Uap(21);
 
-        assert (uap.empty() == true);
+        assert (uap.isEmpty() == true);
 
         assertTrue(uap.setPosition(20) == true);
-        assert (uap.empty() == false);
+        assert (uap.isEmpty() == false);
         uap.clear();
-        assert (uap.empty() == true);
+        assert (uap.isEmpty() == true);
 
     }
 

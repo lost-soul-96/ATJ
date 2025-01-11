@@ -266,7 +266,7 @@ public class Uap {
      *         true Empty item (never written)
      *         false
      */
-    public boolean empty() {
+    public boolean isEmpty() {
         if (m_length != 0)
             return false;
         else

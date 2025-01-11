@@ -1,5 +1,7 @@
 package atxj.common;
 
+import java.util.Arrays;
+
 // TYPE: Fixed
 
 public class AtxjSpecialPurpose implements UapBasedChild {
@@ -40,16 +42,15 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      * @brief assignment operator
      *
      */
-    public AtxjSpecialPurpose set(AtxjSpecialPurpose other) {
+    public AtxjSpecialPurpose set(final AtxjSpecialPurpose other) {
 
-        m_asterix_data = new byte[other.m_asterix_data.length];
-
-        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
-
-        if (other.empty())
+        if (other.isEmpty())
             setEmpty(); // clear the parent fspec
-        else
+        else {
+            m_asterix_data = new byte[other.m_asterix_data.length];
+            System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
             setFull(); // set the parent fspec
+        }
 
         return this;
     }
@@ -58,7 +59,7 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      * @brief copy constructor
      *
      */
-    public AtxjSpecialPurpose(AtxjSpecialPurpose other) {
+    public AtxjSpecialPurpose(final AtxjSpecialPurpose other) {
 
         m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
@@ -80,7 +81,7 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      */
     public int serialize(AtxjArrayOutputStream output_stream) {
 
-        if (empty())
+        if (isEmpty())
             return 0; // no data available
 
         int marked_position = output_stream.size();
@@ -107,16 +108,26 @@ public class AtxjSpecialPurpose implements UapBasedChild {
         clear();
 
         int marked_position = input_stream.count();
-        int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
 
-        if (res < m_asterix_data.length) {
+        int octets = input_stream.read();
+
+        if (octets < 1 /* && octets == 0 */) {
+            input_stream.rollback(marked_position);
+            return -1;
+        }
+
+        m_asterix_data = new byte[octets];
+        m_asterix_data[0] = (byte) octets;
+
+        int res = input_stream.read(m_asterix_data, 1, octets - 1);
+
+        if (res + 1 < m_asterix_data.length) {
             input_stream.rollback(marked_position);
             return -1;
         } else {
             setFull();
             return m_asterix_data.length;
         }
-
     }
 
     /**
@@ -135,7 +146,7 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      *         true empty item (never written)
      *         0
      */
-    public boolean empty() {
+    public boolean isEmpty() {
         return m_empty;
     }
 
@@ -173,8 +184,12 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      *           max 254 octets
      */
     public void setSP(byte[] sp) {
+        if (sp.length > 255 || (sp[0] & 0xff) != sp.length)
+            return;
+
         m_asterix_data = new byte[sp.length];
         System.arraycopy(sp, 0, m_asterix_data, 0, sp.length);
+        setFull();
     }
 
     /**
@@ -185,10 +200,15 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      */
     public byte[] getSP() {
 
-        byte[] result = m_asterix_data = new byte[m_asterix_data.length];
-        System.arraycopy(m_asterix_data, 0, result, 0, m_asterix_data.length);
+        if (isEmpty())
+            return null;
 
-        return result;
+        return Arrays.copyOf(m_asterix_data, m_asterix_data.length);
+
+        // byte[] result = new byte[m_asterix_data.length];
+        // System.arraycopy(m_asterix_data, 0, result, 0, m_asterix_data.length);
+
+        // return result;
     }
 
     /**
@@ -196,5 +216,20 @@ public class AtxjSpecialPurpose implements UapBasedChild {
      *
      * @param ident_chars indentation characters
      */
-    // std::string to_string( int ident_chars ) const;
+    //////////////////////////////////////////////////////////////
+
+    // String to_string( int ident_chars )
+    // {
+
+    // String identation = Strings.repeat(" ", 10);
+
+    // String to_be_written = identation + "Generic Explicit Field\n";
+
+    // to_be_written += identation + " Size: " +
+    // std::to_string(m_pimpl.m_special_purpose.size() + 1) + "\n";
+
+    // to_be_written += identation + " Hex : " + charVector2HexString( getSP() );
+
+    // return to_be_written;
+    // }
 }

@@ -124,6 +124,15 @@ public class utils {
         return tmp;
     }
 
+    public static byte[] getByteArray(int length, int value) {
+        assert (length > 0);
+        byte[] tmp = new byte[length];
+        for (int inx = 0; inx < length; inx++)
+            tmp[inx] = (byte) value;
+
+        return tmp;
+    }
+
     //////////////////////////////////////////////////////////
     // duplicates public static String byte2HexString(byte value)
     // public static String byte2hex(byte x) {
