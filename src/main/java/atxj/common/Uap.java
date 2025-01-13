@@ -42,7 +42,7 @@ public class Uap {
         // if ((number_of_bits & 7) != 0)
         // m_max_bytes++;
 
-        assert ((m_uap.length * 8) >= number_of_bits);
+        // assert ((m_uap.length * 8) >= number_of_bits);
 
         Arrays.fill(m_uap, (byte) 0);
 
@@ -194,17 +194,17 @@ public class Uap {
         return result;
     }
 
-    /**
-     * @brief converts the m_uap in strings of hex digits
-     *
-     * @return String
-     */
-    public String to_hex_string() {
+    // /**
+    // * @brief converts the m_uap in strings of hex digits
+    // *
+    // * @return String
+    // */
+    // public String to_hex_string() {
 
-        String result = utils.byteArray2HexString(m_uap, m_length);
+    // String result = utils.byteArray2HexString(m_uap, m_length);
 
-        return result;
-    }
+    // return result;
+    // }
 
     /**
      * @brief Reset the object but not the number of bits give in the constructor

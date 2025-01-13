@@ -479,6 +479,25 @@ item.clear();
 
 
 
+        // test for serialize overflow
+        serial.reset();
+        // test for maximum value
+item.setSA(1);
+assertEquals( item.getSA(), 1 );
+assertEquals( item.isEmpty(), false );
+
+        item.serialize(serial);
+        int availableOctets = serial.available();
+        int individualLength = serial.count();
+        // insert data until there is enough room
+        while (availableOctets >= individualLength) {
+            assertTrue(item.serialize(serial) > 0);
+            availableOctets = serial.available();
+        }
+        // oveflow
+        assertEquals(item.serialize(serial), -1);
+        // end test for serialize overflow
+
     }
 
     ///////////////////////////////////////////////////////////
@@ -514,9 +533,11 @@ assertEquals( item.getNot_TCAS(), 0 );
 assertEquals( item.getSA(), 0 );
  // verify that UAP has been set
 assertEquals( m_uap.isEmpty(), false );
+
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream0 ), -1 );
  // clean up
 item.clear();
-
 
 byte[] src1 = utils.hexString2ByteArray( "ff" );
 AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
@@ -541,12 +562,12 @@ assertEquals( item.getNot_TCAS(), 1);
 assertEquals( item.getSA(), 1);
  // verify that UAP has been set
 assertEquals( m_uap.isEmpty(), false );
+
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream1 ), -1 );
  // clean up
 item.clear();
 
-
-
-        
 
     }
 
@@ -613,15 +634,17 @@ assertEquals( item_dst.getSA(), 1);
         ///////////////////////////////////////
         // Assign to src an empty item
         item_src.set(item_dst);
-        // verify that the uao has been cleared
+        // verify that the uap has been cleared
         assertEquals(m_uap.to_string(), "");
 
         // clear the item and verify that the UAP becomes empty
-        // item_src.clear();
-        // // verify that the UAP is not changed: bit 17 high
-        // assertEquals(m_uap.to_string(), "");
-        // assertTrue(m_uap.isEmpty());
-
+        item_src.clear();
+        // verify that the UAP is not changed: bit 17 high
+        assertEquals(m_uap.to_string(), "");
+        assertTrue(m_uap.isEmpty());
+		
+		// self assignement
+		item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////

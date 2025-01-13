@@ -123,7 +123,7 @@ public class AtxjSpecialPurposeTest extends UapBasedParent {
 
         // serialize returns an empty string for an empty item
         item.serialize(serial);
-        assertEquals(serial.size(), 0);
+        assertEquals(serial.count(), 0);
 
         item.setSP(m_string);
         assertTrue(Arrays.equals(m_string, item.getSP()));

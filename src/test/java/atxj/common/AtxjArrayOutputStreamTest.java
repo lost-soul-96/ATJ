@@ -33,14 +33,14 @@ public class AtxjArrayOutputStreamTest {
         for (int inx = 0; inx < 500; inx++)
             assertTrue(atxjStream.write(inx) == 1);
         assertTrue(atxjStream.available() == 12);
-        assertTrue(atxjStream.size() == 500);
+        assertTrue(atxjStream.count() == 500);
 
         for (int inx = 0; inx < 12; inx++)
             assertTrue(atxjStream.write(inx) == 1);
         assertTrue(atxjStream.available() == 0);
 
         assertTrue(atxjStream.write(3) == -1);
-        assertTrue(atxjStream.size() == 512);
+        assertTrue(atxjStream.count() == 512);
     }
 
     @Test
@@ -51,29 +51,29 @@ public class AtxjArrayOutputStreamTest {
 
         assertTrue(atxjStream.write(src, 0, 512) == 512);
         assertTrue(atxjStream.available() == 0);
-        assertTrue(atxjStream.size() == 512);
+        assertTrue(atxjStream.count() == 512);
 
         assertTrue(atxjStream.write(3) == -1);
 
         atxjStream.reset();
         assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
+        assertTrue(atxjStream.count() == 0);
 
         assertTrue(atxjStream.write(src, 0, -1) == -1);
         assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
+        assertTrue(atxjStream.count() == 0);
 
         assertTrue(atxjStream.write(src, -1, 500) == -1);
         assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
+        assertTrue(atxjStream.count() == 0);
 
         assertTrue(atxjStream.write(src, 0, 600) == -1);
         assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
+        assertTrue(atxjStream.count() == 0);
 
         assertTrue(atxjStream.write(src, 100, 500) == -1);
         assertTrue(atxjStream.available() == 512);
-        assertTrue(atxjStream.size() == 0);
+        assertTrue(atxjStream.count() == 0);
 
     }
 
@@ -85,7 +85,7 @@ public class AtxjArrayOutputStreamTest {
 
         assertTrue(atxjStream.write(src, 0, 512) == 512);
         assertTrue(atxjStream.available() == 0);
-        assertTrue(atxjStream.size() == 512);
+        assertTrue(atxjStream.count() == 512);
 
         byte[] dst = atxjStream.toByteArray();
         assertTrue(dst.length == 512);
@@ -113,20 +113,20 @@ public class AtxjArrayOutputStreamTest {
         for (int inx = 0; inx < 12; inx++)
             assertTrue(atxjStream.write(inx) == 1);
 
-        int marked_position = atxjStream.size();
+        int marked_position = atxjStream.count();
 
         for (int inx = 0; inx < 12; inx++)
             assertTrue(atxjStream.write(inx) == 1);
 
-        assertEquals(24, atxjStream.size());
+        assertEquals(24, atxjStream.count());
 
         atxjStream.rollback(marked_position);
 
-        assertEquals(12, atxjStream.size());
+        assertEquals(12, atxjStream.count());
 
         // won't work: the position is ahead the current position
         atxjStream.rollback(marked_position + 1);
-        assertEquals(12, atxjStream.size());
+        assertEquals(12, atxjStream.count());
 
     }
 }

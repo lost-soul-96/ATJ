@@ -1,0 +1,235 @@
+
+// TYPE: Repetitive
+
+package atxj.categories.C021Ver2_6;
+
+import java.util.Arrays;
+import java.util.Vector;
+
+import atxj.common.AtxjArrayInputStream;
+import atxj.common.AtxjArrayOutputStream;
+import atxj.common.UapBasedChild;
+import atxj.common.UapBasedParent;
+import atxj.utils.bit;
+
+import atxj.categories.C021Ver2_6.Ci021_250_ModeSMBDataRepetition;
+
+public class Ci021_250_ModeSMBData implements UapBasedChild {
+
+	protected UapBasedParent m_parent;
+	protected int m_frn;
+
+	protected Vector<Ci021_250_ModeSMBDataRepetition> m_array;
+
+	//////////////////////////////////////////////////////////////////////////
+	/**
+	 * @brief class constructor
+	 *
+	 */
+	public Ci021_250_ModeSMBData() {
+		m_parent = null;
+		m_frn = 0xff;
+		m_array = new Vector<Ci021_250_ModeSMBDataRepetition>();
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	/**
+	 * @brief copy constructor
+	 *
+	 */
+	public Ci021_250_ModeSMBData(final Ci021_250_ModeSMBData other) {
+		m_parent = null;
+		m_frn = 0xff;
+		m_array = new Vector<Ci021_250_ModeSMBDataRepetition>();
+
+		for (Ci021_250_ModeSMBDataRepetition inx : other.m_array)
+			m_array.add(inx);
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	/**
+	 * @brief assignment
+	 *
+	 */
+	public Ci021_250_ModeSMBData set(final Ci021_250_ModeSMBData other) {
+		if (this == other)
+			return this;
+
+		clear();
+
+		for (Ci021_250_ModeSMBDataRepetition inx : other.m_array)
+			m_array.add(inx);
+
+		if (m_parent != null) {
+			if (m_array.size() > 0)
+				m_parent.setFRN(m_frn);
+			else
+				m_parent.resetFRN(m_frn);
+		}
+
+		return this;
+	}
+
+	//////////////////////////////////////////////////////////////
+
+	public void clear() {
+		m_array.clear();
+		if (m_parent != null)
+			m_parent.resetFRN(m_frn);
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	/**
+	 * @brief write the class data into an output string
+	 *
+	 * @param output_stream: string where the object shall written to
+	 *
+	 * @return
+	 *         0 ok
+	 *         -1 max_length reached writing the output string
+	 */
+	public int serialize(AtxjArrayOutputStream output_stream) {
+
+		int marked_position = output_stream.count();
+
+		if (output_stream.available() < 1)
+			return -1;
+
+		if (m_array.size() == 0)
+			return 0;
+
+		output_stream.write(m_array.size());
+
+		for (int inx = 0; inx < m_array.size(); ++inx) {
+			int len = m_array.get(inx).serialize(output_stream);
+			if (len == -1) {
+				output_stream.rollback(marked_position);
+				return -1;
+			}
+		}
+
+		return ( output_stream.count() - marked_position );
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	/**
+	 * @brief read the class data from an input string
+	 *
+	 * @param input_stream: string containing the input data
+	 * 
+	 * @return
+	 *         0 ok
+	 *         -1 Overflow: reached the end of input string
+	 */
+	public int unserialize(AtxjArrayInputStream input_stream) {
+
+		int marked_position = input_stream.count();
+
+		int repetitions = input_stream.read();
+
+		if (repetitions < 0) {
+			input_stream.rollback(marked_position);
+			return -1; // error wrong number of repetitions
+		}
+
+		clear();
+
+		for (int inx = 0; inx < repetitions; inx++) {
+			Ci021_250_ModeSMBDataRepetition tmp = new Ci021_250_ModeSMBDataRepetition();
+			int len = tmp.unserialize(input_stream);
+			if (len == -1) {
+				input_stream.rollback(marked_position);
+				return -1; // overflow: no more data
+			}
+			m_array.add(tmp);
+		}
+
+		if (m_array.size() > 0 && m_parent != null)
+			m_parent.setFRN(m_frn);
+
+		return (input_stream.count() - marked_position);
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	public boolean isEmpty() {
+		return (m_array.size() == 0);
+	}
+
+	//////////////////////////////////////////////////////////////
+
+	/**
+	 * @brief set the parent and the frn (Field Reference Number)
+	 *        of this data item into the UAP of the parent object
+	 *
+	 * @param parent object that has a UAP
+	 * @param frn    index inside the UAP of the parent
+	 */
+	public void setUAPFRN(UapBasedParent parent, int frn) {
+		m_parent = parent;
+		m_frn = frn;
+	}
+
+	//////////////////////////////////////////////////////////////
+
+	// std::string to_string( int ident_chars )
+	// {
+	// std::string to_be_written;
+	// std::string identation( ident_chars * 3, ' ' );
+	//
+	// // to_be_written += identation + "250, Mode S MB Data\n";
+	// identation += " ";
+
+	//
+	// to_be_written += identation + "Repetitions: " + std::to_string( array.size()
+	// ) + "\n";
+	//
+	// int counter = 1;
+	// for ( Ci021_250_ModeSMBDataRepetition inx : array )
+	// {
+	// to_be_written += identation + " #" + std::to_string( counter++ ) + "\n";
+	// to_be_written += inx.to_string( ident_chars + 1 );
+	// }
+	//
+	// return to_be_written;
+	// }
+
+	//////////////////////////////////////////////////////////////////////////
+
+	public int add(final Ci021_250_ModeSMBDataRepetition data) {
+
+		if (m_array.size() < 255) {
+			m_array.add(data);
+
+			if (m_array.size() == 1 && m_parent != null)
+				m_parent.setFRN(m_frn);
+			return 0;
+		} else
+			return -2;
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	public int getRepetitions() {
+		return m_array.size();
+	}
+
+	//////////////////////////////////////////////////////////////////////////
+
+	public Ci021_250_ModeSMBDataRepetition get(int inx) {
+		if (inx < m_array.size())
+			return m_array.get(inx);
+
+		return null;
+	}
+
+	//////////////////////////////////////////////////////////////
+
+	public static boolean mandatory() {
+		return true;
+	}
+}

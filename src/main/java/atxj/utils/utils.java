@@ -125,7 +125,7 @@ public class utils {
     }
 
     public static byte[] getByteArray(int length, int value) {
-        assert (length > 0);
+        // assert (length > 0);
         byte[] tmp = new byte[length];
         for (int inx = 0; inx < length; inx++)
             tmp[inx] = (byte) value;

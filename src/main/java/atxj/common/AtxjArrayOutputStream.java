@@ -46,7 +46,7 @@ public class AtxjArrayOutputStream {
      *         1: the byte has been written
      *         0: the buffer if full and the byte has not been written
      */
-    int write(int b) {
+    public int write(int b) {
         if (m_current_position < m_count) {
             m_byte_array[m_current_position++] = (byte) b;
             return 1;
@@ -64,7 +64,7 @@ public class AtxjArrayOutputStream {
      *         len: number of written bytes
      */
     public int write(byte[] b, int off, int len) {
-        if (len > this.available() || len < 0 || off < 0 || off + len > b.length)
+        if ((len > this.available()) || (len < 0) || (off < 0) || (off + len > b.length))
             return -1;
         else {
             System.arraycopy(b, off, m_byte_array, m_current_position, len);
@@ -88,7 +88,7 @@ public class AtxjArrayOutputStream {
      * 
      * @return the current valid bytes into the stream
      */
-    public int size() {
+    public int count() {
         return m_current_position;
     }
 }

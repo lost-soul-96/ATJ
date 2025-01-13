@@ -84,7 +84,7 @@ public class AtxjSpecialPurpose implements UapBasedChild {
         if (isEmpty())
             return 0; // no data available
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
             output_stream.rollback(marked_position);

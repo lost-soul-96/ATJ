@@ -12,12 +12,13 @@ import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
- * @brief Class Ci021_170_TargetIdentification 'Data Source Identifier'
- *        Identification of the radar station from which the data are received.
- *        Note:
+ * @brief ClassCi021_170_TargetIdentification 'Target Identification'
+ *  Target (aircraft or vehicle) identification in 8 characters, as reported by the target.
+ * Note:
+  
  *
- * 
  */
+
 
 public class Ci021_170_TargetIdentification implements UapBasedChild {
 
@@ -53,6 +54,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
         m_empty = true;
     }
 
+
     /**
      * @brief copy constructor
      *
@@ -73,6 +75,9 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      */
     public Ci021_170_TargetIdentification set(final Ci021_170_TargetIdentification other) {
 
+        if (this == other)
+           return this;
+
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         if (other.isEmpty())
@@ -86,7 +91,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
     /**
      * @brief write the class data into an output string
      *
-     * @param output_stream: string where the object shall written to
+     * @param output_stream:     string where the object shall written to
      *
      * @return
      *         0 ok
@@ -97,7 +102,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
         if (isEmpty())
             return 0; // no data available
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
@@ -111,7 +116,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream: string containing the input data
+     * @param input_stream:     string containing the input data
      * 
      * @return
      *         0 ok
@@ -148,7 +153,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      * @brief checks if the item is empty (no data written)
      *
      * @return
-     *         true empty item (never written)
+     *         true  empty item (never written)
      *         false data item contains data
      */
     public boolean isEmpty() {
@@ -178,43 +183,46 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_170_TargetIdentification::to_string( int ident_chars )
+    // String Ci021_170_TargetIdentification::to_string( int ident_chars ) 
     // {
-    // String to_be_written;
-    // String identation(ident_chars * 3, ' ');
+    //     String to_be_written; 
+    //     String identation(ident_chars * 3, ' '); 
     //
-    // // CLASS_PRINTER
-    // return to_be_written;
+    //     // CLASS_PRINTER
+    //     return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-    //////////////////////////////////////////////////////////////
-
-    /**
-     * @brief setter for Target Identification
-     * 
-     * @param TI :Target Identification
-     *           string containing 6 octect(s)
-     */
-    public void setTI(byte[] TI) {
-        // TODO check the input length;
-        System.arraycopy(TI, 0, m_asterix_data, 0, m_asterix_data.length);
-        setFull();
-    }
 
     //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief getter for Target Identification
-     * 
-     * @return TI :Target Identification
-     *         string containing 6 octect(s)
-     */
-    public byte[] getTI() {
-        return Arrays.copyOf(m_asterix_data, m_asterix_data.length);
-    }
+/**
+ * @brief setter for Target Identification
+ * 
+ * @param TI :Target Identification 
+ *         string containing 6 octect(s)
+ */
+public void setTI( byte[] TI ) {
+    // TODO check the input length;
+    System.arraycopy( TI, 0, m_asterix_data, 0, m_asterix_data.length);
+    setFull();
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief getter for Target Identification
+ * 
+ * @return TI :Target Identification 
+ *         string containing 6 octect(s)
+ */
+public byte[] getTI() {
+    return Arrays.copyOf(m_asterix_data, m_asterix_data.length);}
+
 
 }
+
+

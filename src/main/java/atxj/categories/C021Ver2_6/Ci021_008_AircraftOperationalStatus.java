@@ -12,12 +12,16 @@ import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
- * @brief Class Ci021_008_AircraftOperationalStatus 'Data Source Identifier'
- *        Identification of the radar station from which the data are received.
- *        Note:
+ * @brief ClassCi021_008_AircraftOperationalStatus 'Aircraft Operational Status'
+ *  Identification of the operational services available in the aircraft while airborne.
+ * Note:
+                - Additional Aircraft Status Information is available in the Reserved
+                  Expansion Field of Category 021.
+        
+  
  *
- * 
  */
+
 
 public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
 
@@ -74,6 +78,9 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
      */
     public Ci021_008_AircraftOperationalStatus set(final Ci021_008_AircraftOperationalStatus other) {
 
+        if (this == other)
+           return this;
+
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         if (other.isEmpty())
@@ -98,7 +105,7 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
         if (isEmpty())
             return 0; // no data available
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
@@ -203,8 +210,7 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
  *     1   TCAS RA active
  *         Legal value in [0..1]
  */
-public void setRA( int RA )
-{
+public void setRA( int RA ) {
     bit.checkUnsignedBitValue( RA, 1 );
     bit.setUnsigned( m_asterix_data, RA, 8, 8 );
 
@@ -223,8 +229,7 @@ public void setRA( int RA )
  *     3   Reserved
  *         Legal value in [0..3]
  */
-public void setTC( int TC )
-{
+public void setTC( int TC ) {
     bit.checkUnsignedBitValue( TC, 2 );
     bit.setUnsigned( m_asterix_data, TC, 7, 6 );
 
@@ -241,8 +246,7 @@ public void setTC( int TC )
  *     1   Capable of supporting target State Reports
  *         Legal value in [0..1]
  */
-public void setTS( int TS )
-{
+public void setTS( int TS ) {
     bit.checkUnsignedBitValue( TS, 1 );
     bit.setUnsigned( m_asterix_data, TS, 5, 5 );
 
@@ -259,8 +263,7 @@ public void setTS( int TS )
  *     1   Capable of generate ARV-reports
  *         Legal value in [0..1]
  */
-public void setARV( int ARV )
-{
+public void setARV( int ARV ) {
     bit.checkUnsignedBitValue( ARV, 1 );
     bit.setUnsigned( m_asterix_data, ARV, 4, 4 );
 
@@ -277,8 +280,7 @@ public void setARV( int ARV )
  *     1   CDTI operational
  *         Legal value in [0..1]
  */
-public void setCDTI_A( int CDTI_A )
-{
+public void setCDTI_A( int CDTI_A ) {
     bit.checkUnsignedBitValue( CDTI_A, 1 );
     bit.setUnsigned( m_asterix_data, CDTI_A, 3, 3 );
 
@@ -295,8 +297,7 @@ public void setCDTI_A( int CDTI_A )
  *     1   TCAS not operational
  *         Legal value in [0..1]
  */
-public void setNot_TCAS( int Not_TCAS )
-{
+public void setNot_TCAS( int Not_TCAS ) {
     bit.checkUnsignedBitValue( Not_TCAS, 1 );
     bit.setUnsigned( m_asterix_data, Not_TCAS, 2, 2 );
 
@@ -313,8 +314,7 @@ public void setNot_TCAS( int Not_TCAS )
  *     1   Single Antenna only
  *         Legal value in [0..1]
  */
-public void setSA( int SA )
-{
+public void setSA( int SA ) {
     bit.checkUnsignedBitValue( SA, 1 );
     bit.setUnsigned( m_asterix_data, SA, 1, 1 );
 
@@ -331,8 +331,7 @@ public void setSA( int SA )
  *     1   TCAS RA active
  *         Legal value in [0..1]
  */
-public int getRA()
-{
+public int getRA() {
     return ( int )bit.getUnsigned( m_asterix_data, 8, 8 );
 }
 
@@ -348,8 +347,7 @@ public int getRA()
  *     3   Reserved
  *         Legal value in [0..3]
  */
-public int getTC()
-{
+public int getTC() {
     return ( int )bit.getUnsigned( m_asterix_data, 7, 6 );
 }
 
@@ -363,8 +361,7 @@ public int getTC()
  *     1   Capable of supporting target State Reports
  *         Legal value in [0..1]
  */
-public int getTS()
-{
+public int getTS() {
     return ( int )bit.getUnsigned( m_asterix_data, 5, 5 );
 }
 
@@ -378,8 +375,7 @@ public int getTS()
  *     1   Capable of generate ARV-reports
  *         Legal value in [0..1]
  */
-public int getARV()
-{
+public int getARV() {
     return ( int )bit.getUnsigned( m_asterix_data, 4, 4 );
 }
 
@@ -393,8 +389,7 @@ public int getARV()
  *     1   CDTI operational
  *         Legal value in [0..1]
  */
-public int getCDTI_A()
-{
+public int getCDTI_A() {
     return ( int )bit.getUnsigned( m_asterix_data, 3, 3 );
 }
 
@@ -408,8 +403,7 @@ public int getCDTI_A()
  *     1   TCAS not operational
  *         Legal value in [0..1]
  */
-public int getNot_TCAS()
-{
+public int getNot_TCAS() {
     return ( int )bit.getUnsigned( m_asterix_data, 2, 2 );
 }
 
@@ -423,8 +417,7 @@ public int getNot_TCAS()
  *     1   Single Antenna only
  *         Legal value in [0..1]
  */
-public int getSA()
-{
+public int getSA() {
     return ( int )bit.getUnsigned( m_asterix_data, 1, 1 );
 }
 

@@ -53,7 +53,7 @@ public class AtxjArrayInputStream {
         if (len > this.available() || len < 0 || off < 0 || off + len > b.length)
             return -1;
         else {
-            System.arraycopy(m_byte_array, 0, b, off, len);
+            System.arraycopy(m_byte_array, m_current_position, b, off, len);
             m_current_position += len;
             return len;
 

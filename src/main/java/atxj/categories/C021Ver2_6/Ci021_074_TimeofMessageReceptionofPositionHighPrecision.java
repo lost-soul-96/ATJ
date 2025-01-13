@@ -12,12 +12,13 @@ import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
- * @brief Class Ci021_074_TimeofMessageReceptionofPositionHighPrecision 'Data Source Identifier'
- *        Identification of the radar station from which the data are received.
- *        Note:
+ * @brief ClassCi021_074_TimeofMessageReceptionofPositionHighPrecision 'Time of Message Reception of Position-High Precision'
+ *  Time at which the latest ADS-B position information was received by the ground station, expressed as fraction of the second of the UTC Time.
+ * Note:
+  
  *
- * 
  */
+
 
 public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements UapBasedChild {
 
@@ -74,6 +75,9 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
      */
     public Ci021_074_TimeofMessageReceptionofPositionHighPrecision set(final Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
 
+        if (this == other)
+           return this;
+
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         if (other.isEmpty())
@@ -98,7 +102,7 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
         if (isEmpty())
             return 0; // no data available
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
@@ -205,8 +209,7 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
  *     3   Reserved
  *         Legal value in [0..3]
  */
-public void setFSI( int FSI )
-{
+public void setFSI( int FSI ) {
     bit.checkUnsignedBitValue( FSI, 2 );
     bit.setUnsigned( m_asterix_data, FSI, 32, 31 );
 
@@ -222,8 +225,7 @@ public void setFSI( int FSI )
  *         LSB: 0.9313225746154785 ns
  *         Legal value in [0..1073741823]
  */
-public void settime_reception_position_highprecision( int time_reception_position_highprecision )
-{
+public void settime_reception_position_highprecision( int time_reception_position_highprecision ) {
     bit.checkUnsignedBitValue( time_reception_position_highprecision, 30 );
     bit.setUnsigned( m_asterix_data, time_reception_position_highprecision, 30, 1 );
 
@@ -242,8 +244,7 @@ public void settime_reception_position_highprecision( int time_reception_positio
  *     3   Reserved
  *         Legal value in [0..3]
  */
-public int getFSI()
-{
+public int getFSI() {
     return ( int )bit.getUnsigned( m_asterix_data, 32, 31 );
 }
 
@@ -256,8 +257,7 @@ public int getFSI()
  *         LSB: 0.9313225746154785 ns
  *         Legal value in [0..1073741823]
  */
-public int gettime_reception_position_highprecision()
-{
+public int gettime_reception_position_highprecision() {
     return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
 }
 

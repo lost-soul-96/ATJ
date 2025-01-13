@@ -12,12 +12,13 @@ import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
- * @brief Class Ci021_010_DataSourceIdentification 'Data Source Identifier'
- *        Identification of the radar station from which the data are received.
- *        Note:
+ * @brief ClassCi021_010_DataSourceIdentification 'Data Source Identification'
+ *  Identification of the ADS-B station providing information.
+ * Note:The up-to-date list of SACs is published on the EUROCONTROL ASTERIX Web Site (http://www.eurocontrol.int/services/system-area-code-list).
+  
  *
- * 
  */
+
 
 public class Ci021_010_DataSourceIdentification implements UapBasedChild {
 
@@ -74,6 +75,9 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
      */
     public Ci021_010_DataSourceIdentification set(final Ci021_010_DataSourceIdentification other) {
 
+        if (this == other)
+           return this;
+
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         if (other.isEmpty())
@@ -98,7 +102,7 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
         if (isEmpty())
             return 0; // no data available
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
@@ -201,8 +205,7 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
  * @param SAC :System Area Code 
  *         Legal value in [0..255]
  */
-public void setSAC( int SAC )
-{
+public void setSAC( int SAC ) {
     bit.checkUnsignedBitValue( SAC, 8 );
     bit.setUnsigned( m_asterix_data, SAC, 16, 9 );
 
@@ -217,8 +220,7 @@ public void setSAC( int SAC )
  * @param SIC :System Identification Code 
  *         Legal value in [0..255]
  */
-public void setSIC( int SIC )
-{
+public void setSIC( int SIC ) {
     bit.checkUnsignedBitValue( SIC, 8 );
     bit.setUnsigned( m_asterix_data, SIC, 8, 1 );
 
@@ -233,8 +235,7 @@ public void setSIC( int SIC )
  * @return SAC :System Area Code 
  *         Legal value in [0..255]
  */
-public int getSAC()
-{
+public int getSAC() {
     return ( int )bit.getUnsigned( m_asterix_data, 16, 9 );
 }
 
@@ -246,8 +247,7 @@ public int getSAC()
  * @return SIC :System Identification Code 
  *         Legal value in [0..255]
  */
-public int getSIC()
-{
+public int getSIC() {
     return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
 }
 

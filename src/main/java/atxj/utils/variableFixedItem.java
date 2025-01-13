@@ -54,7 +54,7 @@ public class variableFixedItem {
      */
     public int serialize(AtxjArrayOutputStream output_stream) {
 
-        int marked_position = output_stream.size();
+        int marked_position = output_stream.count();
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {

@@ -7,7 +7,7 @@ import java.util.Arrays;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
-// import org.junit.jupiter.api.Nested;
+import atxj.utils.utils;
 import org.junit.jupiter.api.Test;
 
 //import org.junit.Test;
@@ -127,9 +127,26 @@ public class AtxjArrayInputStreamTest {
 
     }
 
-    // @Test
-    // @DisplayName("add some bytes")
-    // public void addBytes() {
+    @Test
+    @DisplayName("with hexString2ByteArray")
+    public void getBytes() {
+
+        byte[] src0 = utils.hexString2ByteArray("01 00 20 30");
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream(src0);
+
+        assertEquals(atxjStream0.read(), 0x01);
+        assertEquals(atxjStream0.read(), 0x00);
+        assertEquals(atxjStream0.read(), 0x20);
+        assertEquals(atxjStream0.read(), 0x30);
+
+        atxjStream0.rollback(0);
+
+        byte[] result = new byte[src0.length];
+
+        atxjStream0.read(result, 0, src0.length);
+
+        assertTrue(Arrays.equals(src0, result));
+    }
 
     // for (int inx = 0; inx < 500; inx++)
     // assertTrue(atxjStream.write(inx) == 1);

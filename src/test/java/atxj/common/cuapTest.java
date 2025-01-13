@@ -139,25 +139,25 @@ public class cuapTest {
         AtxjArrayOutputStream output = new AtxjArrayOutputStream(3);
 
         assertTrue(uap.serialize(output) == 0);
-        assertTrue(output.size() == 0);
+        assertTrue(output.count() == 0);
 
         uap.setPosition(22);
         assertTrue(uap.serialize(output) == 3);
-        assertTrue(output.size() == 3);
+        assertTrue(output.count() == 3);
 
         output.reset();
 
         uap.setPosition(30);
         // overflow
         assertTrue(uap.serialize(output) == -1);
-        assertTrue(output.size() == 0);
+        assertTrue(output.count() == 0);
 
         // serialize
         output.reset();
         uap.clear();
         uap.setPosition(20);
         assertTrue(uap.serialize(output) == 3);
-        assertTrue(output.size() == 3);
+        assertTrue(output.count() == 3);
 
         byte[] dst = output.toByteArray();
 
@@ -180,7 +180,7 @@ public class cuapTest {
 
         uap.setPosition(30);
         assertTrue(uap.serialize(output) == 4);
-        assertTrue(output.size() == 4);
+        assertTrue(output.count() == 4);
 
         /////////////////////////////////////////////////////////////////////////
         // Overflow: when the length, in octets, of the input uap is greater than
