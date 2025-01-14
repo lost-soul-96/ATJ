@@ -2,12 +2,10 @@ package atxj.common;
 
 public interface UapBasedChild {
 
-    /**
-     * @brief
-     *
-     * @param parent reference to the CUAPBasedParent object
-     * @param frn    position in the UAP for this child
-     */
-
-    public void setUAPFRN(UapBasedParent parent, int frn);
+  /**
+   * @brief
+   * @param parent reference to the CUAPBasedParent object
+   * @param frn position in the UAP for this child
+   */
+  public void setUAPFRN(UapBasedParent parent, int frn);
 }
