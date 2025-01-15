@@ -7,31 +7,35 @@ public class utils {
   public static final boolean isxdigit(char digit) {
     if ((digit >= '0' && digit <= '9')
         || (digit >= 'a' && digit <= 'f')
-        || (digit >= 'A' && digit <= 'F')) return true;
-    else return false;
+        || (digit >= 'A' && digit <= 'F'))
+      return true;
+    else
+      return false;
   }
 
   static final String HexDigit2string[] = {
-    "0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111",
-    "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"
+      "0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111",
+      "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"
   };
 
   static final char Nibble2Hex[] = {
-    '0', '1', '2', '3', '4', '5', '6', '7',
-    '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'
+      '0', '1', '2', '3', '4', '5', '6', '7',
+      '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'
   };
 
-  static final byte mask_8[] = {0x01, 0x03, 0x07, 0x0f, 0x1f, 0x3f, 0x7f, (byte) 0xff};
+  static final byte mask_8[] = { 0x01, 0x03, 0x07, 0x0f, 0x1f, 0x3f, 0x7f, (byte) 0xff };
 
   //////////////////////////////////////////////////////////
   // example {0x01 0x01 0x40} => "00000001 00000001 0100000"
   public static String byteArray2BitString(byte[] vect, int len) {
     String result = new String();
 
-    for (int inx = 0; inx < len; ++inx) result += byte2BinaryString(vect[inx]) + ' ';
+    for (int inx = 0; inx < len; ++inx)
+      result += byte2BinaryString(vect[inx]) + ' ';
 
     // Remove the last ' '
-    if (result.length() != 0) result = result.substring(0, result.length() - 1);
+    if (result.length() != 0)
+      result = result.substring(0, result.length() - 1);
 
     return result;
   }
@@ -50,7 +54,8 @@ public class utils {
         }
       }
     }
-    if (value.length() != 0) result.write(Integer.parseInt(value, 16));
+    if (value.length() != 0)
+      result.write(Integer.parseInt(value, 16));
 
     return result.toByteArray();
   }
@@ -78,10 +83,12 @@ public class utils {
   public static String byteArray2HexString(byte[] vect, int len) {
     String result = new String();
 
-    for (int inx = 0; inx < len; ++inx) result += byte2HexString(vect[inx]) + ' ';
+    for (int inx = 0; inx < len; ++inx)
+      result += byte2HexString(vect[inx]) + ' ';
 
     // Remove the last ' '
-    if (result.length() != 0) result = result.substring(0, result.length() - 1);
+    if (result.length() != 0)
+      result = result.substring(0, result.length() - 1);
 
     return result;
   }
@@ -124,21 +131,11 @@ public class utils {
   public static byte[] getByteArray(int length, int value) {
     // assert (length > 0);
     byte[] tmp = new byte[length];
-    for (int inx = 0; inx < length; inx++) tmp[inx] = (byte) value;
+    for (int inx = 0; inx < length; inx++)
+      tmp[inx] = (byte) value;
 
     return tmp;
   }
-
-  //////////////////////////////////////////////////////////
-  // duplicates public static String byte2HexString(byte value)
-  // public static String byte2hex(byte x) {
-  // String tmp = new String();
-
-  // tmp = Nibble2Hex[(x >> 8) & 0xf] + Nibble2Hex[x & 0xf] + tmp;
-
-  // return tmp;
-
-  // }
 
   //////////////////////////////////////////////////////////
   public static String long2HexString(long x) {

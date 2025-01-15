@@ -35,8 +35,7 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
     m_frn = 0xff;
     m_array = new Vector<Ci021_250_ModeSMBDataRepetition>();
 
-    for (Ci021_250_ModeSMBDataRepetition inx : other.m_array)
-      m_array.add(inx);
+    for (Ci021_250_ModeSMBDataRepetition inx : other.m_array) m_array.add(inx);
   }
 
   //////////////////////////////////////////////////////////////////////////
@@ -45,19 +44,15 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
    * @brief assignment
    */
   public Ci021_250_ModeSMBData set(final Ci021_250_ModeSMBData other) {
-    if (this == other)
-      return this;
+    if (this == other) return this;
 
     clear();
 
-    for (Ci021_250_ModeSMBDataRepetition inx : other.m_array)
-      m_array.add(inx);
+    for (Ci021_250_ModeSMBDataRepetition inx : other.m_array) m_array.add(inx);
 
     if (m_parent != null) {
-      if (m_array.size() > 0)
-        m_parent.setFRN(m_frn);
-      else
-        m_parent.resetFRN(m_frn);
+      if (m_array.size() > 0) m_parent.setFRN(m_frn);
+      else m_parent.resetFRN(m_frn);
     }
 
     return this;
@@ -67,8 +62,7 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
 
   public void clear() {
     m_array.clear();
-    if (m_parent != null)
-      m_parent.resetFRN(m_frn);
+    if (m_parent != null) m_parent.resetFRN(m_frn);
   }
 
   //////////////////////////////////////////////////////////////////////////
@@ -82,11 +76,9 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
 
     int marked_position = output_stream.count();
 
-    if (output_stream.available() < 1)
-      return -1;
+    if (output_stream.available() < 1) return -1;
 
-    if (m_array.size() == 0)
-      return 0;
+    if (m_array.size() == 0) return 0;
 
     output_stream.write(m_array.size());
 
@@ -131,8 +123,7 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
       m_array.add(tmp);
     }
 
-    if (m_array.size() > 0 && m_parent != null)
-      m_parent.setFRN(m_frn);
+    if (m_array.size() > 0 && m_parent != null) m_parent.setFRN(m_frn);
 
     return (input_stream.count() - marked_position);
   }
@@ -146,11 +137,10 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
   //////////////////////////////////////////////////////////////
 
   /**
-   * @brief set the parent and the frn (Field Reference Number) of this data item
-   *        into the UAP of
-   *        the parent object
+   * @brief set the parent and the frn (Field Reference Number) of this data item into the UAP of
+   *     the parent object
    * @param parent object that has a UAP
-   * @param frn    index inside the UAP of the parent
+   * @param frn index inside the UAP of the parent
    */
   public void setUAPFRN(UapBasedParent parent, int frn) {
     m_parent = parent;
@@ -188,11 +178,9 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
     if (m_array.size() < 255) {
       m_array.add(data);
 
-      if (m_array.size() == 1 && m_parent != null)
-        m_parent.setFRN(m_frn);
+      if (m_array.size() == 1 && m_parent != null) m_parent.setFRN(m_frn);
       return 0;
-    } else
-      return -2;
+    } else return -2;
   }
 
   //////////////////////////////////////////////////////////////////////////
@@ -204,8 +192,7 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
   //////////////////////////////////////////////////////////////////////////
 
   public Ci021_250_ModeSMBDataRepetition get(int inx) {
-    if (inx < m_array.size())
-      return m_array.get(inx);
+    if (inx < m_array.size()) return m_array.get(inx);
 
     return null;
   }
