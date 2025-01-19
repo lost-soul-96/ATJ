@@ -7,15 +7,15 @@ package atxj.common;
  */
 public abstract class UapBasedParent {
 
-  /**
-   * @brief set the position frn in the UAP owned by the parent
-   * @param frn position in the UAP
-   */
-  public abstract void setFRN(int frn);
+    /**
+     * @brief set the position frn in the UAP owned by the parent
+     * @param frn position in the UAP
+     */
+    public abstract void setFRN(int frn);
 
-  /**
-   * @brief clear the position frn in the UAP owned by the parent
-   * @param frn position in the UAP
-   */
-  public abstract void resetFRN(int frn);
+    /**
+     * @brief clear the position frn in the UAP owned by the parent
+     * @param frn position in the UAP
+     */
+    public abstract void resetFRN(int frn);
 }

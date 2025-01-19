@@ -1,3 +1,3 @@
 
 
-find . -name "*.java" | xargs C:/Users/srosat/AppData/Local/Programs/java-formatter/google-java-format_windows-x86-64 -i
+find . -name "*.java" | xargs ./astyle.exe --squeeze-ws --squeeze-lines=1 --max-code-length=120 --suffix=none --style=java

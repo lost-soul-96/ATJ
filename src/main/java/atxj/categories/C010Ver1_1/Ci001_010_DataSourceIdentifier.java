@@ -10,184 +10,193 @@ import atxj.utils.bit;
 import java.util.Arrays;
 
 /**
- * @brief ClassCi001_010_DataSourceIdentifier 'Data Source Identifier' Identification of the radar
- *     station from which the data are received. Note:
+ * @brief ClassCi001_010_DataSourceIdentifier 'Data Source Identifier'
+ *        Identification of the radar
+ *        station from which the data are received. Note:
  */
 public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
-  private static final int SIZE = 2;
+    private static final int SIZE = 2;
 
-  protected byte[] m_asterix_data;
+    protected byte[] m_asterix_data;
 
-  protected UapBasedParent m_parent;
-  protected int m_frn;
-  protected boolean m_empty;
+    protected UapBasedParent m_parent;
+    protected int m_frn;
+    protected boolean m_empty;
 
-  private void setEmpty() {
-    if (!m_empty && m_parent != null) m_parent.resetFRN(m_frn);
-    m_empty = true;
-  }
-
-  private void setFull() {
-    if (m_empty && m_parent != null) m_parent.setFRN(m_frn);
-    m_empty = false;
-  }
-
-  /**
-   * @brief class constructor
-   */
-  public Ci001_010_DataSourceIdentifier() {
-    m_asterix_data = new byte[SIZE];
-    Arrays.fill(m_asterix_data, (byte) 0);
-    m_parent = null;
-    m_frn = 0xff;
-    m_empty = true;
-  }
-
-  /**
-   * @brief assignment operator
-   */
-  public Ci001_010_DataSourceIdentifier set(final Ci001_010_DataSourceIdentifier other) {
-
-    System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
-
-    if (other.isEmpty()) setEmpty(); // clear the parent fspec
-    else setFull(); // set the parent fspec
-
-    return this;
-  }
-
-  /**
-   * @brief copy constructor
-   */
-  public Ci001_010_DataSourceIdentifier(final Ci001_010_DataSourceIdentifier other) {
-
-    m_asterix_data = new byte[SIZE];
-    System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
-
-    m_empty = other.m_empty;
-    m_parent = null;
-    m_frn = 0xff;
-  }
-
-  /**
-   * @brief write the class data into an output string
-   * @param output: string where the object shall written to
-   * @param max_length: maximum number of octets that can be written inside the output string
-   * @return 0 ok -1 max_length reached writing the output string
-   */
-  public int serialize(AtxjArrayOutputStream output_stream) {
-
-    if (isEmpty()) return 0; // no data available
-
-    int marked_position = output_stream.count();
-
-    // Write into the output_stream, if there is enough space
-    if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
-      output_stream.rollback(marked_position);
-      return -1;
-    } else
-      // no space to copy this item
-      return m_asterix_data.length;
-  }
-
-  /**
-   * @brief read the class data from an input string
-   * @param input: string containing the input data
-   * @param current_position: initial index of the input string where the unserialization will start
-   * @return 0 ok -1 Overflow: reached the end of input string
-   */
-  public int unserialize(AtxjArrayInputStream input_stream) {
-
-    clear();
-
-    int marked_position = input_stream.count();
-    int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
-
-    if (res < m_asterix_data.length) {
-      input_stream.rollback(marked_position);
-      return -1;
-    } else {
-      setFull();
-      return m_asterix_data.length;
+    private void setEmpty() {
+        if (!m_empty && m_parent != null)
+            m_parent.resetFRN(m_frn);
+        m_empty = true;
     }
-  }
 
-  /**
-   * @brief clear the data of the object
-   */
-  public void clear() {
+    private void setFull() {
+        if (m_empty && m_parent != null)
+            m_parent.setFRN(m_frn);
+        m_empty = false;
+    }
 
-    Arrays.fill(m_asterix_data, (byte) 0);
-    setEmpty();
-  }
+    /**
+     * @brief class constructor
+     */
+    public Ci001_010_DataSourceIdentifier() {
+        m_asterix_data = new byte[SIZE];
+        Arrays.fill(m_asterix_data, (byte) 0);
+        m_parent = null;
+        m_frn = 0xff;
+        m_empty = true;
+    }
 
-  /**
-   * @brief checks if the item is empty (no data written)
-   * @return true empty item (never written) 0
-   */
-  public boolean isEmpty() {
-    return m_empty;
-  }
+    /**
+     * @brief assignment operator
+     */
+    public Ci001_010_DataSourceIdentifier set(final Ci001_010_DataSourceIdentifier other) {
 
-  /**
-   * @brief checks if this data items is mandatory
-   * @return true mandatory
-   */
-  public static boolean mandatory() {
-    return true;
-  }
+        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
-  /**
-   * @brief set the parent and the frn (Field Reference Number) of this data item into the UAP of
-   *     the parent object
-   * @param parent object that has a UAP
-   * @param frn index inside the UAP of the parent
-   */
-  public void setUAPFRN(UapBasedParent parent, int frn) {
-    m_parent = parent;
-    m_frn = frn;
-  }
+        if (other.isEmpty())
+            setEmpty(); // clear the parent fspec
+        else
+            setFull(); // set the parent fspec
 
-  //////////////////////////////
-  // ASTERIX Methods
-  //////////////////////////////
+        return this;
+    }
 
-  /**
-   * @brief setter for System Area Code
-   * @param SAC :System Area Code Legal value in [0..255]
-   */
-  public void setSAC(short SAC) {
+    /**
+     * @brief copy constructor
+     */
+    public Ci001_010_DataSourceIdentifier(final Ci001_010_DataSourceIdentifier other) {
 
-    bit.checkUnsignedBitValue(SAC, 8);
-    bit.setUnsigned(m_asterix_data, SAC, 16, 9);
-    setFull();
-  }
+        m_asterix_data = new byte[SIZE];
+        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
-  /**
-   * @brief getter for System Area Code
-   * @return SAC :System Area Code Legal value in [0..255]
-   */
-  public short getSAC() {
-    return (short) bit.getUnsigned(m_asterix_data, 16, 9);
-  }
+        m_empty = other.m_empty;
+        m_parent = null;
+        m_frn = 0xff;
+    }
 
-  /**
-   * @brief setter for System Identification Code
-   * @param SIC :System Identification Code Legal value in [0..255]
-   */
-  public void setSIC(short SIC) {
+    /**
+     * @brief write the class data into an output string
+     * @param output:     string where the object shall written to
+     * @param max_length: maximum number of octets that can be written inside the
+     *                    output string
+     * @return 0 ok -1 max_length reached writing the output string
+     */
+    public int serialize(AtxjArrayOutputStream output_stream) {
 
-    bit.checkUnsignedBitValue(SIC, 8);
-    bit.setUnsigned(m_asterix_data, SIC, 8, 1);
-    setFull();
-  }
+        if (isEmpty())
+            return 0; // no data available
 
-  /**
-   * @brief getter for System Identification Code
-   * @return SIC :System Identification Code Legal value in [0..255]
-   */
-  public short getSIC() {
-    return (short) bit.getUnsigned(m_asterix_data, 8, 1);
-  }
+        int marked_position = output_stream.count();
+
+        // Write into the output_stream, if there is enough space
+        if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
+            output_stream.rollback(marked_position);
+            return -1;
+        } else
+            // no space to copy this item
+            return m_asterix_data.length;
+    }
+
+    /**
+     * @brief read the class data from an input string
+     * @param input:            string containing the input data
+     * @param current_position: initial index of the input string where the
+     *                          unserialization will start
+     * @return 0 ok -1 Overflow: reached the end of input string
+     */
+    public int unserialize(AtxjArrayInputStream input_stream) {
+
+        clear();
+
+        int marked_position = input_stream.count();
+        int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
+
+        if (res < m_asterix_data.length) {
+            input_stream.rollback(marked_position);
+            return -1;
+        } else {
+            setFull();
+            return m_asterix_data.length;
+        }
+    }
+
+    /**
+     * @brief clear the data of the object
+     */
+    public void clear() {
+
+        Arrays.fill(m_asterix_data, (byte) 0);
+        setEmpty();
+    }
+
+    /**
+     * @brief checks if the item is empty (no data written)
+     * @return true empty item (never written) 0
+     */
+    public boolean isEmpty() {
+        return m_empty;
+    }
+
+    /**
+     * @brief checks if this data items is mandatory
+     * @return true mandatory
+     */
+    public static boolean mandatory() {
+        return true;
+    }
+
+    /**
+     * @brief set the parent and the frn (Field Reference Number) of this data item
+     *        into the UAP of
+     *        the parent object
+     * @param parent object that has a UAP
+     * @param frn    index inside the UAP of the parent
+     */
+    public void setUAPFRN(UapBasedParent parent, int frn) {
+        m_parent = parent;
+        m_frn = frn;
+    }
+
+    //////////////////////////////
+    // ASTERIX Methods
+    //////////////////////////////
+
+    /**
+     * @brief setter for System Area Code
+     * @param SAC :System Area Code Legal value in [0..255]
+     */
+    public void setSAC(short SAC) {
+
+        bit.checkUnsignedBitValue(SAC, 8);
+        bit.setUnsigned(m_asterix_data, SAC, 16, 9);
+        setFull();
+    }
+
+    /**
+     * @brief getter for System Area Code
+     * @return SAC :System Area Code Legal value in [0..255]
+     */
+    public short getSAC() {
+        return (short) bit.getUnsigned(m_asterix_data, 16, 9);
+    }
+
+    /**
+     * @brief setter for System Identification Code
+     * @param SIC :System Identification Code Legal value in [0..255]
+     */
+    public void setSIC(short SIC) {
+
+        bit.checkUnsignedBitValue(SIC, 8);
+        bit.setUnsigned(m_asterix_data, SIC, 8, 1);
+        setFull();
+    }
+
+    /**
+     * @brief getter for System Identification Code
+     * @return SIC :System Identification Code Legal value in [0..255]
+     */
+    public short getSIC() {
+        return (short) bit.getUnsigned(m_asterix_data, 8, 1);
+    }
 }
