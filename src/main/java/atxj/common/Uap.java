@@ -23,8 +23,9 @@ public class Uap {
 
     /**
      * @brief Construct a new CUAP object
-     * @param number_of_bits is the right-most position that can be set by setPosition or read by a
-     *     getPosition
+     * @param number_of_bits is the right-most position that can be set by
+     *                       setPosition or read by a
+     *                       getPosition
      */
     public Uap(int number_of_bits) {
 
@@ -35,28 +36,46 @@ public class Uap {
         m_max_number_of_bits = Math.min(number_of_bits, MAX_UAP_LEN * 8);
 
         m_max_bytes = number_of_bits / 8;
-        // if ((number_of_bits & 7) != 0)
-        // m_max_bytes++;
-
-        // assert ((m_uap.length * 8) >= number_of_bits);
-
-        Arrays.fill(m_uap, (byte) 0);
 
         m_fixed_length = false;
     }
 
+    //////////////////////////////////////////////////////////////////////////
+
     /**
-     * @brief Set the bit (written as 1) at the position position number The left-most position is 0
-     *     The righ-most position is ( sizeof( m_uap ) * 8 ) - 1 Ex: bit vs position number bits: 16 1
-     *     +------------------------+ | left | ........| right | +------------------------+ Position:
-     *     0 15
-     * @param position_number if position_number > right-most position a failure is raised
+     * @brief assignment
+     *
+     */
+    public Uap set(final Uap other) {
+
+        m_max_number_of_bits = other.m_max_number_of_bits;
+        m_length = other.m_length;
+        m_max_number_of_bits = other.m_max_number_of_bits;
+        m_max_bytes = other.m_max_bytes;
+        m_fixed_length = other.m_fixed_length;
+        System.arraycopy(other.m_uap, 0, m_uap, 0, m_uap.length);
+
+        return this;
+    }
+
+    /**
+     * @brief Set the bit (written as 1) at the position position number The
+     *        left-most position is 0
+     *        The righ-most position is ( sizeof( m_uap ) * 8 ) - 1 Ex: bit vs
+     *        position number bits: 16 1
+     *        +------------------------+ | left | ........| right |
+     *        +------------------------+ Position:
+     *        0 15
+     * @param position_number if position_number > right-most position a failure is
+     *                        raised
      * @return true : the bits at position_number has been set
-     * @return false : the bits at position_number has not been set (overflow in position number ?)
+     * @return false : the bits at position_number has not been set (overflow in
+     *         position number ?)
      */
     public boolean setPosition(int position_number) {
 
-        if (position_number >= m_max_number_of_bits) return false;
+        if (position_number >= m_max_number_of_bits)
+            return false;
 
         // if (position_number >= m_uap.length * 8)
         // return false;
@@ -68,21 +87,25 @@ public class Uap {
         // octet change
         // changed after the item MES in the cat 21 2.4 of the reserved expansion field
         // that has wrong specified uap
-        if ((shifter == 7) && !(m_fixed_length && index + 1 == m_max_bytes)) return false;
+        if ((shifter == 7) && !(m_fixed_length && index + 1 == m_max_bytes))
+            return false;
 
         byte setter = (byte) (0x80 >> shifter);
 
-        if ((m_uap[index] & setter) != 0) return true; // aready set do nothing
+        if ((m_uap[index] & setter) != 0)
+            return true; // aready set do nothing
 
         // Set the position
         m_uap[index] |= setter;
 
         // set the new length
-        if (index + 1 > m_length) m_length = index + 1;
+        if (index + 1 > m_length)
+            m_length = index + 1;
 
         // Set Fx on previous bytes, if any
         for (int inx = index - 1; inx >= 0; --inx) {
-            if ((m_uap[inx] & 1) != 0) break;
+            if ((m_uap[inx] & 1) != 0)
+                break;
             m_uap[inx] |= 1;
         }
 
@@ -90,14 +113,19 @@ public class Uap {
     }
 
     /**
-     * @brief reset the bit (writte as 0) at the position position number The left-most position is 0
-     *     The righ-most position is ( sizeof( m_uap ) * 8 ) - 1 Ex: octets vs position number Octets:
-     *     16 1 +------------------------+ | left | ........| right | +------------------------+
-     *     Position: 0 15
-     * @param position_number if position_number > right-most position a failure is raised
+     * @brief reset the bit (writte as 0) at the position position number The
+     *        left-most position is 0
+     *        The righ-most position is ( sizeof( m_uap ) * 8 ) - 1 Ex: octets vs
+     *        position number Octets:
+     *        16 1 +------------------------+ | left | ........| right |
+     *        +------------------------+
+     *        Position: 0 15
+     * @param position_number if position_number > right-most position a failure is
+     *                        raised
      */
     public boolean resetPosition(int position_number) {
-        if (position_number >= m_max_number_of_bits) return false;
+        if (position_number >= m_max_number_of_bits)
+            return false;
 
         // if (position_number >= m_uap.length * 8)
         // return false;
@@ -108,11 +136,13 @@ public class Uap {
         // DON'T RESET the FX bits, they are set when the other bits change
         // changed after the item MES in the cat 21 2.4 of the reserved expansion field
         // that has wrong specified uap
-        if ((shifter == 7) && !(m_fixed_length && index + 1 == m_max_bytes)) return false;
+        if ((shifter == 7) && !(m_fixed_length && index + 1 == m_max_bytes))
+            return false;
 
         byte setter = (byte) (0x80 >> shifter);
 
-        if ((m_uap[index] & setter) == 0) return true; // aready 0 do nothing
+        if ((m_uap[index] & setter) == 0)
+            return true; // aready 0 do nothing
 
         // Reset the position
         m_uap[index] &= ~setter;
@@ -124,7 +154,8 @@ public class Uap {
                 if (index != 0) // only if not 0
                     m_uap[index - 1] &= 0xfe; // reset the fx bit on previous byte
                 --index;
-            } else break;
+            } else
+                break;
         }
         return true;
     }
@@ -133,12 +164,15 @@ public class Uap {
      * @brief Get the value of the bit in position_number
      * @param position_number
      * @return int: 1 the position is set, else 0
-     *     <p>Ex: bit vs position number bits: 16 1 +------------------------+ | left | ........|
-     *     right | +------------------------+ Position: 0 15
+     *         <p>
+     *         Ex: bit vs position number bits: 16 1 +------------------------+ |
+     *         left | ........|
+     *         right | +------------------------+ Position: 0 15
      * @return 0/1 : the bits at position_number is returned
      */
     public int getPosition(int position_number) {
-        if (position_number >= m_max_number_of_bits) return 0;
+        if (position_number >= m_max_number_of_bits)
+            return 0;
 
         // if (position_number >= m_uap.length * 8)
         // return -1;
@@ -185,7 +219,8 @@ public class Uap {
      */
     public int serialize(AtxjArrayOutputStream output) {
 
-        if (m_length > output.available()) return -1; // overflow
+        if (m_length > output.available())
+            return -1; // overflow
         else {
             output.write(m_uap, 0, m_length);
             return m_length;
@@ -197,20 +232,25 @@ public class Uap {
      * @return -1: overflow. object not filled out
      * @return n : octets consumed by the the unserialize
      */
-    public int unserialize(final ByteArrayInputStream input) {
+    public int unserialize(AtxjArrayInputStream input) {
+
         this.clear();
 
-        input.mark(0);
+        if (m_length > input.available())
+            return -1; // overflow
 
-        for (m_length = 0; input.available() != 0; ) {
+        for (m_length = 0; input.available() != 0;) {
             // read the current byte
             int tmp = input.read();
             m_uap[m_length++] = (byte) tmp;
 
             if (m_length == m_uap.length)
-                if ((tmp & 1) == 1) return -1; // overflow
-                else break;
-            else if ((tmp & 1) == 0) break;
+                if ((tmp & 1) == 1)
+                    return -1; // overflow
+                else
+                    break;
+            else if ((tmp & 1) == 0)
+                break;
         }
 
         return (m_length);
@@ -221,8 +261,10 @@ public class Uap {
      * @return true Empty item (never written) false
      */
     public boolean isEmpty() {
-        if (m_length != 0) return false;
-        else return true;
+        if (m_length != 0)
+            return false;
+        else
+            return true;
     }
 
     /**

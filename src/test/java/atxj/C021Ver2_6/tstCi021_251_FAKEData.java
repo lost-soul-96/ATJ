@@ -23,7 +23,7 @@ import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 import org.apache.commons.lang3.ArrayUtils;
 
-public class tstCi021_251_FAKEData extends UapBasedParent {
+public class tstCi021_251_FAKEData implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -51,20 +51,22 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         m_payload = new Ci021_251_FAKEDataRepetition();
 
         m_payload.setTCA(1);
-        m_payload.setNC(1);
-        m_payload.setTCPnum(63);
-        m_payload.setAlt(32767);
-        m_payload.setLat(8388607);
-        m_payload.setLon(8388607);
-        m_payload.setPT(15);
-        m_payload.setTD(3);
-        m_payload.setTRA(1);
-        m_payload.setTOA(1);
-        m_payload.setTOV(16777215);
-        m_payload.setTTR(65535);
+m_payload.setNC(1);
+m_payload.setTCPnum(63);
+m_payload.setAlt(32767);
+m_payload.setLat(8388607);
+m_payload.setLon(8388607);
+m_payload.setPT(15);
+m_payload.setTD(3);
+m_payload.setTRA(1);
+m_payload.setTOA(1);
+m_payload.setTOV(16777215);
+m_payload.setTTR(65535);
+
 
         // set the payload string representation
         m_serialized_payload_string = "ff 7f ff 7f ff ff 7f ff ff ff ff ff ff ff ff";
+
 
         // payload binary representation
         m_serialized_payload_bytes = utils.hexString2ByteArray(m_serialized_payload_string);
@@ -127,9 +129,11 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
+
+
         // get an Ci021_251_FAKEDataRepetition beyond the end of the data item
         Ci021_251_FAKEDataRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata);
+        assertEquals(null, nodata); 
     }
 
     ///////////////////////////////////////////////////////////
@@ -152,9 +156,11 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
+
+
         // get an Ci021_251_FAKEDataRepetition beyond the end of the data item
         Ci021_251_FAKEDataRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata);
+        assertEquals(null, nodata); 
     }
 
     ///////////////////////////////////////////////////////////
@@ -173,6 +179,9 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         assertTrue(m_uap.to_string().isEmpty());
 
         // TEST 2
+
+
+
 
         // Add an item
         item.add(m_payload);
@@ -229,7 +238,7 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         //////////////
         // serialize overflow
         serial = new AtxjArrayOutputStream(serial_expected.length);
-
+        
         item.add(m_payload);
         // first serialization: enough room
         assertTrue(item.serialize(serial) == serial_expected.length);
@@ -270,20 +279,21 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-
+        
         // verify the content of the item
         assertEquals( item.get( 0 ).getTCA(), m_payload.getTCA() );
-        assertEquals( item.get( 0 ).getNC(), m_payload.getNC() );
-        assertEquals( item.get( 0 ).getTCPnum(), m_payload.getTCPnum() );
-        assertEquals( item.get( 0 ).getAlt(), m_payload.getAlt() );
-        assertEquals( item.get( 0 ).getLat(), m_payload.getLat() );
-        assertEquals( item.get( 0 ).getLon(), m_payload.getLon() );
-        assertEquals( item.get( 0 ).getPT(), m_payload.getPT() );
-        assertEquals( item.get( 0 ).getTD(), m_payload.getTD() );
-        assertEquals( item.get( 0 ).getTRA(), m_payload.getTRA() );
-        assertEquals( item.get( 0 ).getTOA(), m_payload.getTOA() );
-        assertEquals( item.get( 0 ).getTOV(), m_payload.getTOV() );
-        assertEquals( item.get( 0 ).getTTR(), m_payload.getTTR() );
+assertEquals( item.get( 0 ).getNC(), m_payload.getNC() );
+assertEquals( item.get( 0 ).getTCPnum(), m_payload.getTCPnum() );
+assertEquals( item.get( 0 ).getAlt(), m_payload.getAlt() );
+assertEquals( item.get( 0 ).getLat(), m_payload.getLat() );
+assertEquals( item.get( 0 ).getLon(), m_payload.getLon() );
+assertEquals( item.get( 0 ).getPT(), m_payload.getPT() );
+assertEquals( item.get( 0 ).getTD(), m_payload.getTD() );
+assertEquals( item.get( 0 ).getTRA(), m_payload.getTRA() );
+assertEquals( item.get( 0 ).getTOA(), m_payload.getTOA() );
+assertEquals( item.get( 0 ).getTOV(), m_payload.getTOV() );
+assertEquals( item.get( 0 ).getTTR(), m_payload.getTTR() );
+
 
         // clean up
         item.clear();
@@ -335,8 +345,9 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-
+        
         // verify the content of the item
+        
 
         // clean up
         item.clear();
@@ -361,7 +372,7 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         // No enough data into the stream
         atxjStream2.read();
         assertEquals(item.unserialize(atxjStream2), -1);
-        assertEquals(item.isEmpty(), true);
+        assertEquals(item.isEmpty(), true); 
 
         // 0 repetitions
         src2 = new byte[] { (byte) 0 };
@@ -369,6 +380,8 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
         assertEquals(item.unserialize(atxjStream2), 1);
         assertEquals(item.isEmpty(), true);
     }
+
+
 
     ///////////////////////////////////////////////////////////
     @Test
@@ -402,17 +415,18 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getTCA(), item_src.get(0).getTCA());
-        assertEquals(item_dst.get(0).getNC(), item_src.get(0).getNC());
-        assertEquals(item_dst.get(0).getTCPnum(), item_src.get(0).getTCPnum());
-        assertEquals(item_dst.get(0).getAlt(), item_src.get(0).getAlt());
-        assertEquals(item_dst.get(0).getLat(), item_src.get(0).getLat());
-        assertEquals(item_dst.get(0).getLon(), item_src.get(0).getLon());
-        assertEquals(item_dst.get(0).getPT(), item_src.get(0).getPT());
-        assertEquals(item_dst.get(0).getTD(), item_src.get(0).getTD());
-        assertEquals(item_dst.get(0).getTRA(), item_src.get(0).getTRA());
-        assertEquals(item_dst.get(0).getTOA(), item_src.get(0).getTOA());
-        assertEquals(item_dst.get(0).getTOV(), item_src.get(0).getTOV());
-        assertEquals(item_dst.get(0).getTTR(), item_src.get(0).getTTR());
+assertEquals(item_dst.get(0).getNC(), item_src.get(0).getNC());
+assertEquals(item_dst.get(0).getTCPnum(), item_src.get(0).getTCPnum());
+assertEquals(item_dst.get(0).getAlt(), item_src.get(0).getAlt());
+assertEquals(item_dst.get(0).getLat(), item_src.get(0).getLat());
+assertEquals(item_dst.get(0).getLon(), item_src.get(0).getLon());
+assertEquals(item_dst.get(0).getPT(), item_src.get(0).getPT());
+assertEquals(item_dst.get(0).getTD(), item_src.get(0).getTD());
+assertEquals(item_dst.get(0).getTRA(), item_src.get(0).getTRA());
+assertEquals(item_dst.get(0).getTOA(), item_src.get(0).getTOA());
+assertEquals(item_dst.get(0).getTOV(), item_src.get(0).getTOV());
+assertEquals(item_dst.get(0).getTTR(), item_src.get(0).getTTR());
+
 
         ///////////////////////////////////////
         // Verify that clearing the item_dst, the UAP does not change
@@ -474,17 +488,18 @@ public class tstCi021_251_FAKEData extends UapBasedParent {
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getTCA(), item_src.get(0).getTCA());
-        assertEquals(item_dst.get(0).getNC(), item_src.get(0).getNC());
-        assertEquals(item_dst.get(0).getTCPnum(), item_src.get(0).getTCPnum());
-        assertEquals(item_dst.get(0).getAlt(), item_src.get(0).getAlt());
-        assertEquals(item_dst.get(0).getLat(), item_src.get(0).getLat());
-        assertEquals(item_dst.get(0).getLon(), item_src.get(0).getLon());
-        assertEquals(item_dst.get(0).getPT(), item_src.get(0).getPT());
-        assertEquals(item_dst.get(0).getTD(), item_src.get(0).getTD());
-        assertEquals(item_dst.get(0).getTRA(), item_src.get(0).getTRA());
-        assertEquals(item_dst.get(0).getTOA(), item_src.get(0).getTOA());
-        assertEquals(item_dst.get(0).getTOV(), item_src.get(0).getTOV());
-        assertEquals(item_dst.get(0).getTTR(), item_src.get(0).getTTR());
+assertEquals(item_dst.get(0).getNC(), item_src.get(0).getNC());
+assertEquals(item_dst.get(0).getTCPnum(), item_src.get(0).getTCPnum());
+assertEquals(item_dst.get(0).getAlt(), item_src.get(0).getAlt());
+assertEquals(item_dst.get(0).getLat(), item_src.get(0).getLat());
+assertEquals(item_dst.get(0).getLon(), item_src.get(0).getLon());
+assertEquals(item_dst.get(0).getPT(), item_src.get(0).getPT());
+assertEquals(item_dst.get(0).getTD(), item_src.get(0).getTD());
+assertEquals(item_dst.get(0).getTRA(), item_src.get(0).getTRA());
+assertEquals(item_dst.get(0).getTOA(), item_src.get(0).getTOA());
+assertEquals(item_dst.get(0).getTOV(), item_src.get(0).getTOV());
+assertEquals(item_dst.get(0).getTTR(), item_src.get(0).getTTR());
+
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

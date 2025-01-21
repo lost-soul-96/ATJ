@@ -20,7 +20,7 @@ import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 
-public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
+public class tstCi021_250_ModeSMBDataRepetition implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -83,39 +83,42 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for MB
+       // Test for MB
 // test for minimum value
-        item.setMB(0L);
-        assertEquals( item.getMB(), 0L );
-        assertEquals( item.isEmpty(), false );
+item.setMB(0L);
+assertEquals( item.getMB(), 0L );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getBDS(), 0 );
+assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setMB(72057594037927935L);
-        assertEquals( item.getMB(), 72057594037927935L );
-        assertEquals( item.isEmpty(), false );
+item.setMB(72057594037927935L);
+assertEquals( item.getMB(), 72057594037927935L );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getBDS(), 0 );
+assertEquals( item.getBDS(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for MB
 
 // Test for BDS
 // test for minimum value
-        item.setBDS(0);
-        assertEquals( item.getBDS(), 0 );
-        assertEquals( item.isEmpty(), false );
+item.setBDS(0);
+assertEquals( item.getBDS(), 0 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMB(), 0 );
+assertEquals( item.getMB(), 0 );
 // test for maximum value
-        item.setBDS(255);
-        assertEquals( item.getBDS(), 255 );
-        assertEquals( item.isEmpty(), false );
+item.setBDS(255);
+assertEquals( item.getBDS(), 255 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMB(), 0 );
+assertEquals( item.getMB(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for BDS
+
 
     }
 
@@ -136,27 +139,28 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
 
         // Test for MB
 // test for maximum value
-        item.setMB(72057594037927935L);
-        assertEquals( item.getMB(), 72057594037927935L );
-        assertEquals( item.isEmpty(), false );
+item.setMB(72057594037927935L);
+assertEquals( item.getMB(), 72057594037927935L );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for MB
 
 // Test for BDS
 // test for maximum value
-        item.setBDS(255);
-        assertEquals( item.getBDS(), 255 );
-        assertEquals( item.isEmpty(), false );
+item.setBDS(255);
+assertEquals( item.getBDS(), 255 );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for BDS
+
 
     }
 
@@ -172,38 +176,40 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item 
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for MB
 // test for maximum value
-        item.setMB(72057594037927935L);
-        assertEquals( item.getMB(), 72057594037927935L );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff ff ff ff ff ff 00" );
-        item.clear();
+item.setMB(72057594037927935L);
+assertEquals( item.getMB(), 72057594037927935L );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff ff ff ff ff ff 00" );
+item.clear();
 // End test for MB
 
 // Test for BDS
 // test for maximum value
-        item.setBDS(255);
-        assertEquals( item.getBDS(), 255 );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 ff" );
-        item.clear();
+item.setBDS(255);
+assertEquals( item.getBDS(), 255 );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 ff" );
+item.clear();
 // End test for BDS
+
+
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setBDS(255);
-        assertEquals( item.getBDS(), 255 );
-        assertEquals( item.isEmpty(), false );
+item.setBDS(255);
+assertEquals( item.getBDS(), 255 );
+assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -229,43 +235,44 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
         item.setUAPFRN(this, 5);
 
         // TEST 4
-        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
-        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-        int start_position0 = src0.length;
-// unserialize the item
-        item.unserialize( atxjStream0 );
-// verify that all the input string has been read
-        assertEquals( start_position0, atxjStream0.count() );
+byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+int start_position0 = src0.length;
+ // unserialize the item
+item.unserialize( atxjStream0 );
+ // verify that all the input string has been read
+assertEquals( start_position0, atxjStream0.count() );
 // verify the content of MB
-        assertEquals( item.getMB(), 0 );
+assertEquals( item.getMB(), 0 );
 // verify the content of BDS
-        assertEquals( item.getBDS(), 0 );
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getBDS(), 0 );
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream0 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream0 ), -1 );
+ // clean up
+item.clear();
 
-        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff ff ff" );
-        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-        int start_position1 = src1.length;
-// unserialize the item
-        item.unserialize( atxjStream1 );
-// verify that all the input string has been read
-        assertEquals( start_position1, atxjStream1.count() );
+byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff ff ff" );
+AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+int start_position1 = src1.length;
+ // unserialize the item
+item.unserialize( atxjStream1 );
+ // verify that all the input string has been read
+assertEquals( start_position1, atxjStream1.count() );
 // verify the content of MB
-        assertEquals( item.getMB(), 72057594037927935L);
+assertEquals( item.getMB(), 72057594037927935L);
 // verify the content of BDS
-        assertEquals( item.getBDS(), 255);
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getBDS(), 255);
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream1 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream1 ), -1 );
+ // clean up
+item.clear();
+
 
     }
 
@@ -286,7 +293,7 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
 
         // set the item
         item_src.setMB(72057594037927934L );
-        item_src.setBDS(253 );
+item_src.setBDS(253 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -303,9 +310,10 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
 
         // verify the correctness of the assignment
         // verify the content of MB
-        assertEquals( item_dst.getMB(), 72057594037927934L);
+assertEquals( item_dst.getMB(), 72057594037927934L);
 // verify the content of BDS
-        assertEquals( item_dst.getBDS(), 253);
+assertEquals( item_dst.getBDS(), 253);
+
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -324,9 +332,9 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-
-        // self assignement
-        item_dst.set(item_dst);
+		
+		// self assignement
+		item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -345,7 +353,8 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
         item_src.setUAPFRN(this, 10);
         // set the item
         item_src.setMB(72057594037927924L );
-        item_src.setBDS(243 );
+item_src.setBDS(243 );
+
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -355,9 +364,10 @@ public class tstCi021_250_ModeSMBDataRepetition extends UapBasedParent {
         Ci021_250_ModeSMBDataRepetition item_dst = new Ci021_250_ModeSMBDataRepetition(item_src);
 
         // verify the content of MB
-        assertEquals( item_dst.getMB(), 72057594037927924L);
+assertEquals( item_dst.getMB(), 72057594037927924L);
 // verify the content of BDS
-        assertEquals( item_dst.getBDS(), 243);
+assertEquals( item_dst.getBDS(), 243);
+
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

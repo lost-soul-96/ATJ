@@ -13,7 +13,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-public class variableFixedItemTest extends UapBasedParent {
+public class variableFixedItemTest implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 

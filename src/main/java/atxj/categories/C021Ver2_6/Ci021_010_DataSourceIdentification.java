@@ -14,15 +14,16 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_010_DataSourceIdentification 'Data Source Identification'
  *  Identification of the ADS-B station providing information.
- * Note:
+ * Note: 
 The up-to-date list of SACs is published on the EUROCONTROL ASTERIX Web Site (http://www.eurocontrol.int/services/system-area-code-list).
  */
+
 
 public class Ci021_010_DataSourceIdentification implements UapBasedChild {
 
     static final private int SIZE = 2;
 
-    protected byte[] m_asterix_data = new byte[SIZE];
+    protected byte[] m_asterix_data  = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -47,6 +48,7 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
     public Ci021_010_DataSourceIdentification() {
     }
 
+
     /**
      * @brief copy constructor
      *
@@ -68,7 +70,7 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
     public Ci021_010_DataSourceIdentification set(final Ci021_010_DataSourceIdentification other) {
 
         if (this == other)
-            return this;
+           return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -109,9 +111,9 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     *
+     * 
      * @return
-     *         0 ok
+     *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -157,7 +159,7 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     *
+     * 
      */
     public static boolean mandatory() {
         return true;
@@ -175,71 +177,75 @@ public class Ci021_010_DataSourceIdentification implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_010_DataSourceIdentification::to_string( int ident_chars )
+    // String Ci021_010_DataSourceIdentification::to_string( int ident_chars ) 
     // {
-    // String to_be_written;
-    // String identation(ident_chars * 3, ' ');
+    //     String to_be_written; 
+    //     String identation(ident_chars * 3, ' '); 
     //
-    // // CLASS_PRINTER
-    // return to_be_written;
+    //     // CLASS_PRINTER
+    //     return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
+
     //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief setter for System Area Code
-     *
-     * @param SAC :System Area Code
-     *         Legal value in [0..255]
-     */
-    public void setSAC( int SAC ) {
-        bit.checkUnsignedBitValue( SAC, 8 );
-        bit.setUnsigned( m_asterix_data, SAC, 16, 9 );
+/**
+ * @brief setter for System Area Code
+ * 
+ * @param SAC :System Area Code 
+ *         Legal value in [0..255]
+ */
+public void setSAC( int SAC ) {
+    bit.checkUnsignedBitValue( SAC, 8 );
+    bit.setUnsigned( m_asterix_data, SAC, 16, 9 );
 
-        setFull();
-    }
-
-//////////////////////////////////////////////////////////////
-
-    /**
-     * @brief setter for System Identification Code
-     *
-     * @param SIC :System Identification Code
-     *         Legal value in [0..255]
-     */
-    public void setSIC( int SIC ) {
-        bit.checkUnsignedBitValue( SIC, 8 );
-        bit.setUnsigned( m_asterix_data, SIC, 8, 1 );
-
-        setFull();
-    }
+    setFull();
+}
 
 //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief getter for System Area Code
-     *
-     * @return SAC :System Area Code
-     *         Legal value in [0..255]
-     */
-    public int getSAC() {
-        return ( int )bit.getUnsigned( m_asterix_data, 16, 9 );
-    }
+/**
+ * @brief setter for System Identification Code
+ * 
+ * @param SIC :System Identification Code 
+ *         Legal value in [0..255]
+ */
+public void setSIC( int SIC ) {
+    bit.checkUnsignedBitValue( SIC, 8 );
+    bit.setUnsigned( m_asterix_data, SIC, 8, 1 );
+
+    setFull();
+}
 
 //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief getter for System Identification Code
-     *
-     * @return SIC :System Identification Code
-     *         Legal value in [0..255]
-     */
-    public int getSIC() {
-        return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
-    }
+/**
+ * @brief getter for System Area Code
+ * 
+ * @return SAC :System Area Code 
+ *         Legal value in [0..255]
+ */
+public int getSAC() {
+    return ( int )bit.getUnsigned( m_asterix_data, 16, 9 );
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief getter for System Identification Code
+ * 
+ * @return SIC :System Identification Code 
+ *         Legal value in [0..255]
+ */
+public int getSIC() {
+    return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
+}
+
 
 }
+
+

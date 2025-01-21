@@ -14,15 +14,16 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_074_TimeofMessageReceptionofPositionHighPrecision 'Time of Message Reception of Position-High Precision'
  *  Time at which the latest ADS-B position information was received by the ground station, expressed as fraction of the second of the UTC Time.
- * Note:
+ * Note: 
 
  */
+
 
 public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements UapBasedChild {
 
     static final private int SIZE = 4;
 
-    protected byte[] m_asterix_data = new byte[SIZE];
+    protected byte[] m_asterix_data  = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -47,12 +48,12 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
     public Ci021_074_TimeofMessageReceptionofPositionHighPrecision() {
     }
 
+
     /**
      * @brief copy constructor
      *
      */
-    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision(final
-            Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
+    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision(final Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
 
         m_asterix_data = new byte[SIZE];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
@@ -66,11 +67,10 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
      * @brief assignment operator
      *
      */
-    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision set(final
-            Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
+    public Ci021_074_TimeofMessageReceptionofPositionHighPrecision set(final Ci021_074_TimeofMessageReceptionofPositionHighPrecision other) {
 
         if (this == other)
-            return this;
+           return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -111,9 +111,9 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     *
+     * 
      * @return
-     *         0 ok
+     *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -159,7 +159,7 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
      *
      * @return
      *         true mandatory
-     *
+     * 
      */
     public static boolean mandatory() {
         return false;
@@ -177,81 +177,85 @@ public class Ci021_074_TimeofMessageReceptionofPositionHighPrecision implements 
         m_frn = frn;
     }
 
-    // String Ci021_074_TimeofMessageReceptionofPositionHighPrecision::to_string( int ident_chars )
+    // String Ci021_074_TimeofMessageReceptionofPositionHighPrecision::to_string( int ident_chars ) 
     // {
-    // String to_be_written;
-    // String identation(ident_chars * 3, ' ');
+    //     String to_be_written; 
+    //     String identation(ident_chars * 3, ' '); 
     //
-    // // CLASS_PRINTER
-    // return to_be_written;
+    //     // CLASS_PRINTER
+    //     return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
+
     //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief setter for Full Second Indication
-     *
-     * @param FSI :Full Second Indication
-     *     0   TOMRp whole seconds = (I021/073) Whole seconds
-     *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
-     *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
-     *     3   Reserved
-     *         Legal value in [0..3]
-     */
-    public void setFSI( int FSI ) {
-        bit.checkUnsignedBitValue( FSI, 2 );
-        bit.setUnsigned( m_asterix_data, FSI, 32, 31 );
+/**
+ * @brief setter for Full Second Indication
+ * 
+ * @param FSI :Full Second Indication 
+ *     0   TOMRp whole seconds = (I021/073) Whole seconds
+ *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
+ *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
+ *     3   Reserved
+ *         Legal value in [0..3]
+ */
+public void setFSI( int FSI ) {
+    bit.checkUnsignedBitValue( FSI, 2 );
+    bit.setUnsigned( m_asterix_data, FSI, 32, 31 );
 
-        setFull();
-    }
-
-//////////////////////////////////////////////////////////////
-
-    /**
-     * @brief setter for Fractional part of the time of message reception for position in the ground station.
-     *
-     * @param time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station.
-     *         LSB: 0.9313225746154785 ns
-     *         Legal value in [0..1073741823]
-     */
-    public void settime_reception_position_highprecision( int time_reception_position_highprecision ) {
-        bit.checkUnsignedBitValue( time_reception_position_highprecision, 30 );
-        bit.setUnsigned( m_asterix_data, time_reception_position_highprecision, 30, 1 );
-
-        setFull();
-    }
+    setFull();
+}
 
 //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief getter for Full Second Indication
-     *
-     * @return FSI :Full Second Indication
-     *     0   TOMRp whole seconds = (I021/073) Whole seconds
-     *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
-     *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
-     *     3   Reserved
-     *         Legal value in [0..3]
-     */
-    public int getFSI() {
-        return ( int )bit.getUnsigned( m_asterix_data, 32, 31 );
-    }
+/**
+ * @brief setter for Fractional part of the time of message reception for position in the ground station.
+ * 
+ * @param time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station. 
+ *         LSB: 0.9313225746154785 ns
+ *         Legal value in [0..1073741823]
+ */
+public void settime_reception_position_highprecision( int time_reception_position_highprecision ) {
+    bit.checkUnsignedBitValue( time_reception_position_highprecision, 30 );
+    bit.setUnsigned( m_asterix_data, time_reception_position_highprecision, 30, 1 );
+
+    setFull();
+}
 
 //////////////////////////////////////////////////////////////
 
-    /**
-     * @brief getter for Fractional part of the time of message reception for position in the ground station.
-     *
-     * @return time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station.
-     *         LSB: 0.9313225746154785 ns
-     *         Legal value in [0..1073741823]
-     */
-    public int gettime_reception_position_highprecision() {
-        return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
-    }
+/**
+ * @brief getter for Full Second Indication
+ * 
+ * @return FSI :Full Second Indication 
+ *     0   TOMRp whole seconds = (I021/073) Whole seconds
+ *     1   TOMRp whole seconds = (I021/073) Whole seconds + 1
+ *     2   TOMRp whole seconds = (I021/073) Whole seconds - 1
+ *     3   Reserved
+ *         Legal value in [0..3]
+ */
+public int getFSI() {
+    return ( int )bit.getUnsigned( m_asterix_data, 32, 31 );
+}
+
+//////////////////////////////////////////////////////////////
+
+/**
+ * @brief getter for Fractional part of the time of message reception for position in the ground station.
+ * 
+ * @return time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station. 
+ *         LSB: 0.9313225746154785 ns
+ *         Legal value in [0..1073741823]
+ */
+public int gettime_reception_position_highprecision() {
+    return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
+}
+
 
 }
+
+

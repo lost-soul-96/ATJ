@@ -23,7 +23,7 @@ import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 import org.apache.commons.lang3.ArrayUtils;
 
-public class tstCi021_030_WarningErrorConditions extends UapBasedParent {
+public class tstCi021_030_WarningErrorConditions implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -121,9 +121,9 @@ public class tstCi021_030_WarningErrorConditions extends UapBasedParent {
             assertNotEquals(null, item.get(inx));
 
         for (int inx = 0; inx < item.getRepetitions() - 1; inx++)
-            assertEquals(item.get(inx).isFX1Set(), 1);
+            assertEquals(item.get(inx).isFX1Set(), true);
 
-        assertEquals(item.get(item.getRepetitions() - 1).isFX1Set(), 0);
+        assertEquals(item.get(item.getRepetitions() - 1).isFX1Set(), false);
 
         // get an Ci021_030_WarningErrorConditionsExtent beyond the end of the data item
         Ci021_030_WarningErrorConditionsExtent nodata = item.get(item.getRepetitions());
@@ -251,7 +251,7 @@ public class tstCi021_030_WarningErrorConditions extends UapBasedParent {
         assertEquals(start_position0, atxjStream0.count());
 
         // verify the content of the item
-        assertEquals( item.get( 0 ).getWE(), m_payload.getWE() );
+        assertEquals(item.get(0).getWE(), m_payload.getWE());
 
         // clean up
         item.clear();

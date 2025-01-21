@@ -20,7 +20,7 @@ import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 
-public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
+public class tstCi021_120_ServiceStatisticsRepetition implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -83,89 +83,94 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for TYPE
+       // Test for TYPE
 // test for minimum value
-        item.setTYPE(0);
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.isEmpty(), false );
+item.setTYPE(0);
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getcounter(), 0 );
 // test for maximum value
-        item.setTYPE(255);
-        assertEquals( item.getTYPE(), 255 );
-        assertEquals( item.isEmpty(), false );
+item.setTYPE(255);
+assertEquals( item.getTYPE(), 255 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getcounter(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for TYPE
 
 // Test for REF
 // test for minimum value
-        item.setREF(0);
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.isEmpty(), false );
+item.setREF(0);
+assertEquals( item.getREF(), 0 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getcounter(), 0 );
 // test for maximum value
-        item.setREF(1);
-        assertEquals( item.getREF(), 1 );
-        assertEquals( item.isEmpty(), false );
+item.setREF(1);
+assertEquals( item.getREF(), 1 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getcounter(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for REF
 
 // Test for Spare1
 // test for minimum value
-        item.setSpare1(0);
-        assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.isEmpty(), false );
+item.setSpare1(0);
+assertEquals( item.getSpare1(), 0 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getcounter(), 0 );
 // test for maximum value
-        item.setSpare1(127);
-        assertEquals( item.getSpare1(), 127 );
-        assertEquals( item.isEmpty(), false );
+item.setSpare1(127);
+assertEquals( item.getSpare1(), 127 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getcounter(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getcounter(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for Spare1
 
 // Test for counter
 // test for minimum value
-        item.setcounter(0L);
-        assertEquals( item.getcounter(), 0L );
-        assertEquals( item.isEmpty(), false );
+item.setcounter(0L);
+assertEquals( item.getcounter(), 0L );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getSpare1(), 0 );
 // test for maximum value
-        item.setcounter(4294967295L);
-        assertEquals( item.getcounter(), 4294967295L );
-        assertEquals( item.isEmpty(), false );
+item.setcounter(4294967295L);
+assertEquals( item.getcounter(), 4294967295L );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getTYPE(), 0 );
-        assertEquals( item.getREF(), 0 );
-        assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getREF(), 0 );
+assertEquals( item.getSpare1(), 0 );
 
-        item.clear();
+
+item.clear();
 // End test for counter
+
 
     }
 
@@ -186,51 +191,52 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
 
         // Test for TYPE
 // test for maximum value
-        item.setTYPE(255);
-        assertEquals( item.getTYPE(), 255 );
-        assertEquals( item.isEmpty(), false );
+item.setTYPE(255);
+assertEquals( item.getTYPE(), 255 );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for TYPE
 
 // Test for REF
 // test for maximum value
-        item.setREF(1);
-        assertEquals( item.getREF(), 1 );
-        assertEquals( item.isEmpty(), false );
+item.setREF(1);
+assertEquals( item.getREF(), 1 );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for REF
 
 // Test for Spare1
 // test for maximum value
-        item.setSpare1(127);
-        assertEquals( item.getSpare1(), 127 );
-        assertEquals( item.isEmpty(), false );
+item.setSpare1(127);
+assertEquals( item.getSpare1(), 127 );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for Spare1
 
 // Test for counter
 // test for maximum value
-        item.setcounter(4294967295L);
-        assertEquals( item.getcounter(), 4294967295L );
-        assertEquals( item.isEmpty(), false );
+item.setcounter(4294967295L);
+assertEquals( item.getcounter(), 4294967295L );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for counter
+
 
     }
 
@@ -246,60 +252,62 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item 
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for TYPE
 // test for maximum value
-        item.setTYPE(255);
-        assertEquals( item.getTYPE(), 255 );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff 00 00 00 00 00" );
-        item.clear();
+item.setTYPE(255);
+assertEquals( item.getTYPE(), 255 );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff 00 00 00 00 00" );
+item.clear();
 // End test for TYPE
 
 // Test for REF
 // test for maximum value
-        item.setREF(1);
-        assertEquals( item.getREF(), 1 );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 80 00 00 00 00" );
-        item.clear();
+item.setREF(1);
+assertEquals( item.getREF(), 1 );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 80 00 00 00 00" );
+item.clear();
 // End test for REF
 
 // Test for Spare1
 // test for maximum value
-        item.setSpare1(127);
-        assertEquals( item.getSpare1(), 127 );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 7f 00 00 00 00" );
-        item.clear();
+item.setSpare1(127);
+assertEquals( item.getSpare1(), 127 );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 7f 00 00 00 00" );
+item.clear();
 // End test for Spare1
 
 // Test for counter
 // test for maximum value
-        item.setcounter(4294967295L);
-        assertEquals( item.getcounter(), 4294967295L );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 ff ff ff ff" );
-        item.clear();
+item.setcounter(4294967295L);
+assertEquals( item.getcounter(), 4294967295L );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 ff ff ff ff" );
+item.clear();
 // End test for counter
+
+
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setcounter(4294967295L);
-        assertEquals( item.getcounter(), 4294967295L );
-        assertEquals( item.isEmpty(), false );
+item.setcounter(4294967295L);
+assertEquals( item.getcounter(), 4294967295L );
+assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -325,51 +333,52 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
         item.setUAPFRN(this, 5);
 
         // TEST 4
-        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00" );
-        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-        int start_position0 = src0.length;
-// unserialize the item
-        item.unserialize( atxjStream0 );
-// verify that all the input string has been read
-        assertEquals( start_position0, atxjStream0.count() );
+byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00" );
+AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+int start_position0 = src0.length;
+ // unserialize the item
+item.unserialize( atxjStream0 );
+ // verify that all the input string has been read
+assertEquals( start_position0, atxjStream0.count() );
 // verify the content of TYPE
-        assertEquals( item.getTYPE(), 0 );
+assertEquals( item.getTYPE(), 0 );
 // verify the content of REF
-        assertEquals( item.getREF(), 0 );
+assertEquals( item.getREF(), 0 );
 // verify the content of Spare1
-        assertEquals( item.getSpare1(), 0 );
+assertEquals( item.getSpare1(), 0 );
 // verify the content of counter
-        assertEquals( item.getcounter(), 0 );
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getcounter(), 0 );
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream0 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream0 ), -1 );
+ // clean up
+item.clear();
 
-        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff" );
-        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-        int start_position1 = src1.length;
-// unserialize the item
-        item.unserialize( atxjStream1 );
-// verify that all the input string has been read
-        assertEquals( start_position1, atxjStream1.count() );
+byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff" );
+AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+int start_position1 = src1.length;
+ // unserialize the item
+item.unserialize( atxjStream1 );
+ // verify that all the input string has been read
+assertEquals( start_position1, atxjStream1.count() );
 // verify the content of TYPE
-        assertEquals( item.getTYPE(), 255);
+assertEquals( item.getTYPE(), 255);
 // verify the content of REF
-        assertEquals( item.getREF(), 1);
+assertEquals( item.getREF(), 1);
 // verify the content of Spare1
-        assertEquals( item.getSpare1(), 127);
+assertEquals( item.getSpare1(), 127);
 // verify the content of counter
-        assertEquals( item.getcounter(), 4294967295L);
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getcounter(), 4294967295L);
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream1 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream1 ), -1 );
+ // clean up
+item.clear();
+
 
     }
 
@@ -390,9 +399,9 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
 
         // set the item
         item_src.setTYPE(254 );
-        item_src.setREF(1 );
-        item_src.setSpare1(125 );
-        item_src.setcounter(4294967292L );
+item_src.setREF(1 );
+item_src.setSpare1(125 );
+item_src.setcounter(4294967292L );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -409,13 +418,14 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
 
         // verify the correctness of the assignment
         // verify the content of TYPE
-        assertEquals( item_dst.getTYPE(), 254);
+assertEquals( item_dst.getTYPE(), 254);
 // verify the content of REF
-        assertEquals( item_dst.getREF(), 1);
+assertEquals( item_dst.getREF(), 1);
 // verify the content of Spare1
-        assertEquals( item_dst.getSpare1(), 125);
+assertEquals( item_dst.getSpare1(), 125);
 // verify the content of counter
-        assertEquals( item_dst.getcounter(), 4294967292L);
+assertEquals( item_dst.getcounter(), 4294967292L);
+
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -434,9 +444,9 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-
-        // self assignement
-        item_dst.set(item_dst);
+		
+		// self assignement
+		item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -455,9 +465,10 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
         item_src.setUAPFRN(this, 10);
         // set the item
         item_src.setTYPE(244 );
-        item_src.setREF(1 );
-        item_src.setSpare1(115 );
-        item_src.setcounter(4294967282L );
+item_src.setREF(1 );
+item_src.setSpare1(115 );
+item_src.setcounter(4294967282L );
+
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -467,13 +478,14 @@ public class tstCi021_120_ServiceStatisticsRepetition extends UapBasedParent {
         Ci021_120_ServiceStatisticsRepetition item_dst = new Ci021_120_ServiceStatisticsRepetition(item_src);
 
         // verify the content of TYPE
-        assertEquals( item_dst.getTYPE(), 244);
+assertEquals( item_dst.getTYPE(), 244);
 // verify the content of REF
-        assertEquals( item_dst.getREF(), 1);
+assertEquals( item_dst.getREF(), 1);
 // verify the content of Spare1
-        assertEquals( item_dst.getSpare1(), 115);
+assertEquals( item_dst.getSpare1(), 115);
 // verify the content of counter
-        assertEquals( item_dst.getcounter(), 4294967282L);
+assertEquals( item_dst.getcounter(), 4294967282L);
+
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

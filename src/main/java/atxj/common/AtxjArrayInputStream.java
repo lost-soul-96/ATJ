@@ -27,6 +27,11 @@ public class AtxjArrayInputStream {
             m_current_position = position;
     }
 
+    /** */
+    public void reset() {
+        m_current_position = 0;
+    }
+
     /**
      * @return
      */

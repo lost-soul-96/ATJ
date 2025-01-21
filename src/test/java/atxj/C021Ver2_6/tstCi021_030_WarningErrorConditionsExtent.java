@@ -20,7 +20,7 @@ import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 
-public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
+public class tstCi021_030_WarningErrorConditionsExtent implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -83,20 +83,22 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for WE
+       // Test for WE
 // test for minimum value
-        item.setWE(0);
-        assertEquals( item.getWE(), 0 );
-        assertEquals( item.isEmpty(), false );
+item.setWE(0);
+assertEquals( item.getWE(), 0 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 // test for maximum value
-        item.setWE(127);
-        assertEquals( item.getWE(), 127 );
-        assertEquals( item.isEmpty(), false );
+item.setWE(127);
+assertEquals( item.getWE(), 127 );
+assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
-        item.clear();
+
+item.clear();
 // End test for WE
+
 
     }
 
@@ -117,15 +119,16 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
 
         // Test for WE
 // test for maximum value
-        item.setWE(127);
-        assertEquals( item.getWE(), 127 );
-        assertEquals( item.isEmpty(), false );
+item.setWE(127);
+assertEquals( item.getWE(), 127 );
+assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-        assertTrue( !m_uap.to_string().isEmpty() );
-        item.clear();
+assertTrue( !m_uap.to_string().isEmpty() );
+item.clear();
 // check that uap is empty
-        assertTrue( m_uap.to_string().isEmpty() );
+assertTrue( m_uap.to_string().isEmpty() );
 // End test for WE
+
 
     }
 
@@ -141,27 +144,29 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item 
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for WE
 // test for maximum value
-        item.setWE(127);
-        assertEquals( item.getWE(), 127 );
-        assertEquals( item.isEmpty(), false );
-        serial.reset();
-        item.serialize( serial );
-        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "fe" );
-        item.clear();
+item.setWE(127);
+assertEquals( item.getWE(), 127 );
+assertEquals( item.isEmpty(), false );
+serial.reset();
+item.serialize( serial );
+assertEquals( utils.byteArray2HexString(serial.toByteArray()), "fe" );
+item.clear();
 // End test for WE
+
+
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setWE(127);
-        assertEquals( item.getWE(), 127 );
-        assertEquals( item.isEmpty(), false );
+item.setWE(127);
+assertEquals( item.getWE(), 127 );
+assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -187,39 +192,40 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
         item.setUAPFRN(this, 5);
 
         // TEST 4
-        byte[] src0 = utils.hexString2ByteArray( "00" );
-        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-        int start_position0 = src0.length;
-// unserialize the item
-        item.unserialize( atxjStream0 );
-// verify that all the input string has been read
-        assertEquals( start_position0, atxjStream0.count() );
+byte[] src0 = utils.hexString2ByteArray( "00" );
+AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+int start_position0 = src0.length;
+ // unserialize the item
+item.unserialize( atxjStream0 );
+ // verify that all the input string has been read
+assertEquals( start_position0, atxjStream0.count() );
 // verify the content of WE
-        assertEquals( item.getWE(), 0 );
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getWE(), 0 );
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream0 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream0 ), -1 );
+ // clean up
+item.clear();
 
-        byte[] src1 = utils.hexString2ByteArray( "fe" );
-        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-        int start_position1 = src1.length;
-// unserialize the item
-        item.unserialize( atxjStream1 );
-// verify that all the input string has been read
-        assertEquals( start_position1, atxjStream1.count() );
+byte[] src1 = utils.hexString2ByteArray( "fe" );
+AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+int start_position1 = src1.length;
+ // unserialize the item
+item.unserialize( atxjStream1 );
+ // verify that all the input string has been read
+assertEquals( start_position1, atxjStream1.count() );
 // verify the content of WE
-        assertEquals( item.getWE(), 127);
-// verify that UAP has been set
-        assertEquals( m_uap.isEmpty(), false );
+assertEquals( item.getWE(), 127);
+ // verify that UAP has been set
+assertEquals( m_uap.isEmpty(), false );
 
-// read it again => overflow: all data have been already read
-        assertEquals( item.unserialize( atxjStream1 ), -1 );
-// clean up
-        item.clear();
+ // read it again => overflow: all data have been already read
+assertEquals( item.unserialize( atxjStream1 ), -1 );
+ // clean up
+item.clear();
+
 
     }
 
@@ -256,7 +262,8 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
 
         // verify the correctness of the assignment
         // verify the content of WE
-        assertEquals( item_dst.getWE(), 126);
+assertEquals( item_dst.getWE(), 126);
+
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -275,9 +282,9 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-
-        // self assignement
-        item_dst.set(item_dst);
+		
+		// self assignement
+		item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -297,6 +304,7 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
         // set the item
         item_src.setWE(116 );
 
+
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
         assertEquals(m_uap.to_string(), "00000001 00100000");
@@ -305,7 +313,8 @@ public class tstCi021_030_WarningErrorConditionsExtent extends UapBasedParent {
         Ci021_030_WarningErrorConditionsExtent item_dst = new Ci021_030_WarningErrorConditionsExtent(item_src);
 
         // verify the content of WE
-        assertEquals( item_dst.getWE(), 116);
+assertEquals( item_dst.getWE(), 116);
+
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

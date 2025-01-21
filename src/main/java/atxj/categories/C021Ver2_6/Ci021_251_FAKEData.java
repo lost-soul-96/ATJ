@@ -10,17 +10,20 @@ import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 
+
 /**
  * @brief Class Ci021_251_FAKEData 'FAKE Data'
  *  Fake definition
- * Note:
+ * Note: 
 fake note
  */
+
+
 
 public class Ci021_251_FAKEData implements UapBasedChild {
 
     protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
+    protected int             m_frn = 0xff;
 
     protected ArrayList<Ci021_251_FAKEDataRepetition> m_array = new ArrayList<Ci021_251_FAKEDataRepetition>();
 
@@ -33,8 +36,8 @@ public class Ci021_251_FAKEData implements UapBasedChild {
     }
 
     //////////////////////////////////////////////////////////////////////////
-
-    /**
+    
+	/**
      * @brief copy constructor
      *
      */
@@ -59,25 +62,26 @@ public class Ci021_251_FAKEData implements UapBasedChild {
         for ( Ci021_251_FAKEDataRepetition inx : other.m_array )
             m_array.add( new Ci021_251_FAKEDataRepetition(inx) );
 
-        if (m_parent != null) {
-            if (isEmpty())
-                m_parent.resetFRN(m_frn);
-            else
-                m_parent.setFRN(m_frn);
-        }
+		if (m_parent != null) {
+			if (isEmpty())
+				m_parent.resetFRN(m_frn);
+			else
+				m_parent.setFRN(m_frn);
+		}
 
         return this;
     }
-
+    
     //////////////////////////////////////////////////////////////
 
     public void clear() {
         m_array.clear();
-        if ( m_parent != null )
-            m_parent.resetFRN( m_frn );
+		if ( m_parent != null )
+		   m_parent.resetFRN( m_frn ); 
     }
 
-    //////////////////////////////////////////////////////////////////////////
+
+	//////////////////////////////////////////////////////////////////////////
 
     /**
      * @brief write the class data into an output string
@@ -88,146 +92,152 @@ public class Ci021_251_FAKEData implements UapBasedChild {
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize( AtxjArrayOutputStream output_stream ) {
+	public int serialize( AtxjArrayOutputStream output_stream ) {
+	
+		int marked_position = output_stream.count();
 
-        int marked_position = output_stream.count();
+		
+		if ( output_stream.available() < 1 )
+			return -1;
 
-        if ( output_stream.available() < 1 )
-            return -1;
+		if (isEmpty())
+			return 0;
 
-        if (isEmpty())
-            return 0;
+		output_stream.write(m_array.size());
 
-        output_stream.write(m_array.size());
+		for ( int inx = 0; inx < m_array.size(); ++inx ) {
+			int len = m_array.get(inx).serialize( output_stream );
+			if ( len == -1 ) {
+				output_stream.rollback( marked_position );
+				return -1;
+			}
+		}
 
-        for ( int inx = 0; inx < m_array.size(); ++inx ) {
-            int len = m_array.get(inx).serialize( output_stream );
-            if ( len == -1 ) {
-                output_stream.rollback( marked_position );
-                return -1;
-            }
-        }
+		
+		return ( output_stream.count() - marked_position );
+	}
 
-        return ( output_stream.count() - marked_position );
-    }
-
-    //////////////////////////////////////////////////////////////////////////
+	//////////////////////////////////////////////////////////////////////////
 
     /**
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     *
+     * 
      * @return
-     *         0 ok
+     *          >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
-    public int unserialize( AtxjArrayInputStream input_stream ) {
+	public int unserialize( AtxjArrayInputStream input_stream ) {
+	
+		int marked_position = input_stream.count();
+		
+		clear();
 
-        int marked_position = input_stream.count();
+		int repetitions = input_stream.read();
+		
+		if (repetitions < 0) {
+			input_stream.rollback(marked_position);
+			return -1; // error: read overflow
+		}
 
-        clear();
+		
+		for ( int inx = 0; inx < repetitions; inx++ ) {
+			Ci021_251_FAKEDataRepetition tmp = new Ci021_251_FAKEDataRepetition();
+			int                  len = tmp.unserialize( input_stream );
+			if ( len == -1 ) {
+				input_stream.rollback(marked_position);
+				return -1; // overflow: no more data
+			}
+			m_array.add( tmp );
+		}
 
-        int repetitions = input_stream.read();
+		
+		if (!isEmpty()) {
+			if (m_parent != null)
+				m_parent.setFRN(m_frn);
+		}
 
-        if (repetitions < 0) {
-            input_stream.rollback(marked_position);
-            return -1; // error wrong number of repetitions
-        }
 
-        for ( int inx = 0; inx < repetitions; inx++ ) {
-            Ci021_251_FAKEDataRepetition tmp = new Ci021_251_FAKEDataRepetition();
-            int len = tmp.unserialize( input_stream );
-            if ( len == -1 ) {
-                input_stream.rollback(marked_position);
-                return -1; // overflow: no more data
-            }
-            m_array.add( tmp );
-        }
+		return ( input_stream.count() - marked_position );
+	}
 
-        if (!isEmpty()) {
-            if (m_parent != null)
-                m_parent.setFRN(m_frn);
-        }
+	//////////////////////////////////////////////////////////////////////////
 
-        return ( input_stream.count() - marked_position );
-    }
+	public boolean isEmpty() {
+		return (m_array.size() == 0);
+	}
 
-    //////////////////////////////////////////////////////////////////////////
+	//////////////////////////////////////////////////////////////
 
-    public boolean isEmpty() {
-        return (m_array.size() == 0);
-    }
+	/**
+	 * @brief set the parent and the frn (Field Reference Number)
+	 *        of this data item into the UAP of the parent object
+	 *
+	 * @param parent object that has a UAP
+	 * @param frn    index inside the UAP of the parent
+	 */
+	public void setUAPFRN(UapBasedParent parent, int frn) {
+		m_parent = parent;
+		m_frn = frn;
+	}
 
-    //////////////////////////////////////////////////////////////
+	//////////////////////////////////////////////////////////////
 
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
-    }
-
-    //////////////////////////////////////////////////////////////
-
-    // std::string to_string( int ident_chars )
-    // {
-    //	std::string to_be_written;
-    //	std::string identation( ident_chars * 3, ' ' );
-    //
-    //	// to_be_written += identation + "251, FAKE Data\n";
+	// std::string to_string( int ident_chars )
+	// {
+	// 		std::string to_be_written;
+	// 		std::string identation( ident_chars * 3, ' ' );
+	// 		
+	// 		// to_be_written += identation + "251, FAKE Data\n";
 // identation += "   ";
 
-    //
-    //	to_be_written += identation + "Repetitions: " + std::to_string( m_array.size() ) + "\n";
-    //
-    //	int counter = 1;
-    //	for ( Ci021_251_FAKEDataRepetition inx : m_array )
-    //	{
-    //	to_be_written += identation + "   #" + std::to_string( counter++ ) + "\n";
-    //	to_be_written += inx.to_string( ident_chars + 1 );
-    //	}
-    //
-    //	return to_be_written;
-    // }
 
-    //////////////////////////////////////////////////////////////////////////
+	// 		
+	// 		to_be_written += identation + "Repetitions: " + std::to_string( m_array.size() ) + "\n";
+	// 		
+	// 		int counter = 1;
+	// 		for ( Ci021_251_FAKEDataRepetition inx : m_array )
+	// 		{
+	// 			to_be_written += identation + "   #" + std::to_string( counter++ ) + "\n";
+	// 			to_be_written += inx.to_string( ident_chars + 1 );
+	// 		}
+	// 		
+	// 		return to_be_written;
+	// }
 
-    public int add(final Ci021_251_FAKEDataRepetition data) {
+	//////////////////////////////////////////////////////////////////////////
 
-        if (m_array.size() < 255) {
-            m_array.add( new Ci021_251_FAKEDataRepetition(data) );
+	public int add(final Ci021_251_FAKEDataRepetition data) {
 
-            if (m_array.size() == 1 && m_parent != null)
-                m_parent.setFRN(m_frn);
-            return 0;
-        } else
-            return -2;
-    }
+		if (m_array.size() < 255) {
+			m_array.add( new Ci021_251_FAKEDataRepetition(data) );
 
-    //////////////////////////////////////////////////////////////////////////
+			if (m_array.size() == 1 && m_parent != null)
+				m_parent.setFRN(m_frn);
+			return 0;
+		} else
+			return -2;
+	}
 
-    public int getRepetitions() {
-        return m_array.size();
-    }
+	//////////////////////////////////////////////////////////////////////////
 
-    //////////////////////////////////////////////////////////////////////////
+	public int getRepetitions() {
+		return m_array.size();
+	}
 
-    public Ci021_251_FAKEDataRepetition get( int inx ) {
-        if ( inx < m_array.size() )
-            return m_array.get(inx); // TODO copy ?
+	//////////////////////////////////////////////////////////////////////////
 
-        return null;
-    }
+	public Ci021_251_FAKEDataRepetition get( int inx ) {
+		if ( inx < m_array.size() )
+			return m_array.get(inx); // TODO copy ?
+			
+		return null;
+	}
 
-    //////////////////////////////////////////////////////////////
+	//////////////////////////////////////////////////////////////
 
-    public static boolean mandatory() {
-        return true;
-    }
+	public static boolean mandatory() {
+		return true;
+	}
 }

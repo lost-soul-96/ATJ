@@ -13,7 +13,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-public class Ci010_010_DataSourceIdentifierTest extends UapBasedParent {
+public class Ci010_010_DataSourceIdentifierTest implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 

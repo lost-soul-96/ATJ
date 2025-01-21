@@ -8,7 +8,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-public class AtxjSpecialPurposeTest extends UapBasedParent {
+public class AtxjSpecialPurposeTest implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -70,7 +70,7 @@ public class AtxjSpecialPurposeTest extends UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        byte[] in_data = {5, 6, 7, 8, 9};
+        byte[] in_data = { 5, 6, 7, 8, 9 };
 
         // good setSP
         item.setSP(in_data);
@@ -93,7 +93,7 @@ public class AtxjSpecialPurposeTest extends UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        byte[] in_data = {5, 6, 7, 8, 9};
+        byte[] in_data = { 5, 6, 7, 8, 9 };
 
         item.setSP(in_data);
         byte[] out_data = item.getSP();

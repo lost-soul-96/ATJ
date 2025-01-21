@@ -23,7 +23,7 @@ import atxj.common.UapBasedParent;
 import atxj.utils.utils;
 import org.apache.commons.lang3.ArrayUtils;
 
-public class tstCi021_120_ServiceStatistics extends UapBasedParent {
+public class tstCi021_120_ServiceStatistics implements UapBasedParent {
 
     protected Uap m_uap = new Uap(32);
 
@@ -51,12 +51,14 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         m_payload = new Ci021_120_ServiceStatisticsRepetition();
 
         m_payload.setTYPE(255);
-        m_payload.setREF(1);
-        m_payload.setSpare1(127);
-        m_payload.setcounter(4294967295L);
+m_payload.setREF(1);
+m_payload.setSpare1(127);
+m_payload.setcounter(4294967295L);
+
 
         // set the payload string representation
         m_serialized_payload_string = "ff ff ff ff ff ff";
+
 
         // payload binary representation
         m_serialized_payload_bytes = utils.hexString2ByteArray(m_serialized_payload_string);
@@ -119,9 +121,11 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
+
+
         // get an Ci021_120_ServiceStatisticsRepetition beyond the end of the data item
         Ci021_120_ServiceStatisticsRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata);
+        assertEquals(null, nodata); 
     }
 
     ///////////////////////////////////////////////////////////
@@ -144,9 +148,11 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
+
+
         // get an Ci021_120_ServiceStatisticsRepetition beyond the end of the data item
         Ci021_120_ServiceStatisticsRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata);
+        assertEquals(null, nodata); 
     }
 
     ///////////////////////////////////////////////////////////
@@ -165,6 +171,9 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         assertTrue(m_uap.to_string().isEmpty());
 
         // TEST 2
+
+
+
 
         // Add an item
         item.add(m_payload);
@@ -221,7 +230,7 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         //////////////
         // serialize overflow
         serial = new AtxjArrayOutputStream(serial_expected.length);
-
+        
         item.add(m_payload);
         // first serialization: enough room
         assertTrue(item.serialize(serial) == serial_expected.length);
@@ -262,12 +271,13 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-
+        
         // verify the content of the item
         assertEquals( item.get( 0 ).getTYPE(), m_payload.getTYPE() );
-        assertEquals( item.get( 0 ).getREF(), m_payload.getREF() );
-        assertEquals( item.get( 0 ).getSpare1(), m_payload.getSpare1() );
-        assertEquals( item.get( 0 ).getcounter(), m_payload.getcounter() );
+assertEquals( item.get( 0 ).getREF(), m_payload.getREF() );
+assertEquals( item.get( 0 ).getSpare1(), m_payload.getSpare1() );
+assertEquals( item.get( 0 ).getcounter(), m_payload.getcounter() );
+
 
         // clean up
         item.clear();
@@ -319,8 +329,9 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-
+        
         // verify the content of the item
+        
 
         // clean up
         item.clear();
@@ -345,7 +356,7 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         // No enough data into the stream
         atxjStream2.read();
         assertEquals(item.unserialize(atxjStream2), -1);
-        assertEquals(item.isEmpty(), true);
+        assertEquals(item.isEmpty(), true); 
 
         // 0 repetitions
         src2 = new byte[] { (byte) 0 };
@@ -353,6 +364,8 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
         assertEquals(item.unserialize(atxjStream2), 1);
         assertEquals(item.isEmpty(), true);
     }
+
+
 
     ///////////////////////////////////////////////////////////
     @Test
@@ -386,9 +399,10 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getTYPE(), item_src.get(0).getTYPE());
-        assertEquals(item_dst.get(0).getREF(), item_src.get(0).getREF());
-        assertEquals(item_dst.get(0).getSpare1(), item_src.get(0).getSpare1());
-        assertEquals(item_dst.get(0).getcounter(), item_src.get(0).getcounter());
+assertEquals(item_dst.get(0).getREF(), item_src.get(0).getREF());
+assertEquals(item_dst.get(0).getSpare1(), item_src.get(0).getSpare1());
+assertEquals(item_dst.get(0).getcounter(), item_src.get(0).getcounter());
+
 
         ///////////////////////////////////////
         // Verify that clearing the item_dst, the UAP does not change
@@ -450,9 +464,10 @@ public class tstCi021_120_ServiceStatistics extends UapBasedParent {
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getTYPE(), item_src.get(0).getTYPE());
-        assertEquals(item_dst.get(0).getREF(), item_src.get(0).getREF());
-        assertEquals(item_dst.get(0).getSpare1(), item_src.get(0).getSpare1());
-        assertEquals(item_dst.get(0).getcounter(), item_src.get(0).getcounter());
+assertEquals(item_dst.get(0).getREF(), item_src.get(0).getREF());
+assertEquals(item_dst.get(0).getSpare1(), item_src.get(0).getSpare1());
+assertEquals(item_dst.get(0).getcounter(), item_src.get(0).getcounter());
+
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

@@ -2,7 +2,6 @@ package atxj.common;
 
 import static org.junit.Assert.assertTrue;
 
-import java.io.ByteArrayInputStream;
 import java.util.Arrays;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
@@ -12,7 +11,8 @@ import org.junit.jupiter.api.Test;
 public class cuapTest {
 
     @BeforeEach
-    void init() {}
+    void init() {
+    }
 
     @Test
     @DisplayName("size of the uap")
@@ -159,7 +159,7 @@ public class cuapTest {
         byte[] dst = output.toByteArray();
 
         // unserialize
-        ByteArrayInputStream input = new ByteArrayInputStream(dst);
+        AtxjArrayInputStream input = new AtxjArrayInputStream(dst);
         Uap dst_uap = new Uap(32);
         assertTrue(dst_uap.unserialize(input) == 3);
 
@@ -184,7 +184,7 @@ public class cuapTest {
         // cuap.MAX_UAP_LEN
         /////////////////////////////////////////////////////////////////////////
         Uap dst_uap = new Uap(24);
-        ByteArrayInputStream input = new ByteArrayInputStream(output.toByteArray());
+        AtxjArrayInputStream input = new AtxjArrayInputStream(output.toByteArray());
 
         // no overflow
         assertTrue(dst_uap.unserialize(input) == uap.size());
@@ -192,14 +192,14 @@ public class cuapTest {
         /////////////////////////////////////////////////////////////////////////
         byte[] ovf_input = new byte[Uap.MAX_UAP_LEN];
         Arrays.fill(ovf_input, (byte) 1);
-        input = new ByteArrayInputStream(ovf_input);
+        input = new AtxjArrayInputStream(ovf_input);
 
         // overflow
         assertTrue(dst_uap.unserialize(input) == -1);
 
         /////////////////////////////////////////////////////////////////////////
         ovf_input[Uap.MAX_UAP_LEN - 1] = 0;
-        input = new ByteArrayInputStream(ovf_input);
+        input = new AtxjArrayInputStream(ovf_input);
 
         // NO overflow
         assertTrue(dst_uap.unserialize(input) == Uap.MAX_UAP_LEN);
