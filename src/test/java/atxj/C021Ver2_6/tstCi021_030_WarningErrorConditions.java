@@ -251,7 +251,7 @@ public class tstCi021_030_WarningErrorConditions implements UapBasedParent {
         assertEquals(start_position0, atxjStream0.count());
 
         // verify the content of the item
-        assertEquals(item.get(0).getWE(), m_payload.getWE());
+        assertEquals( item.get( 0 ).getWE(), m_payload.getWE() );
 
         // clean up
         item.clear();

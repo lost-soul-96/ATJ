@@ -48,6 +48,9 @@ public class Uap {
      */
     public Uap set(final Uap other) {
 
+        if (this == other)
+            return this;
+
         m_max_number_of_bits = other.m_max_number_of_bits;
         m_length = other.m_length;
         m_max_number_of_bits = other.m_max_number_of_bits;
@@ -113,11 +116,13 @@ public class Uap {
     }
 
     /**
-     * @brief reset the bit (writte as 0) at the position position number The
+     * @brief reset the bit (written as 0) at the position position number The
      *        left-most position is 0
-     *        The righ-most position is ( sizeof( m_uap ) * 8 ) - 1 Ex: octets vs
-     *        position number Octets:
-     *        16 1 +------------------------+ | left | ........| right |
+     *        The righ-most position is ( sizeof( m_uap ) * 8 ) - 1
+     *        Ex: octets vs position number
+     *        Octets: 16 1
+     *        +------------------------+
+     *        | left | ........| right |
      *        +------------------------+
      *        Position: 0 15
      * @param position_number if position_number > right-most position a failure is
@@ -165,10 +170,11 @@ public class Uap {
      * @param position_number
      * @return int: 1 the position is set, else 0
      *         <p>
-     *         Ex: bit vs position number bits: 16 1 +------------------------+ |
-     *         left | ........|
-     *         right | +------------------------+ Position: 0 15
-     * @return 0/1 : the bits at position_number is returned
+     *         Ex: bit vs position number bits: 16 1
+     *         +------------------------+
+     *         | left | ........| right |
+     *         +------------------------+
+     *         Position: 0 15
      */
     public int getPosition(int position_number) {
         if (position_number >= m_max_number_of_bits)
@@ -234,24 +240,29 @@ public class Uap {
      */
     public int unserialize(AtxjArrayInputStream input) {
 
+        int marked_position = input.count();
         this.clear();
 
-        if (m_length > input.available())
-            return -1; // overflow
-
-        for (m_length = 0; input.available() != 0;) {
+        do {
             // read the current byte
             int tmp = input.read();
+            if (tmp < 0) {
+                input.rollback(marked_position);
+                return -1;
+            }
+
             m_uap[m_length++] = (byte) tmp;
 
-            if (m_length == m_uap.length)
-                if ((tmp & 1) == 1)
-                    return -1; // overflow
-                else
-                    break;
-            else if ((tmp & 1) == 0)
+            if ((tmp & 1) == 0 || ( m_fixed_length && m_length == m_max_bytes))
                 break;
-        }
+            else {
+                if (m_length == m_uap.length) {
+                    input.rollback(marked_position);
+                    return -1;
+                }
+            }
+
+        } while (true);
 
         return (m_length);
     }

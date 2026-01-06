@@ -83,16 +83,14 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-       // Test for TI
-item.setTI( Arrays.copyOfRange(m_string, 0,6));
-assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
-assertEquals( item.isEmpty(), false );
+        // Test for TI
+        item.setTI( Arrays.copyOfRange(m_string, 0,6));
+        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
-
-item.clear();
+        item.clear();
 // End test for TI
-
 
     }
 
@@ -112,16 +110,15 @@ item.clear();
         assertTrue(m_uap.to_string().isEmpty());
 
         // Test for TI
-item.setTI( Arrays.copyOfRange(m_string, 0,6));
-assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
-assertEquals( item.isEmpty(), false );
+        item.setTI( Arrays.copyOfRange(m_string, 0,6));
+        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TI
-
 
     }
 
@@ -137,27 +134,25 @@ assertTrue( m_uap.to_string().isEmpty() );
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item 
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for TI
-item.setTI( Arrays.copyOfRange(m_string, 0,6));
-assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff ff ff ff ff" );
-item.clear();
+        item.setTI( Arrays.copyOfRange(m_string, 0,6));
+        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff ff ff ff ff" );
+        item.clear();
 // End test for TI
-
-
 
         // test for serialize overflow
         serial.reset();
         item.setTI( Arrays.copyOfRange(m_string, 0,6));
-assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
-assertEquals( item.isEmpty(), false );
+        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -183,40 +178,39 @@ assertEquals( item.isEmpty(), false );
         item.setUAPFRN(this, 5);
 
         // TEST 4
-byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00" );
-AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-int start_position0 = src0.length;
- // unserialize the item
-item.unserialize( atxjStream0 );
- // verify that all the input string has been read
-assertEquals( start_position0, atxjStream0.count() );
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
 // verify the content of TI
-assertEquals( utils.byteArray2HexString(item.getTI()), "00 00 00 00 00 00");
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( utils.byteArray2HexString(item.getTI()), "00 00 00 00 00 00");
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream0 ), -1 );
- // clean up
-item.clear();
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
 
-byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff" );
-AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-int start_position1 = src1.length;
- // unserialize the item
-item.unserialize( atxjStream1 );
- // verify that all the input string has been read
-assertEquals( start_position1, atxjStream1.count() );
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
 // verify the content of TI
-assertEquals( utils.byteArray2HexString(item.getTI()), "ff ff ff ff ff ff");
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( utils.byteArray2HexString(item.getTI()), "ff ff ff ff ff ff");
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream1 ), -1 );
- // clean up
-item.clear();
-
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 
@@ -253,8 +247,7 @@ item.clear();
 
         // verify the correctness of the assignment
         // verify the content of TI
-assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
-
+        assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -273,9 +266,9 @@ assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-		
-		// self assignement
-		item_dst.set(item_dst);
+
+        // self assignement
+        item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -295,7 +288,6 @@ assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
         // set the item
         item_src.setTI( utils.getByteArray(6, 0xff ) );
 
-
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
         assertEquals(m_uap.to_string(), "00000001 00100000");
@@ -304,8 +296,7 @@ assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
         Ci021_170_TargetIdentification item_dst = new Ci021_170_TargetIdentification(item_src);
 
         // verify the content of TI
-assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
-
+        assertEquals( utils.byteArray2HexString(item_dst.getTI()), "ff ff ff ff ff ff");
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

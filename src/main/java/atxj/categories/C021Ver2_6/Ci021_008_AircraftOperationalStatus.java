@@ -14,17 +14,16 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_008_AircraftOperationalStatus 'Aircraft Operational Status'
  *  Identification of the operational services available in the aircraft while airborne.
- * Note: 
+ * Note:
 - Additional Aircraft Status Information is available in the Reserved
                   Expansion Field of Category 021.
  */
-
 
 public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
 
     static final private int SIZE = 1;
 
-    protected byte[] m_asterix_data  = new byte[SIZE];
+    protected byte[] m_asterix_data = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -49,7 +48,6 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
     public Ci021_008_AircraftOperationalStatus() {
     }
 
-
     /**
      * @brief copy constructor
      *
@@ -71,7 +69,7 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
     public Ci021_008_AircraftOperationalStatus set(final Ci021_008_AircraftOperationalStatus other) {
 
         if (this == other)
-           return this;
+            return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -112,7 +110,7 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     * 
+     *
      * @return
      *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
@@ -160,7 +158,7 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     * 
+     *
      */
     public static boolean mandatory() {
         return false;
@@ -178,242 +176,238 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_008_AircraftOperationalStatus::to_string( int ident_chars ) 
+    // String Ci021_008_AircraftOperationalStatus::to_string( int ident_chars )
     // {
-    //     String to_be_written; 
-    //     String identation(ident_chars * 3, ' '); 
+    // String to_be_written;
+    // String identation(ident_chars * 3, ' ');
     //
-    //     // CLASS_PRINTER
-    //     return to_be_written;
+    // // CLASS_PRINTER
+    // return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-
     //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for TCAS Resolution Advisory Active
- * 
- * @param RA :TCAS Resolution Advisory Active 
- *     0   TCAS II or ACAS RA not active
- *     1   TCAS RA active
- *         Legal value in [0..1]
- */
-public void setRA( int RA ) {
-    bit.checkUnsignedBitValue( RA, 1 );
-    bit.setUnsigned( m_asterix_data, RA, 8, 8 );
+    /**
+     * @brief setter for TCAS Resolution Advisory Active
+     *
+     * @param RA :TCAS Resolution Advisory Active
+     *     0   TCAS II or ACAS RA not active
+     *     1   TCAS RA active
+     *         Legal value in [0..1]
+     */
+    public void setRA( int RA ) {
+        bit.checkUnsignedBitValue( RA, 1 );
+        bit.setUnsigned( m_asterix_data, RA, 8, 8 );
 
-    setFull();
-}
-
-//////////////////////////////////////////////////////////////
-
-/**
- * @brief setter for Target Trajectory Change Report Capability
- * 
- * @param TC :Target Trajectory Change Report Capability 
- *     0   No capability for Trajectory Change Reports
- *     1   Support for TC+0 reports only
- *     2   Support for multiple TC reports
- *     3   Reserved
- *         Legal value in [0..3]
- */
-public void setTC( int TC ) {
-    bit.checkUnsignedBitValue( TC, 2 );
-    bit.setUnsigned( m_asterix_data, TC, 7, 6 );
-
-    setFull();
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for Target State Report Capability
- * 
- * @param TS :Target State Report Capability 
- *     0   No capability to support Target State Reports
- *     1   Capable of supporting target State Reports
- *         Legal value in [0..1]
- */
-public void setTS( int TS ) {
-    bit.checkUnsignedBitValue( TS, 1 );
-    bit.setUnsigned( m_asterix_data, TS, 5, 5 );
+    /**
+     * @brief setter for Target Trajectory Change Report Capability
+     *
+     * @param TC :Target Trajectory Change Report Capability
+     *     0   No capability for Trajectory Change Reports
+     *     1   Support for TC+0 reports only
+     *     2   Support for multiple TC reports
+     *     3   Reserved
+     *         Legal value in [0..3]
+     */
+    public void setTC( int TC ) {
+        bit.checkUnsignedBitValue( TC, 2 );
+        bit.setUnsigned( m_asterix_data, TC, 7, 6 );
 
-    setFull();
-}
-
-//////////////////////////////////////////////////////////////
-
-/**
- * @brief setter for Air-Referenced Velocity Report Capability
- * 
- * @param ARV :Air-Referenced Velocity Report Capability 
- *     0   No capability to generate ARV-reports
- *     1   Capable of generate ARV-reports
- *         Legal value in [0..1]
- */
-public void setARV( int ARV ) {
-    bit.checkUnsignedBitValue( ARV, 1 );
-    bit.setUnsigned( m_asterix_data, ARV, 4, 4 );
-
-    setFull();
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for Cockpit Display of Traffic Information Airborne
- * 
- * @param CDTI_A :Cockpit Display of Traffic Information Airborne 
- *     0   CDTI not operational
- *     1   CDTI operational
- *         Legal value in [0..1]
- */
-public void setCDTI_A( int CDTI_A ) {
-    bit.checkUnsignedBitValue( CDTI_A, 1 );
-    bit.setUnsigned( m_asterix_data, CDTI_A, 3, 3 );
+    /**
+     * @brief setter for Target State Report Capability
+     *
+     * @param TS :Target State Report Capability
+     *     0   No capability to support Target State Reports
+     *     1   Capable of supporting target State Reports
+     *         Legal value in [0..1]
+     */
+    public void setTS( int TS ) {
+        bit.checkUnsignedBitValue( TS, 1 );
+        bit.setUnsigned( m_asterix_data, TS, 5, 5 );
 
-    setFull();
-}
-
-//////////////////////////////////////////////////////////////
-
-/**
- * @brief setter for TCAS System Status
- * 
- * @param Not_TCAS :TCAS System Status 
- *     0   TCAS operational
- *     1   TCAS not operational
- *         Legal value in [0..1]
- */
-public void setNot_TCAS( int Not_TCAS ) {
-    bit.checkUnsignedBitValue( Not_TCAS, 1 );
-    bit.setUnsigned( m_asterix_data, Not_TCAS, 2, 2 );
-
-    setFull();
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for Single Antenna
- * 
- * @param SA :Single Antenna 
- *     0   Antenna Diversity
- *     1   Single Antenna only
- *         Legal value in [0..1]
- */
-public void setSA( int SA ) {
-    bit.checkUnsignedBitValue( SA, 1 );
-    bit.setUnsigned( m_asterix_data, SA, 1, 1 );
+    /**
+     * @brief setter for Air-Referenced Velocity Report Capability
+     *
+     * @param ARV :Air-Referenced Velocity Report Capability
+     *     0   No capability to generate ARV-reports
+     *     1   Capable of generate ARV-reports
+     *         Legal value in [0..1]
+     */
+    public void setARV( int ARV ) {
+        bit.checkUnsignedBitValue( ARV, 1 );
+        bit.setUnsigned( m_asterix_data, ARV, 4, 4 );
 
-    setFull();
-}
-
-//////////////////////////////////////////////////////////////
-
-/**
- * @brief getter for TCAS Resolution Advisory Active
- * 
- * @return RA :TCAS Resolution Advisory Active 
- *     0   TCAS II or ACAS RA not active
- *     1   TCAS RA active
- *         Legal value in [0..1]
- */
-public int getRA() {
-    return ( int )bit.getUnsigned( m_asterix_data, 8, 8 );
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Target Trajectory Change Report Capability
- * 
- * @return TC :Target Trajectory Change Report Capability 
- *     0   No capability for Trajectory Change Reports
- *     1   Support for TC+0 reports only
- *     2   Support for multiple TC reports
- *     3   Reserved
- *         Legal value in [0..3]
- */
-public int getTC() {
-    return ( int )bit.getUnsigned( m_asterix_data, 7, 6 );
-}
+    /**
+     * @brief setter for Cockpit Display of Traffic Information Airborne
+     *
+     * @param CDTI_A :Cockpit Display of Traffic Information Airborne
+     *     0   CDTI not operational
+     *     1   CDTI operational
+     *         Legal value in [0..1]
+     */
+    public void setCDTI_A( int CDTI_A ) {
+        bit.checkUnsignedBitValue( CDTI_A, 1 );
+        bit.setUnsigned( m_asterix_data, CDTI_A, 3, 3 );
+
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Target State Report Capability
- * 
- * @return TS :Target State Report Capability 
- *     0   No capability to support Target State Reports
- *     1   Capable of supporting target State Reports
- *         Legal value in [0..1]
- */
-public int getTS() {
-    return ( int )bit.getUnsigned( m_asterix_data, 5, 5 );
-}
+    /**
+     * @brief setter for TCAS System Status
+     *
+     * @param Not_TCAS :TCAS System Status
+     *     0   TCAS operational
+     *     1   TCAS not operational
+     *         Legal value in [0..1]
+     */
+    public void setNot_TCAS( int Not_TCAS ) {
+        bit.checkUnsignedBitValue( Not_TCAS, 1 );
+        bit.setUnsigned( m_asterix_data, Not_TCAS, 2, 2 );
+
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Air-Referenced Velocity Report Capability
- * 
- * @return ARV :Air-Referenced Velocity Report Capability 
- *     0   No capability to generate ARV-reports
- *     1   Capable of generate ARV-reports
- *         Legal value in [0..1]
- */
-public int getARV() {
-    return ( int )bit.getUnsigned( m_asterix_data, 4, 4 );
-}
+    /**
+     * @brief setter for Single Antenna
+     *
+     * @param SA :Single Antenna
+     *     0   Antenna Diversity
+     *     1   Single Antenna only
+     *         Legal value in [0..1]
+     */
+    public void setSA( int SA ) {
+        bit.checkUnsignedBitValue( SA, 1 );
+        bit.setUnsigned( m_asterix_data, SA, 1, 1 );
+
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Cockpit Display of Traffic Information Airborne
- * 
- * @return CDTI_A :Cockpit Display of Traffic Information Airborne 
- *     0   CDTI not operational
- *     1   CDTI operational
- *         Legal value in [0..1]
- */
-public int getCDTI_A() {
-    return ( int )bit.getUnsigned( m_asterix_data, 3, 3 );
-}
+    /**
+     * @brief getter for TCAS Resolution Advisory Active
+     *
+     * @return RA :TCAS Resolution Advisory Active
+     *     0   TCAS II or ACAS RA not active
+     *     1   TCAS RA active
+     *         Legal value in [0..1]
+     */
+    public int getRA() {
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 8 );
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for TCAS System Status
- * 
- * @return Not_TCAS :TCAS System Status 
- *     0   TCAS operational
- *     1   TCAS not operational
- *         Legal value in [0..1]
- */
-public int getNot_TCAS() {
-    return ( int )bit.getUnsigned( m_asterix_data, 2, 2 );
-}
+    /**
+     * @brief getter for Target Trajectory Change Report Capability
+     *
+     * @return TC :Target Trajectory Change Report Capability
+     *     0   No capability for Trajectory Change Reports
+     *     1   Support for TC+0 reports only
+     *     2   Support for multiple TC reports
+     *     3   Reserved
+     *         Legal value in [0..3]
+     */
+    public int getTC() {
+        return ( int )bit.getUnsigned( m_asterix_data, 7, 6 );
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Single Antenna
- * 
- * @return SA :Single Antenna 
- *     0   Antenna Diversity
- *     1   Single Antenna only
- *         Legal value in [0..1]
- */
-public int getSA() {
-    return ( int )bit.getUnsigned( m_asterix_data, 1, 1 );
+    /**
+     * @brief getter for Target State Report Capability
+     *
+     * @return TS :Target State Report Capability
+     *     0   No capability to support Target State Reports
+     *     1   Capable of supporting target State Reports
+     *         Legal value in [0..1]
+     */
+    public int getTS() {
+        return ( int )bit.getUnsigned( m_asterix_data, 5, 5 );
+    }
+
+//////////////////////////////////////////////////////////////
+
+    /**
+     * @brief getter for Air-Referenced Velocity Report Capability
+     *
+     * @return ARV :Air-Referenced Velocity Report Capability
+     *     0   No capability to generate ARV-reports
+     *     1   Capable of generate ARV-reports
+     *         Legal value in [0..1]
+     */
+    public int getARV() {
+        return ( int )bit.getUnsigned( m_asterix_data, 4, 4 );
+    }
+
+//////////////////////////////////////////////////////////////
+
+    /**
+     * @brief getter for Cockpit Display of Traffic Information Airborne
+     *
+     * @return CDTI_A :Cockpit Display of Traffic Information Airborne
+     *     0   CDTI not operational
+     *     1   CDTI operational
+     *         Legal value in [0..1]
+     */
+    public int getCDTI_A() {
+        return ( int )bit.getUnsigned( m_asterix_data, 3, 3 );
+    }
+
+//////////////////////////////////////////////////////////////
+
+    /**
+     * @brief getter for TCAS System Status
+     *
+     * @return Not_TCAS :TCAS System Status
+     *     0   TCAS operational
+     *     1   TCAS not operational
+     *         Legal value in [0..1]
+     */
+    public int getNot_TCAS() {
+        return ( int )bit.getUnsigned( m_asterix_data, 2, 2 );
+    }
+
+//////////////////////////////////////////////////////////////
+
+    /**
+     * @brief getter for Single Antenna
+     *
+     * @return SA :Single Antenna
+     *     0   Antenna Diversity
+     *     1   Single Antenna only
+     *         Legal value in [0..1]
+     */
+    public int getSA() {
+        return ( int )bit.getUnsigned( m_asterix_data, 1, 1 );
+    }
+
 }
-
-
-}
-
-

@@ -14,16 +14,15 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_295_DataAges 'Data Ages'
  *  Ages of the data provided.
- * Note: 
+ * Note:
 1. In all the subfields, the maximum value indicates 'maximum value or above'.
  */
-
 
 public class Ci021_295SubfieldFSA implements UapBasedChild {
 
     static final private int SIZE = 1;
 
-    protected byte[] m_asterix_data  = new byte[SIZE];
+    protected byte[] m_asterix_data = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -48,7 +47,6 @@ public class Ci021_295SubfieldFSA implements UapBasedChild {
     public Ci021_295SubfieldFSA() {
     }
 
-
     /**
      * @brief copy constructor
      *
@@ -70,7 +68,7 @@ public class Ci021_295SubfieldFSA implements UapBasedChild {
     public Ci021_295SubfieldFSA set(final Ci021_295SubfieldFSA other) {
 
         if (this == other)
-           return this;
+            return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -111,7 +109,7 @@ public class Ci021_295SubfieldFSA implements UapBasedChild {
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     * 
+     *
      * @return
      *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
@@ -159,7 +157,7 @@ public class Ci021_295SubfieldFSA implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     * 
+     *
      */
     public static boolean mandatory() {
         return false;
@@ -177,50 +175,46 @@ public class Ci021_295SubfieldFSA implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_295SubfieldFSA::to_string( int ident_chars ) 
+    // String Ci021_295SubfieldFSA::to_string( int ident_chars )
     // {
-    //     String to_be_written; 
-    //     String identation(ident_chars * 3, ' '); 
+    // String to_be_written;
+    // String identation(ident_chars * 3, ' ');
     //
-    //     // CLASS_PRINTER
-    //     return to_be_written;
+    // // CLASS_PRINTER
+    // return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-
     //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for Age of the Final State Selected Altitude, item I021/148
- * 
- * @param FSA :Age of the Final State Selected Altitude, item I021/148 
- *         LSB: 0.1 s
- *         Legal value in [0..255]
- */
-public void setFSA( int FSA ) {
-    bit.checkUnsignedBitValue( FSA, 8 );
-    bit.setUnsigned( m_asterix_data, FSA, 8, 1 );
+    /**
+     * @brief setter for Age of the Final State Selected Altitude, item I021/148
+     *
+     * @param FSA :Age of the Final State Selected Altitude, item I021/148
+     *         LSB: 0.1 s
+     *         Legal value in [0..255]
+     */
+    public void setFSA( int FSA ) {
+        bit.checkUnsignedBitValue( FSA, 8 );
+        bit.setUnsigned( m_asterix_data, FSA, 8, 1 );
 
-    setFull();
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Age of the Final State Selected Altitude, item I021/148
- * 
- * @return FSA :Age of the Final State Selected Altitude, item I021/148 
- *         LSB: 0.1 s
- *         Legal value in [0..255]
- */
-public int getFSA() {
-    return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
+    /**
+     * @brief getter for Age of the Final State Selected Altitude, item I021/148
+     *
+     * @return FSA :Age of the Final State Selected Altitude, item I021/148
+     *         LSB: 0.1 s
+     *         Legal value in [0..255]
+     */
+    public int getFSA() {
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
+    }
+
 }
-
-
-}
-
-

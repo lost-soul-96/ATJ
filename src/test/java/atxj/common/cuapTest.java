@@ -165,7 +165,7 @@ public class cuapTest {
 
         // empty unserialize
         input.skip(input.available());
-        assertTrue(dst_uap.unserialize(input) == 0);
+        assertTrue(dst_uap.unserialize(input) == -1);
     }
 
     @Test

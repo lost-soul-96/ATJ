@@ -1,9 +1,10 @@
 package atxj.common;
 
+import java.util.Arrays;
+
 public class AtxjArrayInputStream {
 
     private byte[] m_byte_array;
-
     private int m_current_position;
 
     /**
@@ -21,13 +22,13 @@ public class AtxjArrayInputStream {
         return m_byte_array.length - m_current_position;
     }
 
-    /** */
+    /** set the start of the next write to 'position' */
     public void rollback(int position) {
         if (m_current_position > position)
             m_current_position = position;
     }
 
-    /** */
+    /** set the start of the next read to 0 */
     public void reset() {
         m_current_position = 0;
     }
@@ -75,4 +76,23 @@ public class AtxjArrayInputStream {
     public int count() {
         return m_current_position;
     }
+
+    /**
+     * @return a new byte array containing the valid bytes into
+     *         [0..m_current_position]
+     */
+    public byte[] toByteArray() {
+
+        byte[] result = Arrays.copyOf(m_byte_array, m_current_position);
+        return result;
+    }
+
+    // /**
+    // * @return a new byte array all the m_byte_array
+    // */
+    // public byte[] getByteArray() {
+
+    // byte[] result = Arrays.copyOf(m_byte_array, m_byte_array.length);
+    // return result;
+    // }
 }

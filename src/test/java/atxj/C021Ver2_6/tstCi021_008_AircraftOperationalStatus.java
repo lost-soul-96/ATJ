@@ -83,202 +83,194 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-       // Test for RA
+        // Test for RA
 // test for minimum value
-item.setRA(0);
-assertEquals( item.getRA(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setRA(0);
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setRA(1);
-assertEquals( item.getRA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setRA(1);
+        assertEquals( item.getRA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for RA
 
 // Test for TC
 // test for minimum value
-item.setTC(0);
-assertEquals( item.getTC(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTC(0);
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setTC(3);
-assertEquals( item.getTC(), 3 );
-assertEquals( item.isEmpty(), false );
+        item.setTC(3);
+        assertEquals( item.getTC(), 3 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TC
 
 // Test for TS
 // test for minimum value
-item.setTS(0);
-assertEquals( item.getTS(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTS(0);
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setTS(1);
-assertEquals( item.getTS(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTS(1);
+        assertEquals( item.getTS(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TS
 
 // Test for ARV
 // test for minimum value
-item.setARV(0);
-assertEquals( item.getARV(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setARV(0);
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setARV(1);
-assertEquals( item.getARV(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setARV(1);
+        assertEquals( item.getARV(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for ARV
 
 // Test for CDTI_A
 // test for minimum value
-item.setCDTI_A(0);
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setCDTI_A(0);
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setCDTI_A(1);
-assertEquals( item.getCDTI_A(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setCDTI_A(1);
+        assertEquals( item.getCDTI_A(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for CDTI_A
 
 // Test for Not_TCAS
 // test for minimum value
-item.setNot_TCAS(0);
-assertEquals( item.getNot_TCAS(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setNot_TCAS(0);
+        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getSA(), 0 );
 // test for maximum value
-item.setNot_TCAS(1);
-assertEquals( item.getNot_TCAS(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setNot_TCAS(1);
+        assertEquals( item.getNot_TCAS(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getSA(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getSA(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for Not_TCAS
 
 // Test for SA
 // test for minimum value
-item.setSA(0);
-assertEquals( item.getSA(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setSA(0);
+        assertEquals( item.getSA(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
 // test for maximum value
-item.setSA(1);
-assertEquals( item.getSA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setSA(1);
+        assertEquals( item.getSA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getRA(), 0 );
-assertEquals( item.getTC(), 0 );
-assertEquals( item.getTS(), 0 );
-assertEquals( item.getARV(), 0 );
-assertEquals( item.getCDTI_A(), 0 );
-assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getRA(), 0 );
+        assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTS(), 0 );
+        assertEquals( item.getARV(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for SA
-
 
     }
 
@@ -299,88 +291,87 @@ item.clear();
 
         // Test for RA
 // test for maximum value
-item.setRA(1);
-assertEquals( item.getRA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setRA(1);
+        assertEquals( item.getRA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for RA
 
 // Test for TC
 // test for maximum value
-item.setTC(3);
-assertEquals( item.getTC(), 3 );
-assertEquals( item.isEmpty(), false );
+        item.setTC(3);
+        assertEquals( item.getTC(), 3 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TC
 
 // Test for TS
 // test for maximum value
-item.setTS(1);
-assertEquals( item.getTS(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTS(1);
+        assertEquals( item.getTS(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TS
 
 // Test for ARV
 // test for maximum value
-item.setARV(1);
-assertEquals( item.getARV(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setARV(1);
+        assertEquals( item.getARV(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for ARV
 
 // Test for CDTI_A
 // test for maximum value
-item.setCDTI_A(1);
-assertEquals( item.getCDTI_A(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setCDTI_A(1);
+        assertEquals( item.getCDTI_A(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for CDTI_A
 
 // Test for Not_TCAS
 // test for maximum value
-item.setNot_TCAS(1);
-assertEquals( item.getNot_TCAS(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setNot_TCAS(1);
+        assertEquals( item.getNot_TCAS(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for Not_TCAS
 
 // Test for SA
 // test for maximum value
-item.setSA(1);
-assertEquals( item.getSA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setSA(1);
+        assertEquals( item.getSA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for SA
-
 
     }
 
@@ -396,95 +387,93 @@ assertTrue( m_uap.to_string().isEmpty() );
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item 
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for RA
 // test for maximum value
-item.setRA(1);
-assertEquals( item.getRA(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80" );
-item.clear();
+        item.setRA(1);
+        assertEquals( item.getRA(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80" );
+        item.clear();
 // End test for RA
 
 // Test for TC
 // test for maximum value
-item.setTC(3);
-assertEquals( item.getTC(), 3 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "60" );
-item.clear();
+        item.setTC(3);
+        assertEquals( item.getTC(), 3 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "60" );
+        item.clear();
 // End test for TC
 
 // Test for TS
 // test for maximum value
-item.setTS(1);
-assertEquals( item.getTS(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "10" );
-item.clear();
+        item.setTS(1);
+        assertEquals( item.getTS(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "10" );
+        item.clear();
 // End test for TS
 
 // Test for ARV
 // test for maximum value
-item.setARV(1);
-assertEquals( item.getARV(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "08" );
-item.clear();
+        item.setARV(1);
+        assertEquals( item.getARV(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "08" );
+        item.clear();
 // End test for ARV
 
 // Test for CDTI_A
 // test for maximum value
-item.setCDTI_A(1);
-assertEquals( item.getCDTI_A(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "04" );
-item.clear();
+        item.setCDTI_A(1);
+        assertEquals( item.getCDTI_A(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "04" );
+        item.clear();
 // End test for CDTI_A
 
 // Test for Not_TCAS
 // test for maximum value
-item.setNot_TCAS(1);
-assertEquals( item.getNot_TCAS(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "02" );
-item.clear();
+        item.setNot_TCAS(1);
+        assertEquals( item.getNot_TCAS(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "02" );
+        item.clear();
 // End test for Not_TCAS
 
 // Test for SA
 // test for maximum value
-item.setSA(1);
-assertEquals( item.getSA(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01" );
-item.clear();
+        item.setSA(1);
+        assertEquals( item.getSA(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01" );
+        item.clear();
 // End test for SA
-
-
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-item.setSA(1);
-assertEquals( item.getSA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setSA(1);
+        assertEquals( item.getSA(), 1 );
+        assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -510,64 +499,63 @@ assertEquals( item.isEmpty(), false );
         item.setUAPFRN(this, 5);
 
         // TEST 4
-byte[] src0 = utils.hexString2ByteArray( "00" );
-AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-int start_position0 = src0.length;
- // unserialize the item
-item.unserialize( atxjStream0 );
- // verify that all the input string has been read
-assertEquals( start_position0, atxjStream0.count() );
+        byte[] src0 = utils.hexString2ByteArray( "00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
 // verify the content of RA
-assertEquals( item.getRA(), 0 );
+        assertEquals( item.getRA(), 0 );
 // verify the content of TC
-assertEquals( item.getTC(), 0 );
+        assertEquals( item.getTC(), 0 );
 // verify the content of TS
-assertEquals( item.getTS(), 0 );
+        assertEquals( item.getTS(), 0 );
 // verify the content of ARV
-assertEquals( item.getARV(), 0 );
+        assertEquals( item.getARV(), 0 );
 // verify the content of CDTI_A
-assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getCDTI_A(), 0 );
 // verify the content of Not_TCAS
-assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getNot_TCAS(), 0 );
 // verify the content of SA
-assertEquals( item.getSA(), 0 );
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getSA(), 0 );
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream0 ), -1 );
- // clean up
-item.clear();
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
 
-byte[] src1 = utils.hexString2ByteArray( "ff" );
-AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-int start_position1 = src1.length;
- // unserialize the item
-item.unserialize( atxjStream1 );
- // verify that all the input string has been read
-assertEquals( start_position1, atxjStream1.count() );
+        byte[] src1 = utils.hexString2ByteArray( "ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
 // verify the content of RA
-assertEquals( item.getRA(), 1);
+        assertEquals( item.getRA(), 1);
 // verify the content of TC
-assertEquals( item.getTC(), 3);
+        assertEquals( item.getTC(), 3);
 // verify the content of TS
-assertEquals( item.getTS(), 1);
+        assertEquals( item.getTS(), 1);
 // verify the content of ARV
-assertEquals( item.getARV(), 1);
+        assertEquals( item.getARV(), 1);
 // verify the content of CDTI_A
-assertEquals( item.getCDTI_A(), 1);
+        assertEquals( item.getCDTI_A(), 1);
 // verify the content of Not_TCAS
-assertEquals( item.getNot_TCAS(), 1);
+        assertEquals( item.getNot_TCAS(), 1);
 // verify the content of SA
-assertEquals( item.getSA(), 1);
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getSA(), 1);
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream1 ), -1 );
- // clean up
-item.clear();
-
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 
@@ -588,12 +576,12 @@ item.clear();
 
         // set the item
         item_src.setRA(1 );
-item_src.setTC(3 );
-item_src.setTS(1 );
-item_src.setARV(1 );
-item_src.setCDTI_A(1 );
-item_src.setNot_TCAS(1 );
-item_src.setSA(1 );
+        item_src.setTC(3 );
+        item_src.setTS(1 );
+        item_src.setARV(1 );
+        item_src.setCDTI_A(1 );
+        item_src.setNot_TCAS(1 );
+        item_src.setSA(1 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -610,20 +598,19 @@ item_src.setSA(1 );
 
         // verify the correctness of the assignment
         // verify the content of RA
-assertEquals( item_dst.getRA(), 1);
+        assertEquals( item_dst.getRA(), 1);
 // verify the content of TC
-assertEquals( item_dst.getTC(), 3);
+        assertEquals( item_dst.getTC(), 3);
 // verify the content of TS
-assertEquals( item_dst.getTS(), 1);
+        assertEquals( item_dst.getTS(), 1);
 // verify the content of ARV
-assertEquals( item_dst.getARV(), 1);
+        assertEquals( item_dst.getARV(), 1);
 // verify the content of CDTI_A
-assertEquals( item_dst.getCDTI_A(), 1);
+        assertEquals( item_dst.getCDTI_A(), 1);
 // verify the content of Not_TCAS
-assertEquals( item_dst.getNot_TCAS(), 1);
+        assertEquals( item_dst.getNot_TCAS(), 1);
 // verify the content of SA
-assertEquals( item_dst.getSA(), 1);
-
+        assertEquals( item_dst.getSA(), 1);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -642,9 +629,9 @@ assertEquals( item_dst.getSA(), 1);
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-		
-		// self assignement
-		item_dst.set(item_dst);
+
+        // self assignement
+        item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -663,13 +650,12 @@ assertEquals( item_dst.getSA(), 1);
         item_src.setUAPFRN(this, 10);
         // set the item
         item_src.setRA(1 );
-item_src.setTC(3 );
-item_src.setTS(1 );
-item_src.setARV(1 );
-item_src.setCDTI_A(1 );
-item_src.setNot_TCAS(1 );
-item_src.setSA(1 );
-
+        item_src.setTC(3 );
+        item_src.setTS(1 );
+        item_src.setARV(1 );
+        item_src.setCDTI_A(1 );
+        item_src.setNot_TCAS(1 );
+        item_src.setSA(1 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -679,20 +665,19 @@ item_src.setSA(1 );
         Ci021_008_AircraftOperationalStatus item_dst = new Ci021_008_AircraftOperationalStatus(item_src);
 
         // verify the content of RA
-assertEquals( item_dst.getRA(), 1);
+        assertEquals( item_dst.getRA(), 1);
 // verify the content of TC
-assertEquals( item_dst.getTC(), 3);
+        assertEquals( item_dst.getTC(), 3);
 // verify the content of TS
-assertEquals( item_dst.getTS(), 1);
+        assertEquals( item_dst.getTS(), 1);
 // verify the content of ARV
-assertEquals( item_dst.getARV(), 1);
+        assertEquals( item_dst.getARV(), 1);
 // verify the content of CDTI_A
-assertEquals( item_dst.getCDTI_A(), 1);
+        assertEquals( item_dst.getCDTI_A(), 1);
 // verify the content of Not_TCAS
-assertEquals( item_dst.getNot_TCAS(), 1);
+        assertEquals( item_dst.getNot_TCAS(), 1);
 // verify the content of SA
-assertEquals( item_dst.getSA(), 1);
-
+        assertEquals( item_dst.getSA(), 1);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

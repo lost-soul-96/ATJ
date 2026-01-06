@@ -9,13 +9,13 @@ import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
+import atxj.utils.bit;
 
 /**
  * @brief Class Ci021_170_TargetIdentification 'Target Identification'
- *        Target (aircraft or vehicle) identification in 8 characters, as
- *        reported by the target.
- *        Note:
- * 
+ *  Target (aircraft or vehicle) identification in 8 characters, as reported by the target.
+ * Note:
+
  */
 
 public class Ci021_170_TargetIdentification implements UapBasedChild {
@@ -83,7 +83,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
     /**
      * @brief write the class data into an output string
      *
-     * @param output_stream: string where the object shall written to
+     * @param output_stream:     string where the object shall written to
      *
      * @return
      *         0 ok
@@ -108,10 +108,10 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream: string containing the input data
-     * 
+     * @param input_stream:     string containing the input data
+     *
      * @return
-     *         >=0 : number of bytes red from the input stream
+     *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -145,7 +145,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      * @brief checks if the item is empty (no data written)
      *
      * @return
-     *         true empty item (never written)
+     *         true  empty item (never written)
      *         false data item contains data
      */
     public boolean isEmpty() {
@@ -157,7 +157,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     * 
+     *
      */
     public static boolean mandatory() {
         return false;
@@ -192,21 +192,21 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
 
     /**
      * @brief setter for Target Identification
-     * 
+     *
      * @param TI :Target Identification
-     *           string containing 6 octect(s)
+     *         string containing 6 octect(s)
      */
-    public void setTI(byte[] TI) {
+    public void setTI( byte[] TI ) {
         // TODO check the input length;
-        System.arraycopy(TI, 0, m_asterix_data, 0, m_asterix_data.length);
+        System.arraycopy( TI, 0, m_asterix_data, 0, m_asterix_data.length);
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Target Identification
-     * 
+     *
      * @return TI :Target Identification
      *         string containing 6 octect(s)
      */

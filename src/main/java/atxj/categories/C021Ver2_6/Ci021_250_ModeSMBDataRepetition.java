@@ -14,17 +14,16 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_250_ModeSMBData 'Mode S MB Data'
  *  Mode S Comm B data as extracted from the aircraft transponder.
- * Note: 
+ * Note:
 1. For the transmission of BDS20, item 170 should be used.
 2. For the transmission of BDS30, item 260 is used.
  */
-
 
 public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
 
     static final private int SIZE = 8;
 
-    protected byte[] m_asterix_data  = new byte[SIZE];
+    protected byte[] m_asterix_data = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -49,7 +48,6 @@ public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
     public Ci021_250_ModeSMBDataRepetition() {
     }
 
-
     /**
      * @brief copy constructor
      *
@@ -71,7 +69,7 @@ public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
     public Ci021_250_ModeSMBDataRepetition set(final Ci021_250_ModeSMBDataRepetition other) {
 
         if (this == other)
-           return this;
+            return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -112,7 +110,7 @@ public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     * 
+     *
      * @return
      *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
@@ -160,7 +158,7 @@ public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     * 
+     *
      */
     public static boolean mandatory() {
         return true;
@@ -178,75 +176,71 @@ public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_250_ModeSMBDataRepetition::to_string( int ident_chars ) 
+    // String Ci021_250_ModeSMBDataRepetition::to_string( int ident_chars )
     // {
-    //     String to_be_written; 
-    //     String identation(ident_chars * 3, ' '); 
+    // String to_be_written;
+    // String identation(ident_chars * 3, ' ');
     //
-    //     // CLASS_PRINTER
-    //     return to_be_written;
+    // // CLASS_PRINTER
+    // return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-
     //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for (MB Data) 56-bit message conveying Mode S Comm B message data
- * 
- * @param MB :(MB Data) 56-bit message conveying Mode S Comm B message data 
- *         Legal value in [0..72057594037927935]
- */
-public void setMB( long MB ) {
-    bit.checkUnsignedBitValue( MB, 56 );
-    bit.setUnsigned( m_asterix_data, MB, 64, 9 );
+    /**
+     * @brief setter for (MB Data) 56-bit message conveying Mode S Comm B message data
+     *
+     * @param MB :(MB Data) 56-bit message conveying Mode S Comm B message data
+     *         Legal value in [0..72057594037927935]
+     */
+    public void setMB( long MB ) {
+        bit.checkUnsignedBitValue( MB, 56 );
+        bit.setUnsigned( m_asterix_data, MB, 64, 9 );
 
-    setFull();
-}
-
-//////////////////////////////////////////////////////////////
-
-/**
- * @brief setter for BDS register
- * 
- * @param BDS :BDS register 
- *         Legal value in [0..255]
- */
-public void setBDS( int BDS ) {
-    bit.checkUnsignedBitValue( BDS, 8 );
-    bit.setUnsigned( m_asterix_data, BDS, 8, 1 );
-
-    setFull();
-}
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for (MB Data) 56-bit message conveying Mode S Comm B message data
- * 
- * @return MB :(MB Data) 56-bit message conveying Mode S Comm B message data 
- *         Legal value in [0..72057594037927935]
- */
-public long getMB() {
-    return ( long )bit.getUnsigned( m_asterix_data, 64, 9 );
-}
+    /**
+     * @brief setter for BDS register
+     *
+     * @param BDS :BDS register
+     *         Legal value in [0..255]
+     */
+    public void setBDS( int BDS ) {
+        bit.checkUnsignedBitValue( BDS, 8 );
+        bit.setUnsigned( m_asterix_data, BDS, 8, 1 );
+
+        setFull();
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for BDS register
- * 
- * @return BDS :BDS register 
- *         Legal value in [0..255]
- */
-public int getBDS() {
-    return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
+    /**
+     * @brief getter for (MB Data) 56-bit message conveying Mode S Comm B message data
+     *
+     * @return MB :(MB Data) 56-bit message conveying Mode S Comm B message data
+     *         Legal value in [0..72057594037927935]
+     */
+    public long getMB() {
+        return ( long )bit.getUnsigned( m_asterix_data, 64, 9 );
+    }
+
+//////////////////////////////////////////////////////////////
+
+    /**
+     * @brief getter for BDS register
+     *
+     * @return BDS :BDS register
+     *         Legal value in [0..255]
+     */
+    public int getBDS() {
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
+    }
+
 }
-
-
-}
-
-

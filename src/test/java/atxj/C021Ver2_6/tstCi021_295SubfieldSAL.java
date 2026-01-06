@@ -83,22 +83,20 @@ public class tstCi021_295SubfieldSAL implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-       // Test for SAL
+        // Test for SAL
 // test for minimum value
-item.setSAL(0);
-assertEquals( item.getSAL(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setSAL(0);
+        assertEquals( item.getSAL(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 // test for maximum value
-item.setSAL(255);
-assertEquals( item.getSAL(), 255 );
-assertEquals( item.isEmpty(), false );
+        item.setSAL(255);
+        assertEquals( item.getSAL(), 255 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
-
-item.clear();
+        item.clear();
 // End test for SAL
-
 
     }
 
@@ -119,16 +117,15 @@ item.clear();
 
         // Test for SAL
 // test for maximum value
-item.setSAL(255);
-assertEquals( item.getSAL(), 255 );
-assertEquals( item.isEmpty(), false );
+        item.setSAL(255);
+        assertEquals( item.getSAL(), 255 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for SAL
-
 
     }
 
@@ -144,29 +141,27 @@ assertTrue( m_uap.to_string().isEmpty() );
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item 
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for SAL
 // test for maximum value
-item.setSAL(255);
-assertEquals( item.getSAL(), 255 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff" );
-item.clear();
+        item.setSAL(255);
+        assertEquals( item.getSAL(), 255 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff" );
+        item.clear();
 // End test for SAL
-
-
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-item.setSAL(255);
-assertEquals( item.getSAL(), 255 );
-assertEquals( item.isEmpty(), false );
+        item.setSAL(255);
+        assertEquals( item.getSAL(), 255 );
+        assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -192,40 +187,39 @@ assertEquals( item.isEmpty(), false );
         item.setUAPFRN(this, 5);
 
         // TEST 4
-byte[] src0 = utils.hexString2ByteArray( "00" );
-AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-int start_position0 = src0.length;
- // unserialize the item
-item.unserialize( atxjStream0 );
- // verify that all the input string has been read
-assertEquals( start_position0, atxjStream0.count() );
+        byte[] src0 = utils.hexString2ByteArray( "00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
 // verify the content of SAL
-assertEquals( item.getSAL(), 0 );
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getSAL(), 0 );
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream0 ), -1 );
- // clean up
-item.clear();
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
 
-byte[] src1 = utils.hexString2ByteArray( "ff" );
-AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-int start_position1 = src1.length;
- // unserialize the item
-item.unserialize( atxjStream1 );
- // verify that all the input string has been read
-assertEquals( start_position1, atxjStream1.count() );
+        byte[] src1 = utils.hexString2ByteArray( "ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
 // verify the content of SAL
-assertEquals( item.getSAL(), 255);
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getSAL(), 255);
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream1 ), -1 );
- // clean up
-item.clear();
-
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 
@@ -262,8 +256,7 @@ item.clear();
 
         // verify the correctness of the assignment
         // verify the content of SAL
-assertEquals( item_dst.getSAL(), 254);
-
+        assertEquals( item_dst.getSAL(), 254);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -282,9 +275,9 @@ assertEquals( item_dst.getSAL(), 254);
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-		
-		// self assignement
-		item_dst.set(item_dst);
+
+        // self assignement
+        item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -304,7 +297,6 @@ assertEquals( item_dst.getSAL(), 254);
         // set the item
         item_src.setSAL(244 );
 
-
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
         assertEquals(m_uap.to_string(), "00000001 00100000");
@@ -313,8 +305,7 @@ assertEquals( item_dst.getSAL(), 254);
         Ci021_295SubfieldSAL item_dst = new Ci021_295SubfieldSAL(item_src);
 
         // verify the content of SAL
-assertEquals( item_dst.getSAL(), 244);
-
+        assertEquals( item_dst.getSAL(), 244);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

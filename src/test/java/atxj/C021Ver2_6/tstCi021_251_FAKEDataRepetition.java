@@ -83,510 +83,500 @@ public class tstCi021_251_FAKEDataRepetition implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-       // Test for TCA
+        // Test for TCA
 // test for minimum value
-item.setTCA(0);
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTCA(0);
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTCA(1);
-assertEquals( item.getTCA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTCA(1);
+        assertEquals( item.getTCA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TCA
 
 // Test for NC
 // test for minimum value
-item.setNC(0);
-assertEquals( item.getNC(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setNC(0);
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setNC(1);
-assertEquals( item.getNC(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setNC(1);
+        assertEquals( item.getNC(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for NC
 
 // Test for TCPnum
 // test for minimum value
-item.setTCPnum(0);
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTCPnum(0);
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTCPnum(63);
-assertEquals( item.getTCPnum(), 63 );
-assertEquals( item.isEmpty(), false );
+        item.setTCPnum(63);
+        assertEquals( item.getTCPnum(), 63 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TCPnum
 
 // Test for Alt
 // test for minimum value
-item.setAlt(-32768);
-assertEquals( item.getAlt(), -32768 );
-assertEquals( item.isEmpty(), false );
+        item.setAlt(-32768);
+        assertEquals( item.getAlt(), -32768 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setAlt(32767);
-assertEquals( item.getAlt(), 32767 );
-assertEquals( item.isEmpty(), false );
+        item.setAlt(32767);
+        assertEquals( item.getAlt(), 32767 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
 // test for zero value
-item.setAlt(0);
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setAlt(0);
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-item.clear();
+        item.clear();
 // End test for Alt
 
 // Test for Lat
 // test for minimum value
-item.setLat(-8388608);
-assertEquals( item.getLat(), -8388608 );
-assertEquals( item.isEmpty(), false );
+        item.setLat(-8388608);
+        assertEquals( item.getLat(), -8388608 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setLat(8388607);
-assertEquals( item.getLat(), 8388607 );
-assertEquals( item.isEmpty(), false );
+        item.setLat(8388607);
+        assertEquals( item.getLat(), 8388607 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
 // test for zero value
-item.setLat(0);
-assertEquals( item.getLat(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setLat(0);
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-item.clear();
+        item.clear();
 // End test for Lat
 
 // Test for Lon
 // test for minimum value
-item.setLon(-8388608);
-assertEquals( item.getLon(), -8388608 );
-assertEquals( item.isEmpty(), false );
+        item.setLon(-8388608);
+        assertEquals( item.getLon(), -8388608 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setLon(8388607);
-assertEquals( item.getLon(), 8388607 );
-assertEquals( item.isEmpty(), false );
+        item.setLon(8388607);
+        assertEquals( item.getLon(), 8388607 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
 // test for zero value
-item.setLon(0);
-assertEquals( item.getLon(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setLon(0);
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-item.clear();
+        item.clear();
 // End test for Lon
 
 // Test for PT
 // test for minimum value
-item.setPT(0);
-assertEquals( item.getPT(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setPT(0);
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setPT(15);
-assertEquals( item.getPT(), 15 );
-assertEquals( item.isEmpty(), false );
+        item.setPT(15);
+        assertEquals( item.getPT(), 15 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for PT
 
 // Test for TD
 // test for minimum value
-item.setTD(0);
-assertEquals( item.getTD(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTD(0);
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTD(3);
-assertEquals( item.getTD(), 3 );
-assertEquals( item.isEmpty(), false );
+        item.setTD(3);
+        assertEquals( item.getTD(), 3 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TD
 
 // Test for TRA
 // test for minimum value
-item.setTRA(0);
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTRA(0);
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTRA(1);
-assertEquals( item.getTRA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTRA(1);
+        assertEquals( item.getTRA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TRA
 
 // Test for TOA
 // test for minimum value
-item.setTOA(0);
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTOA(0);
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTOA(1);
-assertEquals( item.getTOA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTOA(1);
+        assertEquals( item.getTOA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TOA
 
 // Test for TOV
 // test for minimum value
-item.setTOV(0);
-assertEquals( item.getTOV(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTOV(0);
+        assertEquals( item.getTOV(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTTR(), 0 );
 // test for maximum value
-item.setTOV(16777215);
-assertEquals( item.getTOV(), 16777215 );
-assertEquals( item.isEmpty(), false );
+        item.setTOV(16777215);
+        assertEquals( item.getTOV(), 16777215 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTTR(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTTR(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TOV
 
 // Test for TTR
 // test for minimum value
-item.setTTR(0);
-assertEquals( item.getTTR(), 0 );
-assertEquals( item.isEmpty(), false );
+        item.setTTR(0);
+        assertEquals( item.getTTR(), 0 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
 // test for maximum value
-item.setTTR(65535);
-assertEquals( item.getTTR(), 65535 );
-assertEquals( item.isEmpty(), false );
+        item.setTTR(65535);
+        assertEquals( item.getTTR(), 65535 );
+        assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-assertEquals( item.getTCA(), 0 );
-assertEquals( item.getNC(), 0 );
-assertEquals( item.getTCPnum(), 0 );
-assertEquals( item.getAlt(), 0 );
-assertEquals( item.getLat(), 0 );
-assertEquals( item.getLon(), 0 );
-assertEquals( item.getPT(), 0 );
-assertEquals( item.getTD(), 0 );
-assertEquals( item.getTRA(), 0 );
-assertEquals( item.getTOA(), 0 );
-assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getNC(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLon(), 0 );
+        assertEquals( item.getPT(), 0 );
+        assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOV(), 0 );
 
-
-item.clear();
+        item.clear();
 // End test for TTR
-
 
     }
 
@@ -607,148 +597,147 @@ item.clear();
 
         // Test for TCA
 // test for maximum value
-item.setTCA(1);
-assertEquals( item.getTCA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTCA(1);
+        assertEquals( item.getTCA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TCA
 
 // Test for NC
 // test for maximum value
-item.setNC(1);
-assertEquals( item.getNC(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setNC(1);
+        assertEquals( item.getNC(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for NC
 
 // Test for TCPnum
 // test for maximum value
-item.setTCPnum(63);
-assertEquals( item.getTCPnum(), 63 );
-assertEquals( item.isEmpty(), false );
+        item.setTCPnum(63);
+        assertEquals( item.getTCPnum(), 63 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TCPnum
 
 // Test for Alt
 // test for maximum value
-item.setAlt(32767);
-assertEquals( item.getAlt(), 32767 );
-assertEquals( item.isEmpty(), false );
+        item.setAlt(32767);
+        assertEquals( item.getAlt(), 32767 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for Alt
 
 // Test for Lat
 // test for maximum value
-item.setLat(8388607);
-assertEquals( item.getLat(), 8388607 );
-assertEquals( item.isEmpty(), false );
+        item.setLat(8388607);
+        assertEquals( item.getLat(), 8388607 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for Lat
 
 // Test for Lon
 // test for maximum value
-item.setLon(8388607);
-assertEquals( item.getLon(), 8388607 );
-assertEquals( item.isEmpty(), false );
+        item.setLon(8388607);
+        assertEquals( item.getLon(), 8388607 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for Lon
 
 // Test for PT
 // test for maximum value
-item.setPT(15);
-assertEquals( item.getPT(), 15 );
-assertEquals( item.isEmpty(), false );
+        item.setPT(15);
+        assertEquals( item.getPT(), 15 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for PT
 
 // Test for TD
 // test for maximum value
-item.setTD(3);
-assertEquals( item.getTD(), 3 );
-assertEquals( item.isEmpty(), false );
+        item.setTD(3);
+        assertEquals( item.getTD(), 3 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TD
 
 // Test for TRA
 // test for maximum value
-item.setTRA(1);
-assertEquals( item.getTRA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTRA(1);
+        assertEquals( item.getTRA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TRA
 
 // Test for TOA
 // test for maximum value
-item.setTOA(1);
-assertEquals( item.getTOA(), 1 );
-assertEquals( item.isEmpty(), false );
+        item.setTOA(1);
+        assertEquals( item.getTOA(), 1 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TOA
 
 // Test for TOV
 // test for maximum value
-item.setTOV(16777215);
-assertEquals( item.getTOV(), 16777215 );
-assertEquals( item.isEmpty(), false );
+        item.setTOV(16777215);
+        assertEquals( item.getTOV(), 16777215 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TOV
 
 // Test for TTR
 // test for maximum value
-item.setTTR(65535);
-assertEquals( item.getTTR(), 65535 );
-assertEquals( item.isEmpty(), false );
+        item.setTTR(65535);
+        assertEquals( item.getTTR(), 65535 );
+        assertEquals( item.isEmpty(), false );
 // check that uap is not empty
-assertTrue( !m_uap.to_string().isEmpty() );
-item.clear();
+        assertTrue( !m_uap.to_string().isEmpty() );
+        item.clear();
 // check that uap is empty
-assertTrue( m_uap.to_string().isEmpty() );
+        assertTrue( m_uap.to_string().isEmpty() );
 // End test for TTR
-
 
     }
 
@@ -764,150 +753,148 @@ assertTrue( m_uap.to_string().isEmpty() );
 
         AtxjArrayOutputStream serial = new AtxjArrayOutputStream(1000);
 
-// serialize returns an empty string for an empty item 
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
+// serialize returns an empty string for an empty item
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
 // Test for TCA
 // test for maximum value
-item.setTCA(1);
-assertEquals( item.getTCA(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
-item.clear();
+        item.setTCA(1);
+        assertEquals( item.getTCA(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
+        item.clear();
 // End test for TCA
 
 // Test for NC
 // test for maximum value
-item.setNC(1);
-assertEquals( item.getNC(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "40 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
-item.clear();
+        item.setNC(1);
+        assertEquals( item.getNC(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "40 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
+        item.clear();
 // End test for NC
 
 // Test for TCPnum
 // test for maximum value
-item.setTCPnum(63);
-assertEquals( item.getTCPnum(), 63 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "3f 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
-item.clear();
+        item.setTCPnum(63);
+        assertEquals( item.getTCPnum(), 63 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "3f 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
+        item.clear();
 // End test for TCPnum
 
 // Test for Alt
 // test for maximum value
-item.setAlt(32767);
-assertEquals( item.getAlt(), 32767 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 7f ff 00 00 00 00 00 00 00 00 00 00 00 00" );
-item.clear();
+        item.setAlt(32767);
+        assertEquals( item.getAlt(), 32767 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 7f ff 00 00 00 00 00 00 00 00 00 00 00 00" );
+        item.clear();
 // End test for Alt
 
 // Test for Lat
 // test for maximum value
-item.setLat(8388607);
-assertEquals( item.getLat(), 8388607 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 7f ff ff 00 00 00 00 00 00 00 00 00" );
-item.clear();
+        item.setLat(8388607);
+        assertEquals( item.getLat(), 8388607 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 7f ff ff 00 00 00 00 00 00 00 00 00" );
+        item.clear();
 // End test for Lat
 
 // Test for Lon
 // test for maximum value
-item.setLon(8388607);
-assertEquals( item.getLon(), 8388607 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 7f ff ff 00 00 00 00 00 00" );
-item.clear();
+        item.setLon(8388607);
+        assertEquals( item.getLon(), 8388607 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 7f ff ff 00 00 00 00 00 00" );
+        item.clear();
 // End test for Lon
 
 // Test for PT
 // test for maximum value
-item.setPT(15);
-assertEquals( item.getPT(), 15 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 f0 00 00 00 00 00" );
-item.clear();
+        item.setPT(15);
+        assertEquals( item.getPT(), 15 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 f0 00 00 00 00 00" );
+        item.clear();
 // End test for PT
 
 // Test for TD
 // test for maximum value
-item.setTD(3);
-assertEquals( item.getTD(), 3 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00" );
-item.clear();
+        item.setTD(3);
+        assertEquals( item.getTD(), 3 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00" );
+        item.clear();
 // End test for TD
 
 // Test for TRA
 // test for maximum value
-item.setTRA(1);
-assertEquals( item.getTRA(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 02 00 00 00 00 00" );
-item.clear();
+        item.setTRA(1);
+        assertEquals( item.getTRA(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 02 00 00 00 00 00" );
+        item.clear();
 // End test for TRA
 
 // Test for TOA
 // test for maximum value
-item.setTOA(1);
-assertEquals( item.getTOA(), 1 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 01 00 00 00 00 00" );
-item.clear();
+        item.setTOA(1);
+        assertEquals( item.getTOA(), 1 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 01 00 00 00 00 00" );
+        item.clear();
 // End test for TOA
 
 // Test for TOV
 // test for maximum value
-item.setTOV(16777215);
-assertEquals( item.getTOV(), 16777215 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00" );
-item.clear();
+        item.setTOV(16777215);
+        assertEquals( item.getTOV(), 16777215 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00" );
+        item.clear();
 // End test for TOV
 
 // Test for TTR
 // test for maximum value
-item.setTTR(65535);
-assertEquals( item.getTTR(), 65535 );
-assertEquals( item.isEmpty(), false );
-serial.reset();
-item.serialize( serial );
-assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff" );
-item.clear();
+        item.setTTR(65535);
+        assertEquals( item.getTTR(), 65535 );
+        assertEquals( item.isEmpty(), false );
+        serial.reset();
+        item.serialize( serial );
+        assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff" );
+        item.clear();
 // End test for TTR
-
-
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-item.setTTR(65535);
-assertEquals( item.getTTR(), 65535 );
-assertEquals( item.isEmpty(), false );
+        item.setTTR(65535);
+        assertEquals( item.getTTR(), 65535 );
+        assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
         int availableOctets = serial.available();
@@ -933,84 +920,83 @@ assertEquals( item.isEmpty(), false );
         item.setUAPFRN(this, 5);
 
         // TEST 4
-byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
-AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
-int start_position0 = src0.length;
- // unserialize the item
-item.unserialize( atxjStream0 );
- // verify that all the input string has been read
-assertEquals( start_position0, atxjStream0.count() );
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
 // verify the content of TCA
-assertEquals( item.getTCA(), 0 );
+        assertEquals( item.getTCA(), 0 );
 // verify the content of NC
-assertEquals( item.getNC(), 0 );
+        assertEquals( item.getNC(), 0 );
 // verify the content of TCPnum
-assertEquals( item.getTCPnum(), 0 );
+        assertEquals( item.getTCPnum(), 0 );
 // verify the content of Alt
-assertEquals( item.getAlt(), 0 );
+        assertEquals( item.getAlt(), 0 );
 // verify the content of Lat
-assertEquals( item.getLat(), 0 );
+        assertEquals( item.getLat(), 0 );
 // verify the content of Lon
-assertEquals( item.getLon(), 0 );
+        assertEquals( item.getLon(), 0 );
 // verify the content of PT
-assertEquals( item.getPT(), 0 );
+        assertEquals( item.getPT(), 0 );
 // verify the content of TD
-assertEquals( item.getTD(), 0 );
+        assertEquals( item.getTD(), 0 );
 // verify the content of TRA
-assertEquals( item.getTRA(), 0 );
+        assertEquals( item.getTRA(), 0 );
 // verify the content of TOA
-assertEquals( item.getTOA(), 0 );
+        assertEquals( item.getTOA(), 0 );
 // verify the content of TOV
-assertEquals( item.getTOV(), 0 );
+        assertEquals( item.getTOV(), 0 );
 // verify the content of TTR
-assertEquals( item.getTTR(), 0 );
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getTTR(), 0 );
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream0 ), -1 );
- // clean up
-item.clear();
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
 
-byte[] src1 = utils.hexString2ByteArray( "ff 7f ff 7f ff ff 7f ff ff ff ff ff ff ff ff" );
-AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
-int start_position1 = src1.length;
- // unserialize the item
-item.unserialize( atxjStream1 );
- // verify that all the input string has been read
-assertEquals( start_position1, atxjStream1.count() );
+        byte[] src1 = utils.hexString2ByteArray( "ff 7f ff 7f ff ff 7f ff ff ff ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
 // verify the content of TCA
-assertEquals( item.getTCA(), 1);
+        assertEquals( item.getTCA(), 1);
 // verify the content of NC
-assertEquals( item.getNC(), 1);
+        assertEquals( item.getNC(), 1);
 // verify the content of TCPnum
-assertEquals( item.getTCPnum(), 63);
+        assertEquals( item.getTCPnum(), 63);
 // verify the content of Alt
-assertEquals( item.getAlt(), 32767);
+        assertEquals( item.getAlt(), 32767);
 // verify the content of Lat
-assertEquals( item.getLat(), 8388607);
+        assertEquals( item.getLat(), 8388607);
 // verify the content of Lon
-assertEquals( item.getLon(), 8388607);
+        assertEquals( item.getLon(), 8388607);
 // verify the content of PT
-assertEquals( item.getPT(), 15);
+        assertEquals( item.getPT(), 15);
 // verify the content of TD
-assertEquals( item.getTD(), 3);
+        assertEquals( item.getTD(), 3);
 // verify the content of TRA
-assertEquals( item.getTRA(), 1);
+        assertEquals( item.getTRA(), 1);
 // verify the content of TOA
-assertEquals( item.getTOA(), 1);
+        assertEquals( item.getTOA(), 1);
 // verify the content of TOV
-assertEquals( item.getTOV(), 16777215);
+        assertEquals( item.getTOV(), 16777215);
 // verify the content of TTR
-assertEquals( item.getTTR(), 65535);
- // verify that UAP has been set
-assertEquals( m_uap.isEmpty(), false );
+        assertEquals( item.getTTR(), 65535);
+// verify that UAP has been set
+        assertEquals( m_uap.isEmpty(), false );
 
- // read it again => overflow: all data have been already read
-assertEquals( item.unserialize( atxjStream1 ), -1 );
- // clean up
-item.clear();
-
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 
@@ -1031,17 +1017,17 @@ item.clear();
 
         // set the item
         item_src.setTCA(1 );
-item_src.setNC(1 );
-item_src.setTCPnum(62 );
-item_src.setAlt(32765 );
-item_src.setLat(8388604 );
-item_src.setLon(8388603 );
-item_src.setPT(15 );
-item_src.setTD(3 );
-item_src.setTRA(1 );
-item_src.setTOA(1 );
-item_src.setTOV(16777210 );
-item_src.setTTR(65529 );
+        item_src.setNC(1 );
+        item_src.setTCPnum(62 );
+        item_src.setAlt(32765 );
+        item_src.setLat(8388604 );
+        item_src.setLon(8388603 );
+        item_src.setPT(15 );
+        item_src.setTD(3 );
+        item_src.setTRA(1 );
+        item_src.setTOA(1 );
+        item_src.setTOV(16777210 );
+        item_src.setTTR(65529 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -1058,30 +1044,29 @@ item_src.setTTR(65529 );
 
         // verify the correctness of the assignment
         // verify the content of TCA
-assertEquals( item_dst.getTCA(), 1);
+        assertEquals( item_dst.getTCA(), 1);
 // verify the content of NC
-assertEquals( item_dst.getNC(), 1);
+        assertEquals( item_dst.getNC(), 1);
 // verify the content of TCPnum
-assertEquals( item_dst.getTCPnum(), 62);
+        assertEquals( item_dst.getTCPnum(), 62);
 // verify the content of Alt
-assertEquals( item_dst.getAlt(), 32765);
+        assertEquals( item_dst.getAlt(), 32765);
 // verify the content of Lat
-assertEquals( item_dst.getLat(), 8388604);
+        assertEquals( item_dst.getLat(), 8388604);
 // verify the content of Lon
-assertEquals( item_dst.getLon(), 8388603);
+        assertEquals( item_dst.getLon(), 8388603);
 // verify the content of PT
-assertEquals( item_dst.getPT(), 15);
+        assertEquals( item_dst.getPT(), 15);
 // verify the content of TD
-assertEquals( item_dst.getTD(), 3);
+        assertEquals( item_dst.getTD(), 3);
 // verify the content of TRA
-assertEquals( item_dst.getTRA(), 1);
+        assertEquals( item_dst.getTRA(), 1);
 // verify the content of TOA
-assertEquals( item_dst.getTOA(), 1);
+        assertEquals( item_dst.getTOA(), 1);
 // verify the content of TOV
-assertEquals( item_dst.getTOV(), 16777210);
+        assertEquals( item_dst.getTOV(), 16777210);
 // verify the content of TTR
-assertEquals( item_dst.getTTR(), 65529);
-
+        assertEquals( item_dst.getTTR(), 65529);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -1100,9 +1085,9 @@ assertEquals( item_dst.getTTR(), 65529);
         // verify that the UAP is not changed: bit 17 high
         assertEquals(m_uap.to_string(), "");
         assertTrue(m_uap.isEmpty());
-		
-		// self assignement
-		item_dst.set(item_dst);
+
+        // self assignement
+        item_dst.set(item_dst);
     }
 
     ///////////////////////////////////////////////////////////
@@ -1121,18 +1106,17 @@ assertEquals( item_dst.getTTR(), 65529);
         item_src.setUAPFRN(this, 10);
         // set the item
         item_src.setTCA(1 );
-item_src.setNC(1 );
-item_src.setTCPnum(52 );
-item_src.setAlt(32755 );
-item_src.setLat(8388594 );
-item_src.setLon(8388593 );
-item_src.setPT(15 );
-item_src.setTD(3 );
-item_src.setTRA(1 );
-item_src.setTOA(1 );
-item_src.setTOV(16777200 );
-item_src.setTTR(65519 );
-
+        item_src.setNC(1 );
+        item_src.setTCPnum(52 );
+        item_src.setAlt(32755 );
+        item_src.setLat(8388594 );
+        item_src.setLon(8388593 );
+        item_src.setPT(15 );
+        item_src.setTD(3 );
+        item_src.setTRA(1 );
+        item_src.setTOA(1 );
+        item_src.setTOV(16777200 );
+        item_src.setTTR(65519 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -1142,30 +1126,29 @@ item_src.setTTR(65519 );
         Ci021_251_FAKEDataRepetition item_dst = new Ci021_251_FAKEDataRepetition(item_src);
 
         // verify the content of TCA
-assertEquals( item_dst.getTCA(), 1);
+        assertEquals( item_dst.getTCA(), 1);
 // verify the content of NC
-assertEquals( item_dst.getNC(), 1);
+        assertEquals( item_dst.getNC(), 1);
 // verify the content of TCPnum
-assertEquals( item_dst.getTCPnum(), 52);
+        assertEquals( item_dst.getTCPnum(), 52);
 // verify the content of Alt
-assertEquals( item_dst.getAlt(), 32755);
+        assertEquals( item_dst.getAlt(), 32755);
 // verify the content of Lat
-assertEquals( item_dst.getLat(), 8388594);
+        assertEquals( item_dst.getLat(), 8388594);
 // verify the content of Lon
-assertEquals( item_dst.getLon(), 8388593);
+        assertEquals( item_dst.getLon(), 8388593);
 // verify the content of PT
-assertEquals( item_dst.getPT(), 15);
+        assertEquals( item_dst.getPT(), 15);
 // verify the content of TD
-assertEquals( item_dst.getTD(), 3);
+        assertEquals( item_dst.getTD(), 3);
 // verify the content of TRA
-assertEquals( item_dst.getTRA(), 1);
+        assertEquals( item_dst.getTRA(), 1);
 // verify the content of TOA
-assertEquals( item_dst.getTOA(), 1);
+        assertEquals( item_dst.getTOA(), 1);
 // verify the content of TOV
-assertEquals( item_dst.getTOV(), 16777200);
+        assertEquals( item_dst.getTOV(), 16777200);
 // verify the content of TTR
-assertEquals( item_dst.getTTR(), 65519);
-
+        assertEquals( item_dst.getTTR(), 65519);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

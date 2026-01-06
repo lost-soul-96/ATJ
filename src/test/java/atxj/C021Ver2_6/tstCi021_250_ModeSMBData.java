@@ -51,12 +51,10 @@ public class tstCi021_250_ModeSMBData implements UapBasedParent {
         m_payload = new Ci021_250_ModeSMBDataRepetition();
 
         m_payload.setMB(72057594037927935L);
-m_payload.setBDS(255);
-
+        m_payload.setBDS(255);
 
         // set the payload string representation
         m_serialized_payload_string = "ff ff ff ff ff ff ff ff";
-
 
         // payload binary representation
         m_serialized_payload_bytes = utils.hexString2ByteArray(m_serialized_payload_string);
@@ -119,11 +117,9 @@ m_payload.setBDS(255);
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
-
-
         // get an Ci021_250_ModeSMBDataRepetition beyond the end of the data item
         Ci021_250_ModeSMBDataRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata); 
+        assertEquals(null, nodata);
     }
 
     ///////////////////////////////////////////////////////////
@@ -146,11 +142,9 @@ m_payload.setBDS(255);
 
         assertEquals(null, item.get(item.getRepetitions() + 1));
 
-
-
         // get an Ci021_250_ModeSMBDataRepetition beyond the end of the data item
         Ci021_250_ModeSMBDataRepetition nodata = item.get(item.getRepetitions());
-        assertEquals(null, nodata); 
+        assertEquals(null, nodata);
     }
 
     ///////////////////////////////////////////////////////////
@@ -169,9 +163,6 @@ m_payload.setBDS(255);
         assertTrue(m_uap.to_string().isEmpty());
 
         // TEST 2
-
-
-
 
         // Add an item
         item.add(m_payload);
@@ -228,7 +219,7 @@ m_payload.setBDS(255);
         //////////////
         // serialize overflow
         serial = new AtxjArrayOutputStream(serial_expected.length);
-        
+
         item.add(m_payload);
         // first serialization: enough room
         assertTrue(item.serialize(serial) == serial_expected.length);
@@ -269,11 +260,10 @@ m_payload.setBDS(255);
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-        
+
         // verify the content of the item
         assertEquals( item.get( 0 ).getMB(), m_payload.getMB() );
-assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
-
+        assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
 
         // clean up
         item.clear();
@@ -325,9 +315,8 @@ assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
         assertEquals(start_position0, atxjStream0.count());
-        
+
         // verify the content of the item
-        
 
         // clean up
         item.clear();
@@ -352,7 +341,7 @@ assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
         // No enough data into the stream
         atxjStream2.read();
         assertEquals(item.unserialize(atxjStream2), -1);
-        assertEquals(item.isEmpty(), true); 
+        assertEquals(item.isEmpty(), true);
 
         // 0 repetitions
         src2 = new byte[] { (byte) 0 };
@@ -360,8 +349,6 @@ assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
         assertEquals(item.unserialize(atxjStream2), 1);
         assertEquals(item.isEmpty(), true);
     }
-
-
 
     ///////////////////////////////////////////////////////////
     @Test
@@ -395,8 +382,7 @@ assertEquals( item.get( 0 ).getBDS(), m_payload.getBDS() );
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getMB(), item_src.get(0).getMB());
-assertEquals(item_dst.get(0).getBDS(), item_src.get(0).getBDS());
-
+        assertEquals(item_dst.get(0).getBDS(), item_src.get(0).getBDS());
 
         ///////////////////////////////////////
         // Verify that clearing the item_dst, the UAP does not change
@@ -458,8 +444,7 @@ assertEquals(item_dst.get(0).getBDS(), item_src.get(0).getBDS());
 
         // verify the correctness of the assignment
         assertEquals(item_dst.get(0).getMB(), item_src.get(0).getMB());
-assertEquals(item_dst.get(0).getBDS(), item_src.get(0).getBDS());
-
+        assertEquals(item_dst.get(0).getBDS(), item_src.get(0).getBDS());
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

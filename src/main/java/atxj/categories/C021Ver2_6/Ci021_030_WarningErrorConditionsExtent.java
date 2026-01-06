@@ -14,16 +14,15 @@ import atxj.utils.bit;
 /**
  * @brief Class Ci021_030_WarningErrorConditions 'Warning/Error Conditions'
  *  Warning/error conditions detected by a radar station for the target report involved.
- * Note: 
+ * Note:
 
  */
-
 
 public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
 
     static final private int SIZE = 1;
 
-    protected byte[] m_asterix_data  = new byte[SIZE];
+    protected byte[] m_asterix_data = new byte[SIZE];
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -48,7 +47,6 @@ public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
     public Ci021_030_WarningErrorConditionsExtent() {
     }
 
-
     /**
      * @brief copy constructor
      *
@@ -70,7 +68,7 @@ public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
     public Ci021_030_WarningErrorConditionsExtent set(final Ci021_030_WarningErrorConditionsExtent other) {
 
         if (this == other)
-           return this;
+            return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -111,7 +109,7 @@ public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
      * @brief read the class data from an input string
      *
      * @param input_stream:     string containing the input data
-     * 
+     *
      * @return
      *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
@@ -159,7 +157,7 @@ public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
      *
      * @return
      *         true mandatory
-     * 
+     *
      */
     public static boolean mandatory() {
         return false;
@@ -177,133 +175,132 @@ public class Ci021_030_WarningErrorConditionsExtent implements UapBasedChild {
         m_frn = frn;
     }
 
-    // String Ci021_030_WarningErrorConditionsExtent::to_string( int ident_chars ) 
+    // String Ci021_030_WarningErrorConditionsExtent::to_string( int ident_chars )
     // {
-    //     String to_be_written; 
-    //     String identation(ident_chars * 3, ' '); 
+    // String to_be_written;
+    // String identation(ident_chars * 3, ' ');
     //
-    //     // CLASS_PRINTER
-    //     return to_be_written;
+    // // CLASS_PRINTER
+    // return to_be_written;
     // }
 
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-
     //////////////////////////////////////////////////////////////
 
-/**
- * @brief setter for Warning/error condition value
- * 
- * @param WE :Warning/error condition value 
- *     0   Not defined, never used
- *     1   Multipath Reply (Reflection)
- *     2   Sidelobe Reply
- *     3   Split plot
- *     4   Second time around reply
- *     5   Angel
- *     6   Terrestrial vehicles
- *     7   Fixed PSR plot
- *     8   Slow PSR plot
- *     9   Low quality PSR plot
- *     10   Phantom SSR plot
- *     11   Non-Matching Mode-3/A Code
- *     12   Mode C code/Mode S altitude code abnormal value compared to the track
- *     13   Target in Clutter Area
- *     14   Maximum doppler Responsein Zero Filter
- *     15   Transponder anomaly detected
- *     16   Duplicated or Illegal Mode S Aircraft Address
- *     17   Mode S error correction applied
- *     18   Undecodable Mode C code / Mode S altitude code
- *     19   Birds
- *     20   Flock of Birds
- *     21   Mode 1 was present in original reply
- *     22   Mode 2 was present in original reply
- *     23   Plot potentially caused by Wind Turbine
- *     24   Helicopter
- *     25   Maximum number of re-interrogations reached (surveillance information)
- *     26   Maximum number of re-interrogations reached (BDS Extractions)
- *     27   BDS Overlay Incoherence
- *     28   Potential BDS Swap Detected
- *     29   Track Update in the Zenithal Gap
- *     30   Mode S Track re-acquired
- *     31   Duplicated Mode 5 Pair NO/PIN detected
- *     32   Wrong DF reply format detected
- *     33   Transponder anomaly (MS XPD replies with Mode A/C to Mode A/Conly all-call)
- *     34   Transponder anomaly (SI capability report wrong)
- *     35   Potential IC Conflict
- *     36   IC Conflict detection possible – no conflict currently detected
- *         Legal value in [0..127]
- */
-public void setWE( int WE ) {
-    bit.checkUnsignedBitValue( WE, 7 );
-    bit.setUnsigned( m_asterix_data, WE, 8, 2 );
-    setFull();
-}
+    /**
+     * @brief setter for Warning/error condition value
+     *
+     * @param WE :Warning/error condition value
+     *     0   Not defined, never used
+     *     1   Multipath Reply (Reflection)
+     *     2   Sidelobe Reply
+     *     3   Split plot
+     *     4   Second time around reply
+     *     5   Angel
+     *     6   Terrestrial vehicles
+     *     7   Fixed PSR plot
+     *     8   Slow PSR plot
+     *     9   Low quality PSR plot
+     *     10   Phantom SSR plot
+     *     11   Non-Matching Mode-3/A Code
+     *     12   Mode C code/Mode S altitude code abnormal value compared to the track
+     *     13   Target in Clutter Area
+     *     14   Maximum doppler Responsein Zero Filter
+     *     15   Transponder anomaly detected
+     *     16   Duplicated or Illegal Mode S Aircraft Address
+     *     17   Mode S error correction applied
+     *     18   Undecodable Mode C code / Mode S altitude code
+     *     19   Birds
+     *     20   Flock of Birds
+     *     21   Mode 1 was present in original reply
+     *     22   Mode 2 was present in original reply
+     *     23   Plot potentially caused by Wind Turbine
+     *     24   Helicopter
+     *     25   Maximum number of re-interrogations reached (surveillance information)
+     *     26   Maximum number of re-interrogations reached (BDS Extractions)
+     *     27   BDS Overlay Incoherence
+     *     28   Potential BDS Swap Detected
+     *     29   Track Update in the Zenithal Gap
+     *     30   Mode S Track re-acquired
+     *     31   Duplicated Mode 5 Pair NO/PIN detected
+     *     32   Wrong DF reply format detected
+     *     33   Transponder anomaly (MS XPD replies with Mode A/C to Mode A/Conly all-call)
+     *     34   Transponder anomaly (SI capability report wrong)
+     *     35   Potential IC Conflict
+     *     36   IC Conflict detection possible â€“ no conflict currently detected
+     *         Legal value in [0..127]
+     */
+    public void setWE( int WE ) {
+        bit.checkUnsignedBitValue( WE, 7 );
+        bit.setUnsigned( m_asterix_data, WE, 8, 2 );
+        setFX( 0 );
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for Warning/error condition value
- * 
- * @return WE :Warning/error condition value 
- *     0   Not defined, never used
- *     1   Multipath Reply (Reflection)
- *     2   Sidelobe Reply
- *     3   Split plot
- *     4   Second time around reply
- *     5   Angel
- *     6   Terrestrial vehicles
- *     7   Fixed PSR plot
- *     8   Slow PSR plot
- *     9   Low quality PSR plot
- *     10   Phantom SSR plot
- *     11   Non-Matching Mode-3/A Code
- *     12   Mode C code/Mode S altitude code abnormal value compared to the track
- *     13   Target in Clutter Area
- *     14   Maximum doppler Responsein Zero Filter
- *     15   Transponder anomaly detected
- *     16   Duplicated or Illegal Mode S Aircraft Address
- *     17   Mode S error correction applied
- *     18   Undecodable Mode C code / Mode S altitude code
- *     19   Birds
- *     20   Flock of Birds
- *     21   Mode 1 was present in original reply
- *     22   Mode 2 was present in original reply
- *     23   Plot potentially caused by Wind Turbine
- *     24   Helicopter
- *     25   Maximum number of re-interrogations reached (surveillance information)
- *     26   Maximum number of re-interrogations reached (BDS Extractions)
- *     27   BDS Overlay Incoherence
- *     28   Potential BDS Swap Detected
- *     29   Track Update in the Zenithal Gap
- *     30   Mode S Track re-acquired
- *     31   Duplicated Mode 5 Pair NO/PIN detected
- *     32   Wrong DF reply format detected
- *     33   Transponder anomaly (MS XPD replies with Mode A/C to Mode A/Conly all-call)
- *     34   Transponder anomaly (SI capability report wrong)
- *     35   Potential IC Conflict
- *     36   IC Conflict detection possible – no conflict currently detected
- *         Legal value in [0..127]
- */
-public int getWE() {
-    return ( int )bit.getUnsigned( m_asterix_data, 8, 2 );
-}
+    /**
+     * @brief getter for Warning/error condition value
+     *
+     * @return WE :Warning/error condition value
+     *     0   Not defined, never used
+     *     1   Multipath Reply (Reflection)
+     *     2   Sidelobe Reply
+     *     3   Split plot
+     *     4   Second time around reply
+     *     5   Angel
+     *     6   Terrestrial vehicles
+     *     7   Fixed PSR plot
+     *     8   Slow PSR plot
+     *     9   Low quality PSR plot
+     *     10   Phantom SSR plot
+     *     11   Non-Matching Mode-3/A Code
+     *     12   Mode C code/Mode S altitude code abnormal value compared to the track
+     *     13   Target in Clutter Area
+     *     14   Maximum doppler Responsein Zero Filter
+     *     15   Transponder anomaly detected
+     *     16   Duplicated or Illegal Mode S Aircraft Address
+     *     17   Mode S error correction applied
+     *     18   Undecodable Mode C code / Mode S altitude code
+     *     19   Birds
+     *     20   Flock of Birds
+     *     21   Mode 1 was present in original reply
+     *     22   Mode 2 was present in original reply
+     *     23   Plot potentially caused by Wind Turbine
+     *     24   Helicopter
+     *     25   Maximum number of re-interrogations reached (surveillance information)
+     *     26   Maximum number of re-interrogations reached (BDS Extractions)
+     *     27   BDS Overlay Incoherence
+     *     28   Potential BDS Swap Detected
+     *     29   Track Update in the Zenithal Gap
+     *     30   Mode S Track re-acquired
+     *     31   Duplicated Mode 5 Pair NO/PIN detected
+     *     32   Wrong DF reply format detected
+     *     33   Transponder anomaly (MS XPD replies with Mode A/C to Mode A/Conly all-call)
+     *     34   Transponder anomaly (SI capability report wrong)
+     *     35   Potential IC Conflict
+     *     36   IC Conflict detection possible â€“ no conflict currently detected
+     *         Legal value in [0..127]
+     */
+    public int getWE() {
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 2 );
+    }
 
 //////////////////////////////////////////////////////////////
 
-/**
- * @brief getter for FX
- * 
- * @return FX1 :FX 
- *     0   End of Data Item
- *     1   Extension into next extent
- *         Legal value in [0..1]
- */
-public boolean isFX1Set() {
-    return (bit.getUnsigned( m_asterix_data, 1, 1 ) != 0);
-}
+    /**
+     * @brief getter for FX
+     *
+     * @return FX1 :FX
+     *     0   End of Data Item
+     *     1   Extension into next extent
+     *         Legal value in [0..1]
+     */
+    public boolean isFX1Set() {
+        return (bit.getUnsigned( m_asterix_data, 1, 1 ) != 0);
+    }
 
     /**
      * @brief setter for FX
@@ -312,13 +309,13 @@ public boolean isFX1Set() {
      *         0 End of Data Item
      *         1 Extension into next extent
      *         Legal value in [0..1]
-     */     public void setFX1(int FX){
+     */
+    public void setFX(int FX) {
 
-          if (FX == 0)
-             bit.setUnsigned(m_asterix_data, 0, 1, 1);
-          else
-             bit.setUnsigned(m_asterix_data, 1, 1, 1);
-     }
+        setFull();
+        if (FX == 0)
+            bit.setUnsigned(m_asterix_data, 0, 1, 1);
+        else
+            bit.setUnsigned(m_asterix_data, 1, 1, 1);
+    }
 }
-
-
