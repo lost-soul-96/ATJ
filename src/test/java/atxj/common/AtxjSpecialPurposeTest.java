@@ -42,7 +42,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     @DisplayName("empty method")
     public void emptyTest() {
         // check that the empty item can not be serialized
-        final AtxjSpecialPurpose item = new AtxjSpecialPurpose();
+        final CSpecialPurpose item = new CSpecialPurpose();
 
         item.setUAPFRN(this, 5);
 
@@ -66,7 +66,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     public void setGetTest() {
         // TEST 1
         // verify that after filling one field of the item the others remain set to 0
-        final AtxjSpecialPurpose item = new AtxjSpecialPurpose();
+        final CSpecialPurpose item = new CSpecialPurpose();
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
@@ -85,7 +85,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // TEST 2
         // 1. verify that as setting a single field of the item the UAP is filled in
         // 2. each time the item is cleaned up, the UAP becomes empty
-        final AtxjSpecialPurpose item = new AtxjSpecialPurpose();
+        final CSpecialPurpose item = new CSpecialPurpose();
         // Link the item to the UAP
         item.setUAPFRN(this, 5);
         // Verify that the item is empty
@@ -111,7 +111,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     @DisplayName("serialize methods")
     public void serializeTest() {
         // TEST 3
-        final AtxjSpecialPurpose item = new AtxjSpecialPurpose();
+        final CSpecialPurpose item = new CSpecialPurpose();
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
         assertEquals(m_uap.isEmpty(), true);
@@ -145,7 +145,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     public void unserializeTest() {
         // TEST 4
         // Verify that the item can be correctly deserialized
-        final AtxjSpecialPurpose item = new AtxjSpecialPurpose();
+        final CSpecialPurpose item = new CSpecialPurpose();
         item.setUAPFRN(this, 5);
 
         // TEST 4
@@ -187,7 +187,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final AtxjSpecialPurpose item_src = new AtxjSpecialPurpose();
+        final CSpecialPurpose item_src = new CSpecialPurpose();
         // link the uap to the item
         item_src.setUAPFRN(this, 17);
 
@@ -201,7 +201,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         assertEquals(str, "00000001 00000001 01000000");
 
         // destination item
-        final AtxjSpecialPurpose item_dst = new AtxjSpecialPurpose();
+        final CSpecialPurpose item_dst = new CSpecialPurpose();
         assertEquals(item_dst.isEmpty(), true);
 
         // assignment
@@ -244,7 +244,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final AtxjSpecialPurpose item_src = new AtxjSpecialPurpose();
+        final CSpecialPurpose item_src = new CSpecialPurpose();
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
@@ -255,7 +255,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         assertEquals(m_uap.to_string(), "00000001 00100000");
 
         // Copy
-        AtxjSpecialPurpose item_dst = new AtxjSpecialPurpose(item_src);
+        CSpecialPurpose item_dst = new CSpecialPurpose(item_src);
 
         // verify the content
         assertTrue(Arrays.equals(m_string, item_dst.getSP()));
@@ -280,6 +280,6 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     @DisplayName("mandatory methods")
     public void mandatoryTest() {
 
-        assertTrue(!AtxjSpecialPurpose.mandatory());
+        assertTrue(!CSpecialPurpose.mandatory());
     }
 }

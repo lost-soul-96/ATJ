@@ -102,9 +102,9 @@ public class bit {
         long result = bit.getUnsigned(input, i_bit, f_bit);
 
         // check the sign bit
-        long sign_bit = (1 << (initial_bit - final_bit));
+        long sign_bit = (1L << (initial_bit - final_bit));
         if ((result & sign_bit) != 0)
-            result |= (-1) << (initial_bit - final_bit + 1);
+            result |= (-1L) << (initial_bit - final_bit + 1);
 
         return result;
     }
