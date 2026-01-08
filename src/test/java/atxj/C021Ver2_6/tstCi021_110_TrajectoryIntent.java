@@ -9,10 +9,8 @@ import java.util.Arrays;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-
-import atxj.categories.C021Ver2_6.Ci021_110SubfieldTID;
-import atxj.categories.C021Ver2_6.Ci021_110SubfieldTIDRepetition;
 import atxj.categories.C021Ver2_6.Ci021_110_TrajectoryIntent;
+import atxj.categories.C021Ver2_6.CLASS_NAMECi021_110SubfieldTIDRepetition;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -113,24 +111,21 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
 // End test for the TIS field
 
 // test for the TID field
-        Ci021_110SubfieldTIDRepetition xxx = new Ci021_110SubfieldTIDRepetition();
-
-        xxx.setTCA(1);
-        xxx.setNC(1);
-        xxx.setTcpN(63);
-        xxx.setAlt(32767);
-        xxx.setLat(8388607);
-        xxx.setLon(8388607);
-        xxx.setPType(15);
-        xxx.setTD(3);
-        xxx.setTRA(1);
-        xxx.setTOA(1);
-        xxx.setTOV(16777215);
-        xxx.setTTR(65535);
- 
-        item.TID.add(xxx);
-        item.TID.add(xxx);
-
+        Ci021_110SubfieldTIDRepetition tmp = new Ci021_110SubfieldTIDRepetition();
+        tmp.setTCA(1);
+        tmp.setNC(1);
+        tmp.setTcpN(63);
+        tmp.setAlt(32767);
+        tmp.setLat(8388607);
+        tmp.setLon(8388607);
+        tmp.setPType(15);
+        tmp.setTD(3);
+        tmp.setTRA(1);
+        tmp.setTOA(1);
+        tmp.setTOV(16777215);
+        tmp.setTTR(65535);
+        item.TID.add(tmp);
+        item.TID.add(tmp);
         assertEquals(item.isEmpty(), false);
 // check the result of serializing the item
         m_serial.reset();
@@ -179,21 +174,21 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
 // End test for the TIS field
 
 // load the TID field
-        Ci021_110SubfieldTIDRepetition xxx = new Ci021_110SubfieldTIDRepetition();
-        xxx.setTCA(1);
-        xxx.setNC(1);
-        xxx.setTcpN(63);
-        xxx.setAlt(32767);
-        xxx.setLat(8388607);
-        xxx.setLon(8388607);
-        xxx.setPType(15);
-        xxx.setTD(3);
-        xxx.setTRA(1);
-        xxx.setTOA(1);
-        xxx.setTOV(16777215);
-        xxx.setTTR(65535);
-
-        item.TID.add(xxx);
+        Ci021_110SubfieldTIDRepetition tmp = new Ci021_110SubfieldTIDRepetition();
+        tmp.setTCA(1);
+        tmp.setNC(1);
+        tmp.setTcpN(63);
+        tmp.setAlt(32767);
+        tmp.setLat(8388607);
+        tmp.setLon(8388607);
+        tmp.setPType(15);
+        tmp.setTD(3);
+        tmp.setTRA(1);
+        tmp.setTOA(1);
+        tmp.setTOV(16777215);
+        tmp.setTTR(65535);
+        item.TID.add(tmp);
+        item.TID.add(tmp);
 // verify that now the UAP is not empty
         assertEquals( m_uap.to_string(), "00000100" );
 // clean up the field item
@@ -224,23 +219,22 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
 // upload the TIS field
         item_src.TIS.setNAV(1);
         item_src.TIS.setNVB(1);
-        // upload the TID field
-        Ci021_110SubfieldTIDRepetition xxx = new Ci021_110SubfieldTIDRepetition();
-        xxx.setTCA(1);
-        xxx.setNC(1);
-        xxx.setTcpN(63);
-        xxx.setAlt(32767);
-        xxx.setLat(8388607);
-        xxx.setLon(8388607);
-        xxx.setPType(15);
-        xxx.setTD(3);
-        xxx.setTRA(1);
-        xxx.setTOA(1);
-        xxx.setTOV(16777215);
-        xxx.setTTR(65535);
-
-
-        item_src.TID.add(xxx);
+// upload the TID field
+        Ci021_110SubfieldTIDRepetition tmp = new Ci021_110SubfieldTIDRepetition();
+        tmp.setTCA(1);
+        tmp.setNC(1);
+        tmp.setTcpN(63);
+        tmp.setAlt(32767);
+        tmp.setLat(8388607);
+        tmp.setLon(8388607);
+        tmp.setPType(15);
+        tmp.setTD(3);
+        tmp.setTRA(1);
+        tmp.setTOA(1);
+        tmp.setTOV(16777215);
+        tmp.setTTR(65535);
+        item_src.TID.add(tmp);
+        item_src.TID.add(tmp);
 // serialize item_src
         m_serial.reset();
         item_src.serialize(m_serial);
@@ -293,22 +287,22 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
         // upload the TIS field
         item_src.TIS.setNAV(1);
         item_src.TIS.setNVB(1);
-        // upload the TID field
-        Ci021_110SubfieldTIDRepetition xxx = new Ci021_110SubfieldTIDRepetition();
-        xxx.setTCA(1);
-        xxx.setNC(1);
-        xxx.setTcpN(63);
-        xxx.setAlt(32767);
-        xxx.setLat(8388607);
-        xxx.setLon(8388607);
-        xxx.setPType(15);
-        xxx.setTD(3);
-        xxx.setTRA(1);
-        xxx.setTOA(1);
-        xxx.setTOV(16777215);
-        xxx.setTTR(65535);
-
-        item_src.TID.add(xxx);
+// upload the TID field
+        Ci021_110SubfieldTIDRepetition tmp = new Ci021_110SubfieldTIDRepetition();
+        tmp.setTCA(1);
+        tmp.setNC(1);
+        tmp.setTcpN(63);
+        tmp.setAlt(32767);
+        tmp.setLat(8388607);
+        tmp.setLon(8388607);
+        tmp.setPType(15);
+        tmp.setTD(3);
+        tmp.setTRA(1);
+        tmp.setTOA(1);
+        tmp.setTOV(16777215);
+        tmp.setTTR(65535);
+        item_src.TID.add(tmp);
+        item_src.TID.add(tmp);
 
         assertEquals( item_src.isEmpty(), false );
 
@@ -379,22 +373,22 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
 // upload the TIS field
         item_src.TIS.setNAV(1);
         item_src.TIS.setNVB(1);
-        // upload the TID field
-        Ci021_110SubfieldTIDRepetition xxx = new Ci021_110SubfieldTIDRepetition();
-        xxx.setTCA(1);
-        xxx.setNC(1);
-        xxx.setTcpN(63);
-        xxx.setAlt(32767);
-        xxx.setLat(8388607);
-        xxx.setLon(8388607);
-        xxx.setPType(15);
-        xxx.setTD(3);
-        xxx.setTRA(1);
-        xxx.setTOA(1);
-        xxx.setTOV(16777215);
-        xxx.setTTR(65535);
-
-        item_src.TID.add(xxx);
+// upload the TID field
+        Ci021_110SubfieldTIDRepetition tmp = new Ci021_110SubfieldTIDRepetition();
+        tmp.setTCA(1);
+        tmp.setNC(1);
+        tmp.setTcpN(63);
+        tmp.setAlt(32767);
+        tmp.setLat(8388607);
+        tmp.setLon(8388607);
+        tmp.setPType(15);
+        tmp.setTD(3);
+        tmp.setTRA(1);
+        tmp.setTOA(1);
+        tmp.setTOV(16777215);
+        tmp.setTTR(65535);
+        item_src.TID.add(tmp);
+        item_src.TID.add(tmp);
 
         assertEquals( item_src.isEmpty(), false );
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)

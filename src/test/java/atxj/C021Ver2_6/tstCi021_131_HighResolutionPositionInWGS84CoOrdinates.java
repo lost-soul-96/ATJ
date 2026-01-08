@@ -87,21 +87,21 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
 
         // Test for Lat
 // test for minimum value
-        item.setLat(0x80000000);
-        assertEquals( item.getLat(), 0x80000000);
+        item.setLat(-2147483648);
+        assertEquals( item.getLat(), -2147483648 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLon(), 0 );
 // test for maximum value
         item.setLat(2147483647);
-        assertEquals( item.getLat(), 2147483647);
+        assertEquals( item.getLat(), 2147483647 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLon(), 0 );
 
 // test for zero value
         item.setLat(0);
-        assertEquals( item.getLat(), 0);
+        assertEquals( item.getLat(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLon(), 0 );
@@ -112,20 +112,20 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
 // Test for Lon
 // test for minimum value
         item.setLon(-2147483648);
-        assertEquals( item.getLon(), -2147483648);
+        assertEquals( item.getLon(), -2147483648 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLat(), 0 );
 // test for maximum value
         item.setLon(2147483647);
-        assertEquals( item.getLon(), 2147483647);
+        assertEquals( item.getLon(), 2147483647 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLat(), 0 );
 
 // test for zero value
         item.setLon(0);
-        assertEquals( item.getLon(), 0);
+        assertEquals( item.getLon(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getLat(), 0 );
@@ -154,7 +154,7 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
         // Test for Lat
 // test for maximum value
         item.setLat(2147483647);
-        assertEquals( item.getLat(), 2147483647);
+        assertEquals( item.getLat(), 2147483647 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
@@ -166,7 +166,7 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
 // Test for Lon
 // test for maximum value
         item.setLon(2147483647);
-        assertEquals( item.getLon(), 2147483647);
+        assertEquals( item.getLon(), 2147483647 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
@@ -197,7 +197,7 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
 // Test for Lat
 // test for maximum value
         item.setLat(2147483647);
-        assertEquals( item.getLat(), 2147483647);
+        assertEquals( item.getLat(), 2147483647 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
@@ -208,7 +208,7 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
 // Test for Lon
 // test for maximum value
         item.setLon(2147483647);
-        assertEquals( item.getLon(), 2147483647);
+        assertEquals( item.getLon(), 2147483647 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
@@ -220,7 +220,7 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
         serial.reset();
         // test for maximum value
         item.setLon(2147483647);
-        assertEquals( item.getLon(), 2147483647);
+        assertEquals( item.getLon(), 2147483647 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -305,8 +305,8 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setLat(2147483646);
-        item_src.setLon(2147483645);
+        item_src.setLat(2147483646 );
+        item_src.setLon(2147483645 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -366,8 +366,8 @@ public class tstCi021_131_HighResolutionPositionInWGS84CoOrdinates implements Ua
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setLat(2147483636);
-        item_src.setLon(2147483635);
+        item_src.setLat(2147483636 );
+        item_src.setLon(2147483635 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
