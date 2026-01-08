@@ -10,7 +10,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import atxj.categories.C021Ver2_6.Ci021_110_TrajectoryIntent;
-import atxj.categories.C021Ver2_6.CLASS_NAMECi021_110SubfieldTIDRepetition;
+import atxj.categories.C021Ver2_6.Ci021_110SubfieldTIDRepetition;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
