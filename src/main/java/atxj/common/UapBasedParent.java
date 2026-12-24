@@ -20,4 +20,14 @@ public interface UapBasedParent {
      * @param frn position in the UAP
      */
     public void resetFRN(int frn);
+
+    /**
+     * @brief return the value of the bit frn in the UAP
+     * @param frn Fied Reference Number
+     * @return
+     *         1: if the item corresponfing to the frn is set
+     *         0: not set
+     */
+    public boolean isUAPSet(int frn);
+
 }

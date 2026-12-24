@@ -6,6 +6,7 @@ package atxj.C021Ver2_6;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertArrayEquals;
 
 import java.util.Arrays;
 
@@ -41,12 +42,19 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
 
     // Class members declared here can be used by all tests in the test suite
     // for Foo.
+    @Override
     public void setFRN(int frn) {
         m_uap.setPosition(frn);
     }
 
+    @Override
     public void resetFRN(int frn) {
         m_uap.resetPosition(frn);
+    }
+
+    @Override
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition(frn) != 0);
     }
 
     ///////////////////////////////////////////////////////////
@@ -85,7 +93,7 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
 
         // Test for TI
         item.setTI( Arrays.copyOfRange(m_string, 0,6));
-        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertArrayEquals( item.getTI(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
@@ -111,7 +119,7 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
 
         // Test for TI
         item.setTI( Arrays.copyOfRange(m_string, 0,6));
-        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertArrayEquals( item.getTI(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
@@ -140,7 +148,7 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
 
 // Test for TI
         item.setTI( Arrays.copyOfRange(m_string, 0,6));
-        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertArrayEquals( item.getTI(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
@@ -151,7 +159,7 @@ public class tstCi021_170_TargetIdentification implements UapBasedParent {
         // test for serialize overflow
         serial.reset();
         item.setTI( Arrays.copyOfRange(m_string, 0,6));
-        assertTrue( Arrays.equals(item.getTI(), Arrays.copyOfRange(m_string, 0,6 )));
+        assertArrayEquals( item.getTI(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);

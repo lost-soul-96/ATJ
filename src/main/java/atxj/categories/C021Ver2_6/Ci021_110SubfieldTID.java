@@ -173,10 +173,20 @@ public class Ci021_110SubfieldTID implements UapBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
     }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
+    }
+
     //////////////////////////////////////////////////////////////
 
     // std::string to_string( int ident_chars )
@@ -184,8 +194,8 @@ public class Ci021_110SubfieldTID implements UapBasedChild {
     //	std::string to_be_written;
     //	std::string identation( ident_chars * 3, ' ' );
     //
-    //	to_be_written += identation + "TID, Trajectory Intent Data\n";
-    //  identation += "   ";
+    //	// to_be_written += identation + "TID, Trajectory Intent Data\n";
+// identation += "   ";
 
     //
     //	to_be_written += identation + "Repetitions: " + std::to_string( m_array.size() ) + "\n";

@@ -1127,10 +1127,6 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
         return 0;
     }
 
-    //////////////////////////////////////////////////////////////
-
-
-
     /**
      * @brief set the parent and the frn (Field Reference Number)
      *        of this data item into the UAP of the parent object
@@ -1138,9 +1134,18 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
     }
 
     //////////////////////////////////////////////////////////////
@@ -1150,6 +1155,7 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
      *
      * @param frn position in the UAP
      */
+    @Override
     public void setFRN( int frn ) {
         if ( m_uap.isEmpty() && m_parent != null )
             m_parent.setFRN( m_frn );
@@ -1165,11 +1171,24 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
      * @param parent reference to the CUAPBasedParent object
      * @param frn  position in the UAP for this child
      */
+    @Override
     public void resetFRN( int frn ) {
         m_uap.resetPosition( frn );
 
         if ( m_uap.isEmpty() && m_parent != null )
             m_parent.resetFRN( m_frn );
+    }
+
+    /**
+     * @brief return the value of the bit frn in the UAP
+     * @param frn Fied Reference Number
+     * @return
+     *         1: if the item corresponfing to the frn is set
+     *         0: not set
+     */
+    @Override
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition( frn ) != 0);
     }
 
     /**

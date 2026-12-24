@@ -22,7 +22,7 @@ import atxj.utils.bit;
                 - 2: The logic for setting the LNAV indication is reversed compared to
                   the definition of the LNAV indication in EUROCAE ED-102()/RTCA
                   DO-260(). Whether or not this bit is actively set is indicated in the\
-                  setting of the “Status of the MCP/FCO Mode Bits” defined in
+                  setting of the "Status of the MCP/FCO Mode Bits" defined in
                   EUROCAE ED-102B/RTCA DO-260C (Ref. [11] chapter
                   2.2.3.2.7.1.3.11) and in the Reserved Expansion Field of Category
                   021, item I021/REF/NAV/MFM. If MFM#VAL is set to 0, LNAV shall
@@ -200,9 +200,18 @@ public class Ci021_200_TargetStatus implements UapBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
     }
 
     // String Ci021_200_TargetStatus::to_string( int ident_chars )

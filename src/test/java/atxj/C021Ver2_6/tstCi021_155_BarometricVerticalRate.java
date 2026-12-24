@@ -6,6 +6,7 @@ package atxj.C021Ver2_6;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertArrayEquals;
 
 import java.util.Arrays;
 
@@ -41,12 +42,19 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
 
     // Class members declared here can be used by all tests in the test suite
     // for Foo.
+    @Override
     public void setFRN(int frn) {
         m_uap.setPosition(frn);
     }
 
+    @Override
     public void resetFRN(int frn) {
         m_uap.resetPosition(frn);
+    }
+
+    @Override
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition(frn) != 0);
     }
 
     ///////////////////////////////////////////////////////////

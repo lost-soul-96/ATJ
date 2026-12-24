@@ -171,9 +171,18 @@ public class Ci021_140_GeometricHeight implements UapBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
     }
 
     // String Ci021_140_GeometricHeight::to_string( int ident_chars )

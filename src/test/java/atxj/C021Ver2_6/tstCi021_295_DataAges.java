@@ -9,7 +9,6 @@ import java.util.Arrays;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-
 import atxj.categories.C021Ver2_6.Ci021_295_DataAges;
 
 import atxj.common.AtxjArrayInputStream;
@@ -40,12 +39,19 @@ public class tstCi021_295_DataAges implements UapBasedParent {
 
     // Class members declared here can be used by all tests in the test suite
     // for Foo.
+    @Override
     public void setFRN(int frn) {
         m_uap.setPosition(frn);
     }
 
+    @Override
     public void resetFRN(int frn) {
         m_uap.resetPosition(frn);
+    }
+
+    @Override
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition(frn) != 0);
     }
 
     ///////////////////////////////////////////////////////////

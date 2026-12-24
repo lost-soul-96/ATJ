@@ -67,7 +67,7 @@ import atxj.utils.variableFixedItem;
                    Category 021 Target Report (regardless of the ages of the
                    Extended Squitter messages). More details on the techniques
                    applied for error correction can be found in EUROCAE ED-102B/RTCA
-                   DO-260C[11], Appendix I “Extended Squitter Enhanced Reception Techniques”.
+                   DO-260C[11], Appendix I "Extended Squitter Enhanced Reception Techniques".
  */
 
 public class Ci021_040_TargetReportDescriptor implements UapBasedChild {
@@ -300,9 +300,18 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
     }
 
     private void setFX(int fx_index) {

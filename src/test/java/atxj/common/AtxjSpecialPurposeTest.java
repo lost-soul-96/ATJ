@@ -37,6 +37,10 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         m_uap.resetPosition(frn);
     }
 
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition(frn) != 0);
+    }
+
     ///////////////////////////////////////////////////////////
     @Test
     @DisplayName("empty method")

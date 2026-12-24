@@ -170,9 +170,18 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
     }
 
     // String Ci021_170_TargetIdentification::to_string( int ident_chars )
@@ -198,7 +207,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      */
     public void setTI( byte[] TI ) {
         // TODO check the input length;
-        System.arraycopy( TI, 0, m_asterix_data, 0, m_asterix_data.length);
+        System.arraycopy( TI, 0, m_asterix_data, 0, Math.min( TI.length, 6 ) );
         setFull();
     }
 
@@ -211,7 +220,7 @@ public class Ci021_170_TargetIdentification implements UapBasedChild {
      *         string containing 6 octect(s)
      */
     public byte[] getTI() {
-        return Arrays.copyOf(m_asterix_data, m_asterix_data.length);
+        return Arrays.copyOfRange(m_asterix_data, 0, 6);
     }
 
 }

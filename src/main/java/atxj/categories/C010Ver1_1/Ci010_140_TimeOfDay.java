@@ -1,56 +1,74 @@
+
 // TYPE: Fixed
 
 package atxj.categories.C010Ver1_1;
+
+import java.util.Arrays;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.utils.bit;
-import java.util.Arrays;
 
 /**
- * @brief ClassCi001_010_DataSourceIdentifier 'Data Source Identifier'
- *        Identification of the radar
- *        station from which the data are received. Note:
+ * @brief Class Ci010_140_TimeOfDay 'Time of Day'
+ *  Absolute time stamping expressed as UTC.
+ * Note:
+
  */
-public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
-    private static final int SIZE = 2;
+public class Ci010_140_TimeOfDay implements UapBasedChild {
 
-    protected byte[] m_asterix_data;
+    static final private int SIZE = 3;
 
-    protected UapBasedParent m_parent;
-    protected int m_frn;
-    protected boolean m_empty;
+    protected byte[] m_asterix_data = new byte[SIZE];
+
+    protected UapBasedParent m_parent = null;
+    protected int m_frn = 0xff;
+    protected boolean m_empty = true;
 
     private void setEmpty() {
-        if (!m_empty && m_parent != null)
+        if (m_parent != null)
             m_parent.resetFRN(m_frn);
         m_empty = true;
     }
 
     private void setFull() {
-        if (m_empty && m_parent != null)
+        if (m_parent != null)
             m_parent.setFRN(m_frn);
         m_empty = false;
     }
 
     /**
      * @brief class constructor
+     *
      */
-    public Ci001_010_DataSourceIdentifier() {
+    public Ci010_140_TimeOfDay() {
+    }
+
+    /**
+     * @brief copy constructor
+     *
+     */
+    public Ci010_140_TimeOfDay(final Ci010_140_TimeOfDay other) {
+
         m_asterix_data = new byte[SIZE];
-        Arrays.fill(m_asterix_data, (byte) 0);
+        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
+
+        m_empty = other.m_empty;
         m_parent = null;
         m_frn = 0xff;
-        m_empty = true;
     }
 
     /**
      * @brief assignment operator
+     *
      */
-    public Ci001_010_DataSourceIdentifier set(final Ci001_010_DataSourceIdentifier other) {
+    public Ci010_140_TimeOfDay set(final Ci010_140_TimeOfDay other) {
+
+        if (this == other)
+            return this;
 
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -63,24 +81,13 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
     }
 
     /**
-     * @brief copy constructor
-     */
-    public Ci001_010_DataSourceIdentifier(final Ci001_010_DataSourceIdentifier other) {
-
-        m_asterix_data = new byte[SIZE];
-        System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
-
-        m_empty = other.m_empty;
-        m_parent = null;
-        m_frn = 0xff;
-    }
-
-    /**
      * @brief write the class data into an output string
-     * @param output:     string where the object shall written to
-     * @param max_length: maximum number of octets that can be written inside the
-     *                    output string
-     * @return 0 ok -1 max_length reached writing the output string
+     *
+     * @param output_stream:     string where the object shall written to
+     *
+     * @return
+     *         0 ok
+     *         -1 max_length reached writing the output string
      */
     public int serialize(AtxjArrayOutputStream output_stream) {
 
@@ -100,10 +107,12 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
     /**
      * @brief read the class data from an input string
-     * @param input:            string containing the input data
-     * @param current_position: initial index of the input string where the
-     *                          unserialization will start
-     * @return 0 ok -1 Overflow: reached the end of input string
+     *
+     * @param input_stream:     string containing the input data
+     *
+     * @return
+     *         >=0        : number of bytes red from the input stream
+     *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
 
@@ -123,16 +132,21 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
     /**
      * @brief clear the data of the object
+     *
      */
     public void clear() {
 
+        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }
 
     /**
      * @brief checks if the item is empty (no data written)
-     * @return true empty item (never written) 0
+     *
+     * @return
+     *         true  empty item (never written)
+     *         false data item contains data
      */
     public boolean isEmpty() {
         return m_empty;
@@ -140,63 +154,76 @@ public class Ci001_010_DataSourceIdentifier implements UapBasedChild {
 
     /**
      * @brief checks if this data items is mandatory
-     * @return true mandatory
+     *
+     * @return
+     *         true mandatory
+     *
      */
     public static boolean mandatory() {
         return true;
     }
 
     /**
-     * @brief set the parent and the frn (Field Reference Number) of this data item
-     *        into the UAP of
-     *        the parent object
+     * @brief set the parent and the frn (Field Reference Number)
+     *        of this data item into the UAP of the parent object
+     *
      * @param parent object that has a UAP
      * @param frn    index inside the UAP of the parent
      */
+    @Override
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
     }
 
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    @Override
+    public int getFRN() {
+        return m_frn;
+    }
+
+    // String Ci010_140_TimeOfDay::to_string( int ident_chars )
+    // {
+    // String to_be_written;
+    // String identation(ident_chars * 3, ' ');
+    //
+    // // CLASS_PRINTER
+    // return to_be_written;
+    // }
+
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////
 
-    /**
-     * @brief setter for System Area Code
-     * @param SAC :System Area Code Legal value in [0..255]
-     */
-    public void setSAC(short SAC) {
+    //////////////////////////////////////////////////////////////
 
-        bit.checkUnsignedBitValue(SAC, 8);
-        bit.setUnsigned(m_asterix_data, SAC, 16, 9);
+    /**
+     * @brief setter for Time of Day
+     *
+     * @param ToD :Time of Day
+     *         LSB: 0.0078125 s
+     *         Legal value in [0..16777215]
+     */
+    public void setToD( int ToD ) {
+        bit.checkUnsignedBitValue( ToD, 24 );
+        bit.setUnsigned( m_asterix_data, ToD, 24, 1 );
+
         setFull();
     }
 
-    /**
-     * @brief getter for System Area Code
-     * @return SAC :System Area Code Legal value in [0..255]
-     */
-    public short getSAC() {
-        return (short) bit.getUnsigned(m_asterix_data, 16, 9);
-    }
+//////////////////////////////////////////////////////////////
 
     /**
-     * @brief setter for System Identification Code
-     * @param SIC :System Identification Code Legal value in [0..255]
+     * @brief getter for Time of Day
+     *
+     * @return ToD :Time of Day
+     *         LSB: 0.0078125 s
+     *         Legal value in [0..16777215]
      */
-    public void setSIC(short SIC) {
-
-        bit.checkUnsignedBitValue(SIC, 8);
-        bit.setUnsigned(m_asterix_data, SIC, 8, 1);
-        setFull();
+    public int getToD() {
+        return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 
-    /**
-     * @brief getter for System Identification Code
-     * @return SIC :System Identification Code Legal value in [0..255]
-     */
-    public short getSIC() {
-        return (short) bit.getUnsigned(m_asterix_data, 8, 1);
-    }
 }

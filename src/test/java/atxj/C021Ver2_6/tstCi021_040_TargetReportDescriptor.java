@@ -40,12 +40,19 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
 
     // Class members declared here can be used by all tests in the test suite
     // for Foo.
+    @Override
     public void setFRN(int frn) {
         m_uap.setPosition(frn);
     }
 
+    @Override
     public void resetFRN(int frn) {
         m_uap.resetPosition(frn);
+    }
+
+    @Override
+    public boolean isUAPSet(int frn) {
+        return (m_uap.getPosition(frn) != 0);
     }
 
     ///////////////////////////////////////////////////////////

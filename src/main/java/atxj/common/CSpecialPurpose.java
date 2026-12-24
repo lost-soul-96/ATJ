@@ -14,13 +14,15 @@ public class CSpecialPurpose implements UapBasedChild {
 
     private void setEmpty() {
 
-        if (!m_empty && m_parent != null) m_parent.resetFRN(m_frn);
+        if (!m_empty && m_parent != null)
+            m_parent.resetFRN(m_frn);
         m_empty = true;
     }
 
     private void setFull() {
 
-        if (m_empty && m_parent != null) m_parent.setFRN(m_frn);
+        if (m_empty && m_parent != null)
+            m_parent.setFRN(m_frn);
         m_empty = false;
     }
 
@@ -40,7 +42,8 @@ public class CSpecialPurpose implements UapBasedChild {
      */
     public CSpecialPurpose set(final CSpecialPurpose other) {
 
-        if (other.isEmpty()) setEmpty(); // clear the parent fspec
+        if (other.isEmpty())
+            setEmpty(); // clear the parent fspec
         else {
             m_asterix_data = new byte[other.m_asterix_data.length];
             System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
@@ -65,26 +68,30 @@ public class CSpecialPurpose implements UapBasedChild {
 
     /**
      * @brief write the class data into an output string
-     * @param output: string where the object shall written to
-     * @param max_length: maximum number of octets that can be written inside the output string
+     * @param output:     string where the object shall written to
+     * @param max_length: maximum number of octets that can be written inside the
+     *                    output string
      * @return 0 ok -1 max_length reached writing the output string
      */
     public int serialize(AtxjArrayOutputStream output_stream) {
 
-        if (isEmpty()) return 0; // no data available
+        if (isEmpty())
+            return 0; // no data available
 
         int marked_position = output_stream.count();
 
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
             output_stream.rollback(marked_position);
             return -1;
-        } else return m_asterix_data.length;
+        } else
+            return m_asterix_data.length;
     }
 
     /**
      * @brief read the class data from an input string
-     * @param input: string containing the input data
-     * @param current_position: initial index of the input string where the unserialization will start
+     * @param input:            string containing the input data
+     * @param current_position: initial index of the input string where the
+     *                          unserialization will start
      * @return 0 ok -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -139,14 +146,22 @@ public class CSpecialPurpose implements UapBasedChild {
     }
 
     /**
-     * @brief set the parent and the frn (Field Reference Number) of this data item into the UAP of
-     *     the parent object
+     * @brief set the parent and the frn (Field Reference Number) of this data item
+     *        into the UAP of
+     *        the parent object
      * @param parent object that has a UAP
-     * @param frn index inside the UAP of the parent
+     * @param frn    index inside the UAP of the parent
      */
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
+    }
+
+    /**
+     * @brief return frn (Field Reference Number) of this data item
+     */
+    public int getFRN() {
+        return m_frn;
     }
 
     //////////////////////////////
@@ -158,7 +173,8 @@ public class CSpecialPurpose implements UapBasedChild {
      * @param sp special purpose data max 254 octets
      */
     public void setSP(byte[] sp) {
-        if (sp.length > 255 || (sp[0] & 0xff) != sp.length) return;
+        if (sp.length > 255 || (sp[0] & 0xff) != sp.length)
+            return;
 
         m_asterix_data = new byte[sp.length];
         System.arraycopy(sp, 0, m_asterix_data, 0, sp.length);
@@ -171,7 +187,8 @@ public class CSpecialPurpose implements UapBasedChild {
      */
     public byte[] getSP() {
 
-        if (isEmpty()) return null;
+        if (isEmpty())
+            return null;
 
         return Arrays.copyOf(m_asterix_data, m_asterix_data.length);
 
