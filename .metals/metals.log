@@ -1158,3 +1158,102 @@ WARNING: Unmatched cancel notification for request id 9454
 2026.12.24 01:20:02 INFO  time: compiled ATXJ in 0.84s
 2026.12.24 01:20:02 INFO  compiling atxj (128 java sources)
 2026.12.24 01:20:06 INFO  time: compiled ATXJ in 3.15s
+2026.12.24 02:42:11 INFO  time: code lens generation in 1.18s
+Dec 24, 2026 2:42:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10209
+2026.12.24 02:44:26 INFO  compiling atxj (1 java source)
+2026.12.24 02:44:26 WARN  javac exited with exit code 1
+2026.12.24 02:44:26 INFO  time: compiled ATXJ in 0.88s
+Dec 24, 2026 2:44:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10255
+2026.12.24 02:45:38 INFO  compiling atxj (1 java source)
+2026.12.24 02:45:38 INFO  time: compiled ATXJ in 0.92s
+2026.12.24 02:46:24 INFO  compiling atxj (1 java source)
+2026.12.24 02:46:24 INFO  time: compiled ATXJ in 0.86s
+Dec 24, 2026 2:52:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10454
+2026.12.24 03:38:23 INFO  compiling atxj (7 java sources)
+2026.12.24 03:38:25 INFO  time: compiled ATXJ in 1.37s
+2026.12.24 03:38:25 INFO  compiling atxj-test (5 java sources)
+2026.12.24 03:38:27 WARN  javac exited with exit code 1
+2026.12.24 03:38:27 INFO  time: compiled ATXJ-test in 1.8s
+2026.12.24 03:44:22 INFO  Created report: Optional[file:///C:/Users/srosat/documents2/java/ATXJ/src/test/java/atxj/C021Ver2_6/tstCi021_110_TrajectoryIntent.java]
+2026.12.24 03:44:22 INFO  empty definition using pc, found symbol in pc: atxj/categories/C021Ver2_6/Ci021_110_TrajectoryIntent#isTIDSet# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ-test)_03-44-22-978.md")
+2026.12.24 03:44:23 INFO  Created report: Optional[file:///C:/Users/srosat/documents2/java/ATXJ/src/test/java/atxj/C021Ver2_6/tstCi021_110_TrajectoryIntent.java]
+2026.12.24 03:44:23 INFO  empty definition using pc, found symbol in pc: atxj/categories/C021Ver2_6/Ci021_110_TrajectoryIntent#isTISSet# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ-test)_03-44-23-030.md")
+2026.12.24 03:44:22 INFO  Created report: Optional[file:///C:/Users/srosat/documents2/java/ATXJ/src/test/java/atxj/C021Ver2_6/tstCi021_110_TrajectoryIntent.java]
+2026.12.24 03:44:22 INFO  empty definition using pc, found symbol in pc: atxj/categories/C021Ver2_6/Ci021_110SubfieldTIS#isUAPSet# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ-test)_03-44-23-431.md")
+2026.12.24 03:44:28 INFO  empty definition using pc, found symbol in pc: atxj/categories/C021Ver2_6/Ci021_110_TrajectoryIntent#isTISSet# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ-test)_03-44-23-030.md")
+Dec 24, 2026 3:45:04 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10851
+2026.12.24 03:45:04 INFO  Created report: Optional[file:///C:/Users/srosat/documents2/java/ATXJ/src/main/java/atxj/categories/C021Ver2_6/Ci021_110_TrajectoryIntent.java]
+2026.12.24 03:45:04 INFO  empty definition using pc, found symbol in pc:  (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ)_03-45-04-611.md")
+2026.12.24 03:48:31 INFO  compiling atxj-test (5 java sources)
+Dec 24, 2026 3:48:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11212
+Dec 24, 2026 3:48:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11213
+Dec 24, 2026 3:48:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11216
+2026.12.24 03:48:32 WARN  javac exited with exit code 1
+2026.12.24 03:48:32 INFO  time: compiled ATXJ-test in 1.22s
+2026.12.24 03:49:16 INFO  compiling atxj-test (5 java sources)
+2026.12.24 03:49:17 WARN  javac exited with exit code 1
+2026.12.24 03:49:17 INFO  time: compiled ATXJ-test in 1.29s
+2026.12.24 04:25:15 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:25:48 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:25:48 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:25:48 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:25:48 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:27:30 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+2026.12.24 04:28:35 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\Ci021_220_MetInformation.java
+2026.12.24 04:29:22 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\Ci021_RE_ReservedExpansionField.java
+2026.12.24 04:30:45 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C021Ver2_6\C021Ver2_6.java
+Dec 24, 2026 4:32:17 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:17 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:17 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:18 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:18 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:18 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:18 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:18 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:19 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:19 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:20 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:20 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 24, 2026 4:32:21 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.24 04:36:24 INFO  Created report: Optional[file:///C:/Users/srosat/documents2/java/ATXJ/src/main/java/atxj/categories/C010Ver1_1/Ci010_250_ModeSMBData.java]
+2026.12.24 04:36:24 INFO  empty definition using pc, found symbol in pc: atxj/categories/C010Ver1_1/Ci010_250_ModeSMBDataRepetition# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ)_04-36-24-459.md")
+2026.12.24 04:36:25 INFO  empty definition using pc, found symbol in pc: atxj/categories/C010Ver1_1/Ci010_250_ModeSMBDataRepetition# (full report at: "C:\Users\srosat\documents2\java\ATXJ\.metals\.reports\metals-full\2026-12-24\r_empty-definition_(ATXJ)_04-36-24-459.md")
+Dec 24, 2026 4:36:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12248
+Dec 24, 2026 4:36:57 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12325
+2026.12.24 04:41:03 INFO  compiling atxj (8 java sources)
+2026.12.24 04:41:05 INFO  time: compiled ATXJ in 1.4s
+2026.12.24 04:43:08 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C010Ver1_1\Ci010_250_ModeSMBData.java
+2026.12.24 04:44:00 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C010Ver1_1\Ci010_250_ModeSMBData.java
+2026.12.24 04:45:39 WARN  Could not load snapshot text for C:\Users\srosat\documents2\java\ATXJ\src\main\java\atxj\categories\C010Ver1_1\Ci010_250_ModeSMBData.java

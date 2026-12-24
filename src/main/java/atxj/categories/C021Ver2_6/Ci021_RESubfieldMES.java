@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -36,6 +37,8 @@ public class Ci021_RESubfieldMES implements UapBasedChild, UapBasedParent {
     public final Ci021_RESubfieldFOM FOM = new Ci021_RESubfieldFOM();
 
     public final Ci021_RESubfieldM2 M2 = new Ci021_RESubfieldM2();
+
+    List<UapBasedChild> dataItems = Arrays.asList( SUM, PNO, EM1, XP, FOM, M2 );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -136,43 +139,9 @@ public class Ci021_RESubfieldMES implements UapBasedChild, UapBasedParent {
             return -1;
         }
 
-        if ( isSUMSet() ) {
-            if ( SUM.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isPNOSet() ) {
-            if ( PNO.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isEM1Set() ) {
-            if ( EM1.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isXPSet() ) {
-            if ( XP.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFOMSet() ) {
-            if ( FOM.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isM2Set() ) {
-            if ( M2.serialize(output_stream) < 0 ) {
+        // serialize all the remaining fields
+        for (UapBasedChild item : dataItems) {
+            if (item.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -204,44 +173,8 @@ public class Ci021_RESubfieldMES implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-
-        if ( isSUMSet()) {
-            if ( SUM.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isPNOSet()) {
-            if ( PNO.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isEM1Set()) {
-            if ( EM1.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isXPSet()) {
-            if ( XP.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFOMSet()) {
-            if ( FOM.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isM2Set()) {
-            if ( M2.unserialize(input_stream) < 0 ) {
+        for (UapBasedChild item : dataItems) {
+            if (item.unserialize(input_stream) < 0) {
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -258,12 +191,8 @@ public class Ci021_RESubfieldMES implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        SUM.clear();
-        PNO.clear();
-        EM1.clear();
-        XP.clear();
-        FOM.clear();
-        M2.clear();
+        for (UapBasedChild item : dataItems)
+            item.clear();
 
         m_uap.clear();
 
@@ -345,12 +274,6 @@ public class Ci021_RESubfieldMES implements UapBasedChild, UapBasedParent {
     public boolean isUAPSet(int frn) {
         return (m_uap.getPosition( frn ) != 0);
     }
-
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// END PIMPL CLASS
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////
 

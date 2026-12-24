@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -70,6 +71,9 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
     public final Ci021_295SubfieldARA ARA = new Ci021_295SubfieldARA();
 
     public final Ci021_295SubfieldSCC SCC = new Ci021_295SubfieldSCC();
+
+    List<UapBasedChild> dataItems = Arrays.asList( AOS, TRD, M3A, QI, TI, MAM, GH, FL, SAL, FSA, AS, TAS, MH, BVR, GVR, GV,
+                                    TAR, TID, TS, MET, ROA, ARA, SCC );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -244,162 +248,9 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
             return -1;
         }
 
-        if ( isAOSSet() ) {
-            if ( AOS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTRDSet() ) {
-            if ( TRD.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isM3ASet() ) {
-            if ( M3A.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isQISet() ) {
-            if ( QI.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTISet() ) {
-            if ( TI.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMAMSet() ) {
-            if ( MAM.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGHSet() ) {
-            if ( GH.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFLSet() ) {
-            if ( FL.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSALSet() ) {
-            if ( SAL.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFSASet() ) {
-            if ( FSA.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isASSet() ) {
-            if ( AS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTASSet() ) {
-            if ( TAS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMHSet() ) {
-            if ( MH.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isBVRSet() ) {
-            if ( BVR.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGVRSet() ) {
-            if ( GVR.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGVSet() ) {
-            if ( GV.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTARSet() ) {
-            if ( TAR.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTIDSet() ) {
-            if ( TID.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTSSet() ) {
-            if ( TS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMETSet() ) {
-            if ( MET.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isROASet() ) {
-            if ( ROA.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isARASet() ) {
-            if ( ARA.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSCCSet() ) {
-            if ( SCC.serialize(output_stream) < 0 ) {
+        // serialize all the remaining fields
+        for (UapBasedChild item : dataItems) {
+            if (item.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -431,163 +282,8 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-
-        if ( isAOSSet()) {
-            if ( AOS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTRDSet()) {
-            if ( TRD.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isM3ASet()) {
-            if ( M3A.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isQISet()) {
-            if ( QI.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTISet()) {
-            if ( TI.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMAMSet()) {
-            if ( MAM.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGHSet()) {
-            if ( GH.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFLSet()) {
-            if ( FL.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSALSet()) {
-            if ( SAL.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isFSASet()) {
-            if ( FSA.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isASSet()) {
-            if ( AS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTASSet()) {
-            if ( TAS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMHSet()) {
-            if ( MH.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isBVRSet()) {
-            if ( BVR.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGVRSet()) {
-            if ( GVR.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGVSet()) {
-            if ( GV.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTARSet()) {
-            if ( TAR.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTIDSet()) {
-            if ( TID.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTSSet()) {
-            if ( TS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMETSet()) {
-            if ( MET.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isROASet()) {
-            if ( ROA.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isARASet()) {
-            if ( ARA.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSCCSet()) {
-            if ( SCC.unserialize(input_stream) < 0 ) {
+        for (UapBasedChild item : dataItems) {
+            if (item.unserialize(input_stream) < 0) {
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -604,29 +300,8 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        AOS.clear();
-        TRD.clear();
-        M3A.clear();
-        QI.clear();
-        TI.clear();
-        MAM.clear();
-        GH.clear();
-        FL.clear();
-        SAL.clear();
-        FSA.clear();
-        AS.clear();
-        TAS.clear();
-        MH.clear();
-        BVR.clear();
-        GVR.clear();
-        GV.clear();
-        TAR.clear();
-        TID.clear();
-        TS.clear();
-        MET.clear();
-        ROA.clear();
-        ARA.clear();
-        SCC.clear();
+        for (UapBasedChild item : dataItems)
+            item.clear();
 
         m_uap.clear();
 
@@ -708,12 +383,6 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
     public boolean isUAPSet(int frn) {
         return (m_uap.getPosition( frn ) != 0);
     }
-
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// END PIMPL CLASS
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////
 

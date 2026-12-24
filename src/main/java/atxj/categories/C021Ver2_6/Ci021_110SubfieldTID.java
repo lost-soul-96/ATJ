@@ -234,9 +234,9 @@ public class Ci021_110SubfieldTID implements UapBasedChild {
 
     public Ci021_110SubfieldTIDRepetition get( int inx ) {
         if ( inx < m_array.size() )
-            return m_array.get(inx); // TODO copy ?
-
-        return null;
+            return new Ci021_110SubfieldTIDRepetition(m_array.get(inx));
+        else
+            return null;
     }
 
     //////////////////////////////////////////////////////////////

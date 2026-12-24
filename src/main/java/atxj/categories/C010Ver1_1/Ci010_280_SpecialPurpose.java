@@ -229,9 +229,9 @@ public class Ci010_280_SpecialPurpose implements UapBasedChild {
 
     public Ci010_280_SpecialPurposeRepetition get( int inx ) {
         if ( inx < m_array.size() )
-            return m_array.get(inx); // TODO copy ?
-
-        return null;
+            return new Ci010_280_SpecialPurposeRepetition(m_array.get(inx));
+        else
+            return null;
     }
 
     //////////////////////////////////////////////////////////////

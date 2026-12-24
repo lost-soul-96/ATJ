@@ -229,9 +229,9 @@ public class Ci010_250_ModeSMBData implements UapBasedChild {
 
     public Ci010_250_ModeSMBDataRepetition get( int inx ) {
         if ( inx < m_array.size() )
-            return m_array.get(inx); // TODO copy ?
-
-        return null;
+            return new Ci010_250_ModeSMBDataRepetition(m_array.get(inx));
+        else
+            return null;
     }
 
     //////////////////////////////////////////////////////////////

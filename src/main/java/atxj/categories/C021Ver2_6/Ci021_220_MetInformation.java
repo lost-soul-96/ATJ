@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -32,6 +33,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
     public final Ci021_220SubfieldTMP TMP = new Ci021_220SubfieldTMP();
 
     public final Ci021_220SubfieldTRB TRB = new Ci021_220SubfieldTRB();
+
+    List<UapBasedChild> dataItems = Arrays.asList( WS, WD, TMP, TRB );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -124,29 +127,9 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
             return -1;
         }
 
-        if ( isWSSet() ) {
-            if ( WS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isWDSet() ) {
-            if ( WD.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTMPSet() ) {
-            if ( TMP.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTRBSet() ) {
-            if ( TRB.serialize(output_stream) < 0 ) {
+        // serialize all the remaining fields
+        for (UapBasedChild item : dataItems) {
+            if (item.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -178,30 +161,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-
-        if ( isWSSet()) {
-            if ( WS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isWDSet()) {
-            if ( WD.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTMPSet()) {
-            if ( TMP.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTRBSet()) {
-            if ( TRB.unserialize(input_stream) < 0 ) {
+        for (UapBasedChild item : dataItems) {
+            if (item.unserialize(input_stream) < 0) {
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -218,10 +179,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        WS.clear();
-        WD.clear();
-        TMP.clear();
-        TRB.clear();
+        for (UapBasedChild item : dataItems)
+            item.clear();
 
         m_uap.clear();
 
@@ -303,12 +262,6 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
     public boolean isUAPSet(int frn) {
         return (m_uap.getPosition( frn ) != 0);
     }
-
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// END PIMPL CLASS
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////
 

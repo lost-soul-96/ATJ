@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -33,6 +34,8 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
     public final Ci021_110SubfieldTIS TIS = new Ci021_110SubfieldTIS();
 
     public final Ci021_110SubfieldTID TID = new Ci021_110SubfieldTID();
+
+    List<UapBasedChild> dataItems = Arrays.asList( TIS, TID );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -117,15 +120,9 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
             return -1;
         }
 
-        if ( isTISSet() ) {
-            if ( TIS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTIDSet() ) {
-            if ( TID.serialize(output_stream) < 0 ) {
+        // serialize all the remaining fields
+        for (UapBasedChild item : dataItems) {
+            if (item.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -157,16 +154,8 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         }
 
         // unserialize all the remaining fields
-
-        if ( isTISSet()) {
-            if ( TIS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTIDSet()) {
-            if ( TID.unserialize(input_stream) < 0 ) {
+        for (UapBasedChild item : dataItems) {
+            if (item.unserialize(input_stream) < 0) {
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -183,8 +172,8 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
 
     public void clear() {
         // clear all the field of the object
-        TIS.clear();
-        TID.clear();
+        for (UapBasedChild item : dataItems)
+            item.clear();
 
         m_uap.clear();
 
@@ -266,12 +255,6 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
     public boolean isUAPSet(int frn) {
         return (m_uap.getPosition( frn ) != 0);
     }
-
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// END PIMPL CLASS
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////
 

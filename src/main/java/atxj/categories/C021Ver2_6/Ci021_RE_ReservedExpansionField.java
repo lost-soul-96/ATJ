@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -40,6 +41,8 @@ public class Ci021_RE_ReservedExpansionField implements UapBasedChild, UapBasedP
     public final Ci021_RESubfieldTNH TNH = new Ci021_RESubfieldTNH();
 
     public final Ci021_RESubfieldMES MES = new Ci021_RESubfieldMES();
+
+    List<UapBasedChild> dataItems = Arrays.asList( BPS, SelH, NAV, GAO, SGV, STA, TNH, MES );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -150,57 +153,9 @@ public class Ci021_RE_ReservedExpansionField implements UapBasedChild, UapBasedP
             return -1;
         }
 
-        if ( isBPSSet() ) {
-            if ( BPS.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSelHSet() ) {
-            if ( SelH.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isNAVSet() ) {
-            if ( NAV.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGAOSet() ) {
-            if ( GAO.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSGVSet() ) {
-            if ( SGV.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSTASet() ) {
-            if ( STA.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTNHSet() ) {
-            if ( TNH.serialize(output_stream) < 0 ) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMESSet() ) {
-            if ( MES.serialize(output_stream) < 0 ) {
+        // serialize all the remaining fields
+        for (UapBasedChild item : dataItems) {
+            if (item.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -244,58 +199,8 @@ public class Ci021_RE_ReservedExpansionField implements UapBasedChild, UapBasedP
         }
 
         // unserialize all the remaining fields
-
-        if ( isBPSSet()) {
-            if ( BPS.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSelHSet()) {
-            if ( SelH.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isNAVSet()) {
-            if ( NAV.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isGAOSet()) {
-            if ( GAO.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSGVSet()) {
-            if ( SGV.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isSTASet()) {
-            if ( STA.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isTNHSet()) {
-            if ( TNH.unserialize(input_stream) < 0 ) {
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        if ( isMESSet()) {
-            if ( MES.unserialize(input_stream) < 0 ) {
+        for (UapBasedChild item : dataItems) {
+            if (item.unserialize(input_stream) < 0) {
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -316,14 +221,8 @@ public class Ci021_RE_ReservedExpansionField implements UapBasedChild, UapBasedP
 
     public void clear() {
         // clear all the field of the object
-        BPS.clear();
-        SelH.clear();
-        NAV.clear();
-        GAO.clear();
-        SGV.clear();
-        STA.clear();
-        TNH.clear();
-        MES.clear();
+        for (UapBasedChild item : dataItems)
+            item.clear();
 
         m_uap.clear();
 
@@ -405,12 +304,6 @@ public class Ci021_RE_ReservedExpansionField implements UapBasedChild, UapBasedP
     public boolean isUAPSet(int frn) {
         return (m_uap.getPosition( frn ) != 0);
     }
-
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// END PIMPL CLASS
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////
 
