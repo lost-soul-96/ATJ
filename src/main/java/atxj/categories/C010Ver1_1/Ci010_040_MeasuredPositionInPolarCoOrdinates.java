@@ -200,15 +200,15 @@ public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChi
     //////////////////////////////////////////////////////////////
 
     /**
-     * @brief setter for RHO
+     * @brief setter for Rho
      *
-     * @param RHO :RHO
+     * @param Rho :Rho
      *         LSB: 1 m
      *         Legal value in [0..65535]
      */
-    public void setRHO( int RHO ) {
-        bit.checkUnsignedBitValue( RHO, 16 );
-        bit.setUnsigned( m_asterix_data, RHO, 32, 17 );
+    public void setRho( int Rho ) {
+        bit.checkUnsignedBitValue( Rho, 16 );
+        bit.setUnsigned( m_asterix_data, Rho, 32, 17 );
 
         setFull();
     }
@@ -232,13 +232,13 @@ public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChi
 //////////////////////////////////////////////////////////////
 
     /**
-     * @brief getter for RHO
+     * @brief getter for Rho
      *
-     * @return RHO :RHO
+     * @return Rho :Rho
      *         LSB: 1 m
      *         Legal value in [0..65535]
      */
-    public int getRHO() {
+    public int getRho() {
         return ( int )bit.getUnsigned( m_asterix_data, 32, 17 );
     }
 

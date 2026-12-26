@@ -98,14 +98,14 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
 // test for maximum value
         item.setSTI(3);
         assertEquals( item.getSTI(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
 
         item.clear();
 // End test for STI
@@ -117,28 +117,28 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSTI(), 0 );
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
 // test for maximum value
         item.setSpare1(63);
         assertEquals( item.getSpare1(), 63 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSTI(), 0 );
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_zeroed_string, 0, 6 ) );
 
         item.clear();
 // End test for Spare1
 
-// Test for TId
-        item.setTId( Arrays.copyOfRange(m_string, 0,6));
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_string, 0, 6 ));
+// Test for TID
+        item.setTID( Arrays.copyOfRange(m_string, 0,6));
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSTI(), 0 );
         assertEquals( item.getSpare1(), 0 );
 
         item.clear();
-// End test for TId
+// End test for TID
 
     }
 
@@ -181,16 +181,16 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for Spare1
 
-// Test for TId
-        item.setTId( Arrays.copyOfRange(m_string, 0,6));
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_string, 0, 6 ));
+// Test for TID
+        item.setTID( Arrays.copyOfRange(m_string, 0,6));
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TId
+// End test for TID
 
     }
 
@@ -232,20 +232,20 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         item.clear();
 // End test for Spare1
 
-// Test for TId
-        item.setTId( Arrays.copyOfRange(m_string, 0,6));
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_string, 0, 6 ));
+// Test for TID
+        item.setTID( Arrays.copyOfRange(m_string, 0,6));
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 ff ff ff ff ff ff" );
         item.clear();
-// End test for TId
+// End test for TID
 
         // test for serialize overflow
         serial.reset();
-        item.setTId( Arrays.copyOfRange(m_string, 0,6));
-        assertArrayEquals( item.getTId(), Arrays.copyOfRange(m_string, 0, 6 ));
+        item.setTID( Arrays.copyOfRange(m_string, 0,6));
+        assertArrayEquals( item.getTID(), Arrays.copyOfRange(m_string, 0, 6 ));
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -283,8 +283,8 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item.getSTI(), 0 );
 // verify the content of Spare1
         assertEquals( item.getSpare1(), 0 );
-// verify the content of TId
-        assertEquals( utils.byteArray2HexString(item.getTId()), "00 00 00 00 00 00");
+// verify the content of TID
+        assertEquals( utils.byteArray2HexString(item.getTID()), "00 00 00 00 00 00");
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -304,8 +304,8 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item.getSTI(), 3);
 // verify the content of Spare1
         assertEquals( item.getSpare1(), 63);
-// verify the content of TId
-        assertEquals( utils.byteArray2HexString(item.getTId()), "ff ff ff ff ff ff");
+// verify the content of TID
+        assertEquals( utils.byteArray2HexString(item.getTID()), "ff ff ff ff ff ff");
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -334,7 +334,7 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         // set the item
         item_src.setSTI(3 );
         item_src.setSpare1(62 );
-        item_src.setTId( utils.getByteArray(6, 0xff ));
+        item_src.setTID( utils.getByteArray(6, 0xff ));
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -354,8 +354,8 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item_dst.getSTI(), 3);
 // verify the content of Spare1
         assertEquals( item_dst.getSpare1(), 62);
-// verify the content of TId
-        assertEquals( utils.byteArray2HexString(item_dst.getTId()), "ff ff ff ff ff ff");
+// verify the content of TID
+        assertEquals( utils.byteArray2HexString(item_dst.getTID()), "ff ff ff ff ff ff");
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -396,7 +396,7 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         // set the item
         item_src.setSTI(3 );
         item_src.setSpare1(52 );
-        item_src.setTId( utils.getByteArray(6, 0xff ) );
+        item_src.setTID( utils.getByteArray(6, 0xff ) );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -409,8 +409,8 @@ public class tstCi010_245_TargetIdentification implements UapBasedParent {
         assertEquals( item_dst.getSTI(), 3);
 // verify the content of Spare1
         assertEquals( item_dst.getSpare1(), 52);
-// verify the content of TId
-        assertEquals( utils.byteArray2HexString(item_dst.getTId()), "ff ff ff ff ff ff");
+// verify the content of TID
+        assertEquals( utils.byteArray2HexString(item_dst.getTID()), "ff ff ff ff ff ff");
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

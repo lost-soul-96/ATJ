@@ -12,7 +12,7 @@ import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 
 /**
- * @brief Class Ci010_091_MeasuredHeightLocalCartesianCoordinates 'Measured Height(Local Cartesian Coordinates)'
+ * @brief Class Ci010_091_MeasuredHeightLocalCartesianCoordinates 'Measured Height (Local Cartesian Coordinates)'
  *  Height above local 2D co-ordinate system in reference to the MLT System Reference Point as defined in item I019/610, in two's complement form, based on a direct measurement not related to barometric pressure.
  * Note:
 

@@ -236,12 +236,12 @@ public class Ci010_245_TargetIdentification implements UapBasedChild {
     /**
      * @brief setter for Characters 1-8 (coded on 6 bits each) defining target identification
      *
-     * @param TId :Characters 1-8 (coded on 6 bits each) defining target identification
+     * @param TID :Characters 1-8 (coded on 6 bits each) defining target identification
      *         string containing 6 octect(s)
      */
-    public void setTId( byte[] TId ) {
+    public void setTID( byte[] TID ) {
         // TODO check the input length;
-        System.arraycopy( TId, 0, m_asterix_data, 1, Math.min( TId.length, 6 ) );
+        System.arraycopy( TID, 0, m_asterix_data, 1, Math.min( TID.length, 6 ) );
         setFull();
     }
 
@@ -278,10 +278,10 @@ public class Ci010_245_TargetIdentification implements UapBasedChild {
     /**
      * @brief getter for Characters 1-8 (coded on 6 bits each) defining target identification
      *
-     * @return TId :Characters 1-8 (coded on 6 bits each) defining target identification
+     * @return TID :Characters 1-8 (coded on 6 bits each) defining target identification
      *         string containing 6 octect(s)
      */
-    public byte[] getTId() {
+    public byte[] getTID() {
         return Arrays.copyOfRange(m_asterix_data, 1, 7);
     }
 

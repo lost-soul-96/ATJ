@@ -91,22 +91,22 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for RHO
+        // Test for Rho
 // test for minimum value
-        item.setRHO(0);
-        assertEquals( item.getRHO(), 0 );
+        item.setRho(0);
+        assertEquals( item.getRho(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getTheta(), 0 );
 // test for maximum value
-        item.setRHO(65535);
-        assertEquals( item.getRHO(), 65535 );
+        item.setRho(65535);
+        assertEquals( item.getRho(), 65535 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getTheta(), 0 );
 
         item.clear();
-// End test for RHO
+// End test for Rho
 
 // Test for Theta
 // test for minimum value
@@ -114,13 +114,13 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         assertEquals( item.getTheta(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRHO(), 0 );
+        assertEquals( item.getRho(), 0 );
 // test for maximum value
         item.setTheta(65535);
         assertEquals( item.getTheta(), 65535 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRHO(), 0 );
+        assertEquals( item.getRho(), 0 );
 
         item.clear();
 // End test for Theta
@@ -142,17 +142,17 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for RHO
+        // Test for Rho
 // test for maximum value
-        item.setRHO(65535);
-        assertEquals( item.getRHO(), 65535 );
+        item.setRho(65535);
+        assertEquals( item.getRho(), 65535 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RHO
+// End test for Rho
 
 // Test for Theta
 // test for maximum value
@@ -184,16 +184,16 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for RHO
+// Test for Rho
 // test for maximum value
-        item.setRHO(65535);
-        assertEquals( item.getRHO(), 65535 );
+        item.setRho(65535);
+        assertEquals( item.getRho(), 65535 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff 00 00" );
         item.clear();
-// End test for RHO
+// End test for Rho
 
 // Test for Theta
 // test for maximum value
@@ -244,8 +244,8 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of RHO
-        assertEquals( item.getRHO(), 0 );
+// verify the content of Rho
+        assertEquals( item.getRho(), 0 );
 // verify the content of Theta
         assertEquals( item.getTheta(), 0 );
 // verify that UAP has been set
@@ -263,8 +263,8 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of RHO
-        assertEquals( item.getRHO(), 65535);
+// verify the content of Rho
+        assertEquals( item.getRho(), 65535);
 // verify the content of Theta
         assertEquals( item.getTheta(), 65535);
 // verify that UAP has been set
@@ -293,7 +293,7 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setRHO(65534 );
+        item_src.setRho(65534 );
         item_src.setTheta(65533 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -310,8 +310,8 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of RHO
-        assertEquals( item_dst.getRHO(), 65534);
+        // verify the content of Rho
+        assertEquals( item_dst.getRho(), 65534);
 // verify the content of Theta
         assertEquals( item_dst.getTheta(), 65533);
 
@@ -352,7 +352,7 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setRHO(65524 );
+        item_src.setRho(65524 );
         item_src.setTheta(65523 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -362,8 +362,8 @@ public class tstCi010_040_MeasuredPositionInPolarCoOrdinates implements UapBased
         // Copy
         Ci010_040_MeasuredPositionInPolarCoOrdinates item_dst = new Ci010_040_MeasuredPositionInPolarCoOrdinates(item_src);
 
-        // verify the content of RHO
-        assertEquals( item_dst.getRHO(), 65524);
+        // verify the content of Rho
+        assertEquals( item_dst.getRho(), 65524);
 // verify the content of Theta
         assertEquals( item_dst.getTheta(), 65523);
 
