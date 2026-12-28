@@ -157,13 +157,6 @@ public class CSpecialPurpose implements UapBasedChild {
         m_frn = frn;
     }
 
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    public int getFRN() {
-        return m_frn;
-    }
-
     //////////////////////////////
     // ASTERIX Methods
     //////////////////////////////

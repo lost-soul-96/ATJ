@@ -156,6 +156,7 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         clear();
 
         if ( m_uap.unserialize(input_stream) < 0 ) {
+            // no space left ==> rollback
             input_stream.rollback(marked_position);
             return -1;
         }
@@ -163,6 +164,7 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         // unserialize all the remaining fields
         for (UapBasedChild item : dataItems) {
             if (item.unserialize(input_stream) < 0) {
+                // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -223,14 +225,6 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
-    }
-
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
     }
 
     //////////////////////////////////////////////////////////////

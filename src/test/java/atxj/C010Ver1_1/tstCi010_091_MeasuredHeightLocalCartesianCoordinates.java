@@ -248,8 +248,7 @@ public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements Uap
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_src = new
-            Ci010_091_MeasuredHeightLocalCartesianCoordinates();
+        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_src = new Ci010_091_MeasuredHeightLocalCartesianCoordinates();
         // link the uap to the item
         item_src.setUAPFRN(this, 17);
 
@@ -263,8 +262,7 @@ public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements Uap
         assertEquals(str, "00000001 00000001 01000000");
 
         // destination item
-        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_dst = new
-            Ci010_091_MeasuredHeightLocalCartesianCoordinates();
+        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_dst = new Ci010_091_MeasuredHeightLocalCartesianCoordinates();
         assertEquals(item_dst.isEmpty(), true);
 
         // assignment
@@ -307,8 +305,7 @@ public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements Uap
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_src = new
-            Ci010_091_MeasuredHeightLocalCartesianCoordinates();
+        final Ci010_091_MeasuredHeightLocalCartesianCoordinates item_src = new Ci010_091_MeasuredHeightLocalCartesianCoordinates();
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
@@ -319,8 +316,7 @@ public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements Uap
         assertEquals(m_uap.to_string(), "00000001 00100000");
 
         // Copy
-        Ci010_091_MeasuredHeightLocalCartesianCoordinates item_dst = new Ci010_091_MeasuredHeightLocalCartesianCoordinates(
-            item_src);
+        Ci010_091_MeasuredHeightLocalCartesianCoordinates item_dst = new Ci010_091_MeasuredHeightLocalCartesianCoordinates(item_src);
 
         // verify the content of MHeight
         assertEquals( item_dst.getMHeight(), 32756);

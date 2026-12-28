@@ -674,8 +674,7 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( m_uap.to_string(), "00000001 00100000" );
 
         // Copy
-        Ci021_271_SurfaceCapabilitiesAndCharacteristics item_dst = new Ci021_271_SurfaceCapabilitiesAndCharacteristics(
-            item_src);
+        Ci021_271_SurfaceCapabilitiesAndCharacteristics item_dst = new Ci021_271_SurfaceCapabilitiesAndCharacteristics(item_src);
 
         // verify the content of Spare1
         assertEquals( item_dst.getSpare1(), 3);

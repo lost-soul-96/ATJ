@@ -173,7 +173,7 @@ public class Ci010_270_TargetSizeAndOrientation implements UapBasedChild {
             int result = item.unserialize(input_stream);
 
             if (result < 0) {
-                // no enough space to copy this item
+                // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -213,14 +213,6 @@ public class Ci010_270_TargetSizeAndOrientation implements UapBasedChild {
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
-    }
-
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
     }
 
     private void setFX(int fx_index) {

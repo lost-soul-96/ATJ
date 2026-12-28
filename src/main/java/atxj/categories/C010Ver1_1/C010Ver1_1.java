@@ -37,10 +37,8 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
     public final Ci010_041_PositionInWGS84Coordinates i041 = new Ci010_041_PositionInWGS84Coordinates();
     public final Ci010_040_MeasuredPositionInPolarCoOrdinates i040 = new Ci010_040_MeasuredPositionInPolarCoOrdinates();
     public final Ci010_042_PositionInCartesianCoordinates i042 = new Ci010_042_PositionInCartesianCoordinates();
-    public final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates i200 = new
-        Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
-    public final Ci010_202_CalculatedTrackVelocityInCartesianCoordinates i202 = new
-        Ci010_202_CalculatedTrackVelocityInCartesianCoordinates();
+    public final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates i200 = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+    public final Ci010_202_CalculatedTrackVelocityInCartesianCoordinates i202 = new Ci010_202_CalculatedTrackVelocityInCartesianCoordinates();
     public final Ci010_161_TrackNumber i161 = new Ci010_161_TrackNumber();
     public final Ci010_170_TrackStatus i170 = new Ci010_170_TrackStatus();
     public final Ci010_060_Mode3ACodeInOctalRepresentation i060 = new Ci010_060_Mode3ACodeInOctalRepresentation();
@@ -49,8 +47,7 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
     public final Ci010_250_ModeSMBData i250 = new Ci010_250_ModeSMBData();
     public final Ci010_300_VehicleFleetIdentification i300 = new Ci010_300_VehicleFleetIdentification();
     public final Ci010_090_FlightLevelInBinaryRepresentation i090 = new Ci010_090_FlightLevelInBinaryRepresentation();
-    public final Ci010_091_MeasuredHeightLocalCartesianCoordinates i091 = new
-        Ci010_091_MeasuredHeightLocalCartesianCoordinates();
+    public final Ci010_091_MeasuredHeightLocalCartesianCoordinates i091 = new Ci010_091_MeasuredHeightLocalCartesianCoordinates();
     public final Ci010_270_TargetSizeAndOrientation i270 = new Ci010_270_TargetSizeAndOrientation();
     public final Ci010_550_SystemStatus i550 = new Ci010_550_SystemStatus();
     public final Ci010_310_PreProgrammedMessage i310 = new Ci010_310_PreProgrammedMessage();
@@ -61,8 +58,8 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
     public final CSpecialPurpose RE = new CSpecialPurpose();
     public final CSpecialPurpose SP = new CSpecialPurpose();
 
-    List<UapBasedChild> dataItems = Arrays.asList( i010, i000, i020, i140, i041, i040, i042, i200, i202, i161,
-                                    i170, i060, i220, i245, i250, i300, i090, i091, i270, i550, i310, i500, i280, i131, i210, RE, SP );
+    List<UapBasedChild> dataItems = Arrays.asList( i010, i000, i020, i140, i041, i040, i042, i200, i202, i161, i170, i060, i220, i245,
+                                    i250, i300, i090, i091, i270, i550, i310, i500, i280, i131, i210, RE, SP );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -230,6 +227,7 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
         clear();
 
         if ( m_uap.unserialize(input_stream) < 0 ) {
+            // no space left ==> rollback
             input_stream.rollback(marked_position);
             return -1;
         }
@@ -237,6 +235,7 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
         // unserialize all the remaining fields
         for (UapBasedChild item : dataItems) {
             if (item.unserialize(input_stream) < 0) {
+                // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
             }
@@ -293,14 +292,6 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
-    }
-
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
     }
 
     //////////////////////////////////////////////////////////////

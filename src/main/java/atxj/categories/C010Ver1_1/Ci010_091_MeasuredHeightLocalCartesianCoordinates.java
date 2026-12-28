@@ -51,8 +51,7 @@ public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBas
      * @brief copy constructor
      *
      */
-    public Ci010_091_MeasuredHeightLocalCartesianCoordinates(final Ci010_091_MeasuredHeightLocalCartesianCoordinates
-            other) {
+    public Ci010_091_MeasuredHeightLocalCartesianCoordinates(final Ci010_091_MeasuredHeightLocalCartesianCoordinates other) {
 
         m_asterix_data = new byte[SIZE];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
@@ -66,8 +65,7 @@ public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBas
      * @brief assignment operator
      *
      */
-    public Ci010_091_MeasuredHeightLocalCartesianCoordinates set(final Ci010_091_MeasuredHeightLocalCartesianCoordinates
-            other) {
+    public Ci010_091_MeasuredHeightLocalCartesianCoordinates set(final Ci010_091_MeasuredHeightLocalCartesianCoordinates other) {
 
         if (this == other)
             return this;
@@ -100,11 +98,13 @@ public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBas
 
         // Write into the output_stream, if there is enough space
         if (output_stream.write(m_asterix_data, 0, m_asterix_data.length) < 0) {
+            // no space left ==> rollback
             output_stream.rollback(marked_position);
             return -1;
-        } else
-            // no space to copy this item
+        } else {
+            // item copied
             return m_asterix_data.length;
+        }
     }
 
     /**
@@ -124,6 +124,7 @@ public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBas
         int res = input_stream.read(m_asterix_data, 0, m_asterix_data.length);
 
         if (res < m_asterix_data.length) {
+            // no space left ==> rollback
             input_stream.rollback(marked_position);
             return -1;
         } else {
@@ -176,14 +177,6 @@ public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBas
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
-    }
-
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
     }
 
     // String Ci010_091_MeasuredHeightLocalCartesianCoordinates::to_string( int ident_chars )

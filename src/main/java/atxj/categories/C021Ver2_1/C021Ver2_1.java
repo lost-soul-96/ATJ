@@ -6,13 +6,13 @@ package atxj.categories.C021Ver2_1;
 import java.util.Arrays;
 import java.util.List;
 
-import atxj.categories.C021VerCommon_0.Ci021_RE_1_5_ReservedExpansionField;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
 import atxj.common.CSpecialPurpose;
+import atxj.categories.C021VerCommon.Ci021_RE_1_5_ReservedExpansionField;
 
 // ADS-B Target Reports
 
@@ -76,9 +76,9 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     public final Ci021_RE_1_5_ReservedExpansionField RE = new Ci021_RE_1_5_ReservedExpansionField();
     public final CSpecialPurpose SP = new CSpecialPurpose();
 
-    List<UapBasedChild> dataItems = Arrays.asList(i010, i040, i161, i015, i071, i130, i131, i072, i150, i151,
-            i080, i073, i074, i075, i076, i140, i090, i210, i070, i230, i145, i152, i200, i155, i157, i160, i165,
-            i077, i170, i020, i220, i146, i148, i110, i016, i008, i271, i132, i250, i260, i400, i295, RE, SP);
+    List<UapBasedChild> dataItems = Arrays.asList( i010, i040, i161, i015, i071, i130, i131, i072, i150, i151, i080, i073, i074, i075,
+                                    i076, i140, i090, i210, i070, i230, i145, i152, i200, i155, i157, i160, i165, i077, i170, i020, i220, i146, i148, i110, i016,
+                                    i008, i271, i132, i250, i260, i400, i295, RE, SP );
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -92,7 +92,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
         for (UapBasedChild item : dataItems) {
             if ((counter % 8) == 0)
                 counter++;
-            item.setUAPFRN(this, counter - 1);
+            item.setUAPFRN( this, counter - 1);
             counter++;
         }
     }
@@ -103,7 +103,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      * @brief copy constructor
      *
      */
-    public C021Ver2_1(final C021Ver2_1 other) {
+    public C021Ver2_1( final C021Ver2_1 other ) {
 
         // copy the UAP
         m_uap.set(other.m_uap);
@@ -115,7 +115,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
         for (UapBasedChild item : dataItems) {
             if ((counter % 8) == 0)
                 counter++;
-            item.setUAPFRN(this, counter - 1);
+            item.setUAPFRN( this, counter - 1);
             counter++;
         }
 
@@ -173,9 +173,9 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      * @brief assignment
      *
      */
-    public C021Ver2_1 set(final C021Ver2_1 other) {
+    public C021Ver2_1 set( final C021Ver2_1 other ) {
 
-        if (this == other)
+        if ( this == other )
             return this;
 
         // copy the setUAP
@@ -239,14 +239,14 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize(AtxjArrayOutputStream output_stream) {
+    public int serialize( AtxjArrayOutputStream output_stream ) {
 
-        if (isEmpty())
+        if ( isEmpty() )
             return 0; // no data available
 
         int marked_position = output_stream.count();
 
-        if (m_uap.serialize(output_stream) < 0) {
+        if ( m_uap.serialize(output_stream) < 0 ) {
             output_stream.rollback(marked_position);
             return -1;
         }
@@ -259,7 +259,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
             }
         }
 
-        return (output_stream.count() - marked_position);
+        return ( output_stream.count() - marked_position );
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -267,19 +267,20 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream: string containing the input data
+     * @param input_stream:     string containing the input data
      *
      * @return
-     *         >=0 : number of bytes red from the input stream
+     *          >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
-    public int unserialize(AtxjArrayInputStream input_stream) {
+    public int unserialize( AtxjArrayInputStream input_stream ) {
 
         int marked_position = input_stream.count();
 
         clear();
 
-        if (m_uap.unserialize(input_stream) < 0) {
+        if ( m_uap.unserialize(input_stream) < 0 ) {
+            // no space left ==> rollback
             input_stream.rollback(marked_position);
             return -1;
         }
@@ -287,13 +288,14 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
         // unserialize all the remaining fields
         for (UapBasedChild item : dataItems) {
             if (item.unserialize(input_stream) < 0) {
+                // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
             }
         }
 
         // return the number of consumed octets
-        return (input_stream.count() - marked_position);
+        return ( input_stream.count() - marked_position );
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -313,8 +315,8 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      * @brief checks if the category is empty (no data written)
      *
      * @return
-     *         1 Empty item (never written)
-     *         0
+     *     1   Empty item (never written)
+     *     0
      */
     public boolean isEmpty() {
         return m_uap.isEmpty();
@@ -323,11 +325,11 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     //////////////////////////////////////////////////////////////
 
     public int setUAP() {
-        if (m_parent != null) {
+        if ( m_parent != null ) {
             if (m_uap.isEmpty())
-                m_parent.resetFRN(m_frn);
+                m_parent.resetFRN( m_frn );
             else
-                m_parent.setFRN(m_frn);
+                m_parent.setFRN( m_frn );
         }
         return 0;
     }
@@ -345,14 +347,6 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
         m_frn = frn;
     }
 
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
-    }
-
     //////////////////////////////////////////////////////////////
 
     /**
@@ -361,11 +355,11 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      * @param frn position in the UAP
      */
     @Override
-    public void setFRN(int frn) {
-        if (m_uap.isEmpty() && m_parent != null)
-            m_parent.setFRN(m_frn);
+    public void setFRN( int frn ) {
+        if ( m_uap.isEmpty() && m_parent != null )
+            m_parent.setFRN( m_frn );
 
-        m_uap.setPosition(frn);
+        m_uap.setPosition( frn );
     }
 
     //////////////////////////////////////////////////////////////
@@ -374,14 +368,14 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      * @brief reset the position frn in the UAP owned by the parent
      *
      * @param parent reference to the CUAPBasedParent object
-     * @param frn    position in the UAP for this child
+     * @param frn  position in the UAP for this child
      */
     @Override
-    public void resetFRN(int frn) {
-        m_uap.resetPosition(frn);
+    public void resetFRN( int frn ) {
+        m_uap.resetPosition( frn );
 
-        if (m_uap.isEmpty() && m_parent != null)
-            m_parent.resetFRN(m_frn);
+        if ( m_uap.isEmpty() && m_parent != null )
+            m_parent.resetFRN( m_frn );
     }
 
     /**
@@ -393,13 +387,13 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
      */
     @Override
     public boolean isUAPSet(int frn) {
-        return (m_uap.getPosition(frn) != 0);
+        return (m_uap.getPosition( frn ) != 0);
     }
 
     /**
-     * @brief return the category number (Ex: 19/20/21)
-     *
-     */
+         * @brief return the category number (Ex: 19/20/21)
+         *
+         */
     public int getCategory() {
         return m_category;
     }
@@ -411,7 +405,6 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     public int getVersion() {
         return m_version;
     }
-
     /**
      * @brief return the release number of category (23/26/4/6)
      *
@@ -423,7 +416,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     /**
      * @brief return the release number of category
      *
-     * @return: in Cat 21 Version 1.18 returns "Cat 21 Ver 1.18"
+     *  @return: in Cat 21 Version 1.18 returns "Cat 21 Ver 1.18"
      */
     String getCategoryAndVersion() {
         return m_category_and_version;
@@ -458,7 +451,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX1Set() {
-        return (m_uap.getPosition(7) != 0);
+        return (m_uap.getPosition(7 ) != 0);
     }
 
     boolean is072Set() {
@@ -490,7 +483,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX2Set() {
-        return (m_uap.getPosition(15) != 0);
+        return (m_uap.getPosition(15 ) != 0);
     }
 
     boolean is076Set() {
@@ -522,7 +515,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX3Set() {
-        return (m_uap.getPosition(23) != 0);
+        return (m_uap.getPosition(23 ) != 0);
     }
 
     boolean is152Set() {
@@ -554,7 +547,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX4Set() {
-        return (m_uap.getPosition(31) != 0);
+        return (m_uap.getPosition(31 ) != 0);
     }
 
     boolean is170Set() {
@@ -586,7 +579,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX5Set() {
-        return (m_uap.getPosition(39) != 0);
+        return (m_uap.getPosition(39 ) != 0);
     }
 
     boolean is008Set() {
@@ -618,7 +611,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX6Set() {
-        return (m_uap.getPosition(47) != 0);
+        return (m_uap.getPosition(47 ) != 0);
     }
 
     boolean isRESet() {
@@ -630,7 +623,7 @@ public class C021Ver2_1 implements UapBasedChild, UapBasedParent {
     }
 
     boolean isFX7Set() {
-        return (m_uap.getPosition(55) != 0);
+        return (m_uap.getPosition(55 ) != 0);
     }
 
 }

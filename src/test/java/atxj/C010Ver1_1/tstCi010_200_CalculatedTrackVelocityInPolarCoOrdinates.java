@@ -62,8 +62,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
     @DisplayName("empty method")
     public void emptyTest() {
         // check that the empty item can not be serialized
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
 
         item.setUAPFRN(this, 5);
 
@@ -88,8 +87,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
     public void setGetTest() {
         // TEST 1
         // verify that after filling one field of the item the others remain set to 0
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
@@ -136,8 +134,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
         // TEST 2
         // 1. verify that as setting a single field of the item the UAP is filled in
         // 2. each time the item is cleaned up, the UAP becomes empty
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         // Link the item to the UAP
         item.setUAPFRN(this, 5);
         // Verify that the item is empty
@@ -176,8 +173,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
     @DisplayName("serialize methods")
     public void serializeTest() {
         // TEST 3
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
         assertEquals(m_uap.isEmpty(), true);
@@ -237,8 +233,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
     public void unserializeTest() {
         // TEST 4
         // Verify that the item can be correctly deserialized
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         item.setUAPFRN(this, 5);
 
         // TEST 4
@@ -293,8 +288,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_src = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_src = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         // link the uap to the item
         item_src.setUAPFRN(this, 17);
 
@@ -309,8 +303,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
         assertEquals(str, "00000001 00000001 01000000");
 
         // destination item
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_dst = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_dst = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         assertEquals(item_dst.isEmpty(), true);
 
         // assignment
@@ -355,8 +348,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
         // check that the UAP is empty
         assertTrue(m_uap.isEmpty());
 
-        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_src = new
-            Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
+        final Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_src = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates();
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
@@ -368,8 +360,7 @@ public class tstCi010_200_CalculatedTrackVelocityInPolarCoOrdinates implements U
         assertEquals(m_uap.to_string(), "00000001 00100000");
 
         // Copy
-        Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_dst = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates(
-            item_src);
+        Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates item_dst = new Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates(item_src);
 
         // verify the content of GS
         assertEquals( item_dst.getGS(), 65524);

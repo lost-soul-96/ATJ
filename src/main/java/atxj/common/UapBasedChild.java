@@ -9,11 +9,6 @@ public interface UapBasedChild {
      */
     public void setUAPFRN(UapBasedParent parent, int frn);
 
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    public int getFRN();
-
     public int serialize(AtxjArrayOutputStream output_stream);
 
     public int unserialize(AtxjArrayInputStream input);

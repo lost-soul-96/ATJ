@@ -101,8 +101,8 @@ public class Ci010_280_SpecialPurpose implements UapBasedChild {
         output_stream.write(m_array.size());
 
         for ( int inx = 0; inx < m_array.size(); ++inx ) {
-            int len = m_array.get(inx).serialize( output_stream );
-            if ( len == -1 ) {
+            if ( m_array.get(inx).serialize( output_stream ) < 0 ) {
+                // no space left ==> rollback
                 output_stream.rollback( marked_position );
                 return -1;
             }
@@ -131,14 +131,15 @@ public class Ci010_280_SpecialPurpose implements UapBasedChild {
         int repetitions = input_stream.read();
 
         if (repetitions < 0) {
+            // no space left ==> rollback
             input_stream.rollback(marked_position);
             return -1; // error: read overflow
         }
 
         for ( int inx = 0; inx < repetitions; inx++ ) {
             Ci010_280_SpecialPurposeRepetition tmp = new Ci010_280_SpecialPurposeRepetition();
-            int len = tmp.unserialize( input_stream );
-            if ( len == -1 ) {
+            if ( tmp.unserialize( input_stream ) < 0 ) {
+                // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1; // overflow: no more data
             }
@@ -172,14 +173,6 @@ public class Ci010_280_SpecialPurpose implements UapBasedChild {
     public void setUAPFRN(UapBasedParent parent, int frn) {
         m_parent = parent;
         m_frn = frn;
-    }
-
-    /**
-     * @brief return frn (Field Reference Number) of this data item
-     */
-    @Override
-    public int getFRN() {
-        return m_frn;
     }
 
     //////////////////////////////////////////////////////////////
