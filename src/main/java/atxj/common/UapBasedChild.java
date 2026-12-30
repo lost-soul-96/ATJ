@@ -1,6 +1,8 @@
 package atxj.common;
 
-public interface UapBasedChild {
+import atxj.categories.C010Ver1_1.C010Ver1_1;
+
+public interface UapBasedChild<ClassName> {
 
     /**
      * @brief
@@ -36,4 +38,6 @@ public interface UapBasedChild {
      *
      */
     public void clear();
+
+    public ClassName set(final ClassName other);
 }

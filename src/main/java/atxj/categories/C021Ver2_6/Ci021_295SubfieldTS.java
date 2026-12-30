@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. In all the subfields, the maximum value indicates 'maximum value or above'.
  */
 
-public class Ci021_295SubfieldTS implements UapBasedChild {
+public class Ci021_295SubfieldTS implements UapBasedChild<Ci021_295SubfieldTS> {
 
     static final private int SIZE = 1;
 

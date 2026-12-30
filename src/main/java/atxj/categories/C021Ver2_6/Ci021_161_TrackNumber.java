@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_161_TrackNumber implements UapBasedChild {
+public class Ci021_161_TrackNumber implements UapBasedChild<Ci021_161_TrackNumber> {
 
     static final private int SIZE = 2;
 

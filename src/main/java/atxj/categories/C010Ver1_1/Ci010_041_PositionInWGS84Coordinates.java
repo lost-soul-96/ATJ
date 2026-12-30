@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_041_PositionInWGS84Coordinates implements UapBasedChild {
+public class Ci010_041_PositionInWGS84Coordinates implements UapBasedChild<Ci010_041_PositionInWGS84Coordinates> {
 
     static final private int SIZE = 8;
 

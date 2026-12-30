@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChild {
+public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChild<Ci010_040_MeasuredPositionInPolarCoOrdinates> {
 
     static final private int SIZE = 4;
 

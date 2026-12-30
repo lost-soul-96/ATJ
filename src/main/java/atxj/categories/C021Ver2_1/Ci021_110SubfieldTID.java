@@ -22,7 +22,7 @@ import atxj.common.UapBasedParent;
 6. TOV is meaningful only if TOA is set to 1.
  */
 
-public class Ci021_110SubfieldTID implements UapBasedChild {
+public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID> {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;

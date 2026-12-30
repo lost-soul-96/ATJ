@@ -18,7 +18,8 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision implements UapBasedChild {
+public class Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision implements
+    UapBasedChild<Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision> {
 
     static final private int SIZE = 4;
 

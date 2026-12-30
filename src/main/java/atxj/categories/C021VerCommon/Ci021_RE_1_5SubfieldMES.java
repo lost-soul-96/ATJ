@@ -21,7 +21,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // TYPE: Compound
 
-public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
+public class Ci021_RE_1_5SubfieldMES implements UapBasedChild<Ci021_RE_1_5SubfieldMES>, UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -79,12 +79,16 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
         }
 
         // copy the items
-        SUM.set(other.SUM);
-        PNO.set(other.PNO);
-        EM1.set(other.EM1);
-        XP.set(other.XP);
-        FOM.set(other.FOM);
-        M2.set(other.M2);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// SUM.set(other.SUM);
+// PNO.set(other.PNO);
+// EM1.set(other.EM1);
+// XP.set(other.XP);
+// FOM.set(other.FOM);
+// M2.set(other.M2);
 
     }
 
@@ -105,12 +109,16 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // copy the items
-        SUM.set(other.SUM);
-        PNO.set(other.PNO);
-        EM1.set(other.EM1);
-        XP.set(other.XP);
-        FOM.set(other.FOM);
-        M2.set(other.M2);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// SUM.set(other.SUM);
+// PNO.set(other.PNO);
+// EM1.set(other.EM1);
+// XP.set(other.XP);
+// FOM.set(other.FOM);
+// M2.set(other.M2);
 // COPY_ITEM
 
         return this;

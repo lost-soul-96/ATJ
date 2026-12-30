@@ -21,7 +21,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // TYPE: Compound
 
-public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBasedParent {
+public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_RE_1_5_ReservedExpansionField>, UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -86,14 +86,18 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         }
 
         // copy the items
-        BPS.set(other.BPS);
-        SelH.set(other.SelH);
-        NAV.set(other.NAV);
-        GAO.set(other.GAO);
-        SGV.set(other.SGV);
-        STA.set(other.STA);
-        TNH.set(other.TNH);
-        MES.set(other.MES);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// BPS.set(other.BPS);
+// SelH.set(other.SelH);
+// NAV.set(other.NAV);
+// GAO.set(other.GAO);
+// SGV.set(other.SGV);
+// STA.set(other.STA);
+// TNH.set(other.TNH);
+// MES.set(other.MES);
 
     }
 
@@ -114,14 +118,18 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         setUAP();
 
         // copy the items
-        BPS.set(other.BPS);
-        SelH.set(other.SelH);
-        NAV.set(other.NAV);
-        GAO.set(other.GAO);
-        SGV.set(other.SGV);
-        STA.set(other.STA);
-        TNH.set(other.TNH);
-        MES.set(other.MES);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// BPS.set(other.BPS);
+// SelH.set(other.SelH);
+// NAV.set(other.NAV);
+// GAO.set(other.GAO);
+// SGV.set(other.SGV);
+// STA.set(other.STA);
+// TNH.set(other.TNH);
+// MES.set(other.MES);
 // COPY_ITEM
 
         return this;

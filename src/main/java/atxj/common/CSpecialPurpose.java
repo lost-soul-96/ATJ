@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 // TYPE: Fixed
 
-public class CSpecialPurpose implements UapBasedChild {
+public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
 
     byte[] m_asterix_data;
 

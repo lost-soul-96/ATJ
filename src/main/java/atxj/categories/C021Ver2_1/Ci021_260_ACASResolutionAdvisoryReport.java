@@ -21,7 +21,7 @@ import atxj.utils.bit;
 4. Refer to ICAO Annex 10 SARPs for detailed explanations [Ref. 10].
  */
 
-public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild {
+public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild<Ci021_260_ACASResolutionAdvisoryReport> {
 
     static final private int SIZE = 7;
 

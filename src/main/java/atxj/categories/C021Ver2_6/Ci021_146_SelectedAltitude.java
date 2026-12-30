@@ -20,7 +20,7 @@ import atxj.utils.bit;
 3. Vertical mode indications supporting the determination of the nature of the Selected Altitude are provided in the Reserved Expansion Field in the subfield NAV.
  */
 
-public class Ci021_146_SelectedAltitude implements UapBasedChild {
+public class Ci021_146_SelectedAltitude implements UapBasedChild<Ci021_146_SelectedAltitude> {
 
     static final private int SIZE = 2;
 

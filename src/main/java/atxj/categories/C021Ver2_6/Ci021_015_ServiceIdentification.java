@@ -21,7 +21,7 @@ import atxj.utils.bit;
 2- The service identification is also available in item I023/015 [Ref. 3].
  */
 
-public class Ci021_015_ServiceIdentification implements UapBasedChild {
+public class Ci021_015_ServiceIdentification implements UapBasedChild<Ci021_015_ServiceIdentification> {
 
     static final private int SIZE = 1;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_00_BDSRegister implements UapBasedChild {
+public class CBDS_00_BDSRegister implements UapBasedChild<CBDS_00_BDSRegister> {
 
     static final private int SIZE = 8;
 

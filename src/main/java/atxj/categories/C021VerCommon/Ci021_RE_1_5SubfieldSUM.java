@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_RE_1_5SubfieldSUM implements UapBasedChild {
+public class Ci021_RE_1_5SubfieldSUM implements UapBasedChild<Ci021_RE_1_5SubfieldSUM> {
 
     static final private int SIZE = 1;
 

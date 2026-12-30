@@ -18,7 +18,7 @@ import atxj.utils.bit;
 Bit-8 (ICF), when set to '1' indicates that new information is available in the Mode S GICB registers 40, 41 or 42.
  */
 
-public class Ci021_200_TargetStatus implements UapBasedChild {
+public class Ci021_200_TargetStatus implements UapBasedChild<Ci021_200_TargetStatus> {
 
     static final private int SIZE = 1;
 

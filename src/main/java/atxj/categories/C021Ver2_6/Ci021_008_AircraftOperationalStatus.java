@@ -19,7 +19,7 @@ import atxj.utils.bit;
                   Expansion Field of Category 021.
  */
 
-public class Ci021_008_AircraftOperationalStatus implements UapBasedChild {
+public class Ci021_008_AircraftOperationalStatus implements UapBasedChild<Ci021_008_AircraftOperationalStatus> {
 
     static final private int SIZE = 1;
 

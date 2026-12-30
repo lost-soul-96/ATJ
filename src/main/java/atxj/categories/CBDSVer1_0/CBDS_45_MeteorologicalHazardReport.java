@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild {
+public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45_MeteorologicalHazardReport> {
 
     static final private int SIZE = 8;
 

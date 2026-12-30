@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_131_SignalAmplitude implements UapBasedChild {
+public class Ci010_131_SignalAmplitude implements UapBasedChild<Ci010_131_SignalAmplitude> {
 
     static final private int SIZE = 1;
 

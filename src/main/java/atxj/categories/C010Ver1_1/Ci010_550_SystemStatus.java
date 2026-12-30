@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_550_SystemStatus implements UapBasedChild {
+public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemStatus> {
 
     static final private int SIZE = 1;
 

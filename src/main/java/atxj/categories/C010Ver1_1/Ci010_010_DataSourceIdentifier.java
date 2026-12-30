@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_010_DataSourceIdentifier implements UapBasedChild {
+public class Ci010_010_DataSourceIdentifier implements UapBasedChild<Ci010_010_DataSourceIdentifier> {
 
     static final private int SIZE = 2;
 

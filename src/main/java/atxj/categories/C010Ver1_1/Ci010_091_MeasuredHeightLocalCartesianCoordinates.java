@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBasedChild {
+public class Ci010_091_MeasuredHeightLocalCartesianCoordinates implements UapBasedChild<Ci010_091_MeasuredHeightLocalCartesianCoordinates> {
 
     static final private int SIZE = 2;
 

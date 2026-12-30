@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_245_TargetIdentification implements UapBasedChild {
+public class Ci010_245_TargetIdentification implements UapBasedChild<Ci010_245_TargetIdentification> {
 
     static final private int SIZE = 7;
 

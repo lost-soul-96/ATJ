@@ -19,7 +19,7 @@ import atxj.utils.bit;
 2. A value of '0111111111111111' indicates that the aircraft transmits a 'greater than' indication.
  */
 
-public class Ci021_140_GeometricHeight implements UapBasedChild {
+public class Ci021_140_GeometricHeight implements UapBasedChild<Ci021_140_GeometricHeight> {
 
     static final private int SIZE = 2;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 True North Heading is defined in the Reserved Expansion Field in the subfield TNH.
  */
 
-public class Ci021_152_MagneticHeading implements UapBasedChild {
+public class Ci021_152_MagneticHeading implements UapBasedChild<Ci021_152_MagneticHeading> {
 
     static final private int SIZE = 2;
 

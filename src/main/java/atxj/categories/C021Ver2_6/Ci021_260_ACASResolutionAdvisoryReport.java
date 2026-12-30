@@ -30,7 +30,7 @@ import atxj.utils.bit;
                    DO-386 [13] chapter 2.2.3.8.3.2.10)\n
  */
 
-public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild {
+public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild<Ci021_260_ACASResolutionAdvisoryReport> {
 
     static final private int SIZE = 7;
 

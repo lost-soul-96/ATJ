@@ -18,7 +18,7 @@ import atxj.utils.bit;
 This item is kept for backward compatibility but shall not be used for 'version 2' ADS-B systems (as defined by data item I021/210, bits 6/4) for which item 146 will be used to forward the MCP/FCU or the FMS selected altitude information. For 'version 2' ADS-B systems, the vertical mode indications will be provided through the Reserved Expansion Field in the subfield NAV .
  */
 
-public class Ci021_148_FinalStateSelectedAltitude implements UapBasedChild {
+public class Ci021_148_FinalStateSelectedAltitude implements UapBasedChild<Ci021_148_FinalStateSelectedAltitude> {
 
     static final private int SIZE = 2;
 

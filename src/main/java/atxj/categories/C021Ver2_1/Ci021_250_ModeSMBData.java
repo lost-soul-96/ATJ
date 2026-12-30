@@ -18,7 +18,7 @@ import atxj.common.UapBasedParent;
 2. For the transmission of BDS30, item 260 is used.
  */
 
-public class Ci021_250_ModeSMBData implements UapBasedChild {
+public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBData> {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates implements UapBasedChild {
+public class Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates implements UapBasedChild<Ci010_200_CalculatedTrackVelocityInPolarCoOrdinates> {
 
     static final private int SIZE = 4;
 

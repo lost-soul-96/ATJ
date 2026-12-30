@@ -22,7 +22,7 @@ import atxj.utils.variableFixedItem;
 6. TOV is meaningful only if TOA is set to 1.
  */
 
-public class Ci021_110SubfieldTIS implements UapBasedChild {
+public class Ci021_110SubfieldTIS implements UapBasedChild<Ci021_110SubfieldTIS> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

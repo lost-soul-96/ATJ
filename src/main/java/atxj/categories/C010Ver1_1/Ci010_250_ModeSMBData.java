@@ -17,7 +17,7 @@ import atxj.common.UapBasedParent;
 
  */
 
-public class Ci010_250_ModeSMBData implements UapBasedChild {
+public class Ci010_250_ModeSMBData implements UapBasedChild<Ci010_250_ModeSMBData> {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;

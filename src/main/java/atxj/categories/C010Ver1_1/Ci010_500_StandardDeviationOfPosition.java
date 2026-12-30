@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_500_StandardDeviationOfPosition implements UapBasedChild {
+public class Ci010_500_StandardDeviationOfPosition implements UapBasedChild<Ci010_500_StandardDeviationOfPosition> {
 
     static final private int SIZE = 4;
 

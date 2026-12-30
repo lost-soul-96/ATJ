@@ -18,7 +18,7 @@ import atxj.utils.bit;
 The up-to-date list of SACs is published on the EUROCONTROL ASTERIX Web Site (http://www.eurocontrol.int/services/system-area-code-list).
  */
 
-public class Ci021_010_DataSourceIdentification implements UapBasedChild {
+public class Ci021_010_DataSourceIdentification implements UapBasedChild<Ci021_010_DataSourceIdentification> {
 
     static final private int SIZE = 2;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_042_PositionInCartesianCoordinates implements UapBasedChild {
+public class Ci010_042_PositionInCartesianCoordinates implements UapBasedChild<Ci010_042_PositionInCartesianCoordinates> {
 
     static final private int SIZE = 4;
 

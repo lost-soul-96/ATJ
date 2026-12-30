@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_210_CalculatedAcceleration implements UapBasedChild {
+public class Ci010_210_CalculatedAcceleration implements UapBasedChild<Ci010_210_CalculatedAcceleration> {
 
     static final private int SIZE = 2;
 

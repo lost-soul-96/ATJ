@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. This item contains the same information as item I023/101 in ASTERIX category 023 [Ref. 3]. Since not all service users receive category 023 data, this information has to be conveyed in category 021 as well. 2. If this item is due to be sent according to the encoding rule above, it shall be sent with the next target report
  */
 
-public class Ci021_016_ServiceManagement implements UapBasedChild {
+public class Ci021_016_ServiceManagement implements UapBasedChild<Ci021_016_ServiceManagement> {
 
     static final private int SIZE = 1;
 

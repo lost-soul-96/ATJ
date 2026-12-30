@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_000_MessageType implements UapBasedChild {
+public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageType> {
 
     static final private int SIZE = 1;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 The time of ASTERIX report transmission value is reset to zero at every midnight.
  */
 
-public class Ci021_077_TimeOfASTERIXReportTransmission implements UapBasedChild {
+public class Ci021_077_TimeOfASTERIXReportTransmission implements UapBasedChild<Ci021_077_TimeOfASTERIXReportTransmission> {
 
     static final private int SIZE = 3;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 - The value gives the amplitude of the latest received squitter.
  */
 
-public class Ci021_132_MessageAmplitude implements UapBasedChild {
+public class Ci021_132_MessageAmplitude implements UapBasedChild<Ci021_132_MessageAmplitude> {
 
     static final private int SIZE = 1;
 

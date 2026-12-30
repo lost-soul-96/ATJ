@@ -19,7 +19,7 @@ import atxj.utils.bit;
 2. The Surface Ground Vector format is defined in the Reserved Expansion Field in the subfield SGV.
  */
 
-public class Ci021_160_AirborneGroundVector implements UapBasedChild {
+public class Ci021_160_AirborneGroundVector implements UapBasedChild<Ci021_160_AirborneGroundVector> {
 
     static final private int SIZE = 4;
 

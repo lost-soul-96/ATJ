@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_310_PreProgrammedMessage implements UapBasedChild {
+public class Ci010_310_PreProgrammedMessage implements UapBasedChild<Ci010_310_PreProgrammedMessage> {
 
     static final private int SIZE = 1;
 

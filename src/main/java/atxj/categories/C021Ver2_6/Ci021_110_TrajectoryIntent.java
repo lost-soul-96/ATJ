@@ -26,7 +26,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // TYPE: Compound
 
-public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent {
+public class Ci021_110_TrajectoryIntent implements UapBasedChild<Ci021_110_TrajectoryIntent>, UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -71,8 +71,12 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         }
 
         // copy the items
-        TIS.set(other.TIS);
-        TID.set(other.TID);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// TIS.set(other.TIS);
+// TID.set(other.TID);
 
     }
 
@@ -93,8 +97,12 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         setUAP();
 
         // copy the items
-        TIS.set(other.TIS);
-        TID.set(other.TID);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// TIS.set(other.TIS);
+// TID.set(other.TID);
 // COPY_ITEM
 
         return this;

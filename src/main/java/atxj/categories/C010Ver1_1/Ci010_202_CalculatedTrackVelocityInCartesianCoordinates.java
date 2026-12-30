@@ -18,7 +18,8 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_202_CalculatedTrackVelocityInCartesianCoordinates implements UapBasedChild {
+public class Ci010_202_CalculatedTrackVelocityInCartesianCoordinates implements
+    UapBasedChild<Ci010_202_CalculatedTrackVelocityInCartesianCoordinates> {
 
     static final private int SIZE = 4;
 

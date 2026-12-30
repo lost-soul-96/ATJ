@@ -17,7 +17,7 @@ import atxj.utils.variableFixedItem;
 
  */
 
-public class Ci010_020_TargetReportDescriptor implements UapBasedChild {
+public class Ci010_020_TargetReportDescriptor implements UapBasedChild<Ci010_020_TargetReportDescriptor> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

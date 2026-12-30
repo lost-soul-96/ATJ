@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_250_ModeSMBDataRepetition implements UapBasedChild {
+public class Ci010_250_ModeSMBDataRepetition implements UapBasedChild<Ci010_250_ModeSMBDataRepetition> {
 
     static final private int SIZE = 8;
 

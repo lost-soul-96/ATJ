@@ -38,7 +38,7 @@ import atxj.utils.bit;
                   that can be encoded in the version of this specification.
  */
 
-public class Ci021_210_MOPSVersion implements UapBasedChild {
+public class Ci021_210_MOPSVersion implements UapBasedChild<Ci021_210_MOPSVersion> {
 
     static final private int SIZE = 1;
 

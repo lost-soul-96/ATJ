@@ -19,7 +19,7 @@ import atxj.utils.bit;
                   in the ATP indication in the Primary Subfield of Data Item I021/040.
  */
 
-public class Ci021_080_TargetAddress implements UapBasedChild {
+public class Ci021_080_TargetAddress implements UapBasedChild<Ci021_080_TargetAddress> {
 
     static final private int SIZE = 3;
 

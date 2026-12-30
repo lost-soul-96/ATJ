@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_RE_1_5SubfieldPNO implements UapBasedChild {
+public class Ci021_RE_1_5SubfieldPNO implements UapBasedChild<Ci021_RE_1_5SubfieldPNO> {
 
     static final private int SIZE = 4;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. In all the subfields, the age is the time delay since the latest update received from the target. 2. In all the subfields, the maximum value indicates "maximum value or above".
  */
 
-public class Ci021_295SubfieldSCC implements UapBasedChild {
+public class Ci021_295SubfieldSCC implements UapBasedChild<Ci021_295SubfieldSCC> {
 
     static final private int SIZE = 1;
 

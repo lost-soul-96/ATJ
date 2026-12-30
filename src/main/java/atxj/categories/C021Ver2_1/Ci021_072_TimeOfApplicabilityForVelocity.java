@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. The time of applicability value is reset to zero at every midnight. 2. The time of applicability indicates the exact time at which the velocity information transmitted in the target report is valid. 3. This item will not be available in some ADS-B technologies.
  */
 
-public class Ci021_072_TimeOfApplicabilityForVelocity implements UapBasedChild {
+public class Ci021_072_TimeOfApplicabilityForVelocity implements UapBasedChild<Ci021_072_TimeOfApplicabilityForVelocity> {
 
     static final private int SIZE = 3;
 

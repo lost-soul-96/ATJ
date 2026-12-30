@@ -23,7 +23,7 @@ import atxj.utils.bit;
 6. TOV is meaningful only if TOA is set to 1.
  */
 
-public class Ci021_110SubfieldTIDRepetition implements UapBasedChild {
+public class Ci021_110SubfieldTIDRepetition implements UapBasedChild<Ci021_110SubfieldTIDRepetition> {
 
     static final private int SIZE = 15;
 

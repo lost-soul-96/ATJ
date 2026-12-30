@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. The time of applicability value is reset to zero at every midnight. 2. The time of applicability indicates the exact time at which the position transmitted in the target report is valid.
  */
 
-public class Ci021_071_TimeOfApplicabilityForPosition implements UapBasedChild {
+public class Ci021_071_TimeOfApplicabilityForPosition implements UapBasedChild<Ci021_071_TimeOfApplicabilityForPosition> {
 
     static final private int SIZE = 3;
 

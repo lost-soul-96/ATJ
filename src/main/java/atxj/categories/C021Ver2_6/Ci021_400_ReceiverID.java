@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_400_ReceiverID implements UapBasedChild {
+public class Ci021_400_ReceiverID implements UapBasedChild<Ci021_400_ReceiverID> {
 
     static final private int SIZE = 1;
 

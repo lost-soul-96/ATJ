@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_40_SelectedVerticalIntention implements UapBasedChild {
+public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_SelectedVerticalIntention> {
 
     static final private int SIZE = 8;
 

@@ -17,7 +17,7 @@ import atxj.utils.variableFixedItem;
 
  */
 
-public class Ci010_170_TrackStatus implements UapBasedChild {
+public class Ci010_170_TrackStatus implements UapBasedChild<Ci010_170_TrackStatus> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

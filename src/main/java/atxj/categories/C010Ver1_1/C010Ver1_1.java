@@ -3,13 +3,11 @@ package atxj.categories.C010Ver1_1;
 
 // TYPE: Category
 
-import java.util.Arrays;
 import java.util.List;
 import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
 import atxj.common.CSpecialPurpose;
@@ -17,7 +15,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // Transmission of Monosensor Surface Movement Data
 
-public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
+public class C010Ver1_1 implements UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -102,33 +100,36 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
         }
 
         // copy the items
-        i010.set(other.i010);
-        i000.set(other.i000);
-        i020.set(other.i020);
-        i140.set(other.i140);
-        i041.set(other.i041);
-        i040.set(other.i040);
-        i042.set(other.i042);
-        i200.set(other.i200);
-        i202.set(other.i202);
-        i161.set(other.i161);
-        i170.set(other.i170);
-        i060.set(other.i060);
-        i220.set(other.i220);
-        i245.set(other.i245);
-        i250.set(other.i250);
-        i300.set(other.i300);
-        i090.set(other.i090);
-        i091.set(other.i091);
-        i270.set(other.i270);
-        i550.set(other.i550);
-        i310.set(other.i310);
-        i500.set(other.i500);
-        i280.set(other.i280);
-        i131.set(other.i131);
-        i210.set(other.i210);
-        RE.set(other.RE);
-        SP.set(other.SP);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // i010.set(other.i010);
+// i000.set(other.i000);
+// i020.set(other.i020);
+// i140.set(other.i140);
+// i041.set(other.i041);
+// i040.set(other.i040);
+// i042.set(other.i042);
+// i200.set(other.i200);
+// i202.set(other.i202);
+// i161.set(other.i161);
+// i170.set(other.i170);
+// i060.set(other.i060);
+// i220.set(other.i220);
+// i245.set(other.i245);
+// i250.set(other.i250);
+// i300.set(other.i300);
+// i090.set(other.i090);
+// i091.set(other.i091);
+// i270.set(other.i270);
+// i550.set(other.i550);
+// i310.set(other.i310);
+// i500.set(other.i500);
+// i280.set(other.i280);
+// i131.set(other.i131);
+// i210.set(other.i210);
+// RE.set(other.RE);
+// SP.set(other.SP);
 
     }
 
@@ -146,33 +147,37 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
         // copy the setUAP
         m_uap.set(other.m_uap);
 
-        i010.set(other.i010);
-        i000.set(other.i000);
-        i020.set(other.i020);
-        i140.set(other.i140);
-        i041.set(other.i041);
-        i040.set(other.i040);
-        i042.set(other.i042);
-        i200.set(other.i200);
-        i202.set(other.i202);
-        i161.set(other.i161);
-        i170.set(other.i170);
-        i060.set(other.i060);
-        i220.set(other.i220);
-        i245.set(other.i245);
-        i250.set(other.i250);
-        i300.set(other.i300);
-        i090.set(other.i090);
-        i091.set(other.i091);
-        i270.set(other.i270);
-        i550.set(other.i550);
-        i310.set(other.i310);
-        i500.set(other.i500);
-        i280.set(other.i280);
-        i131.set(other.i131);
-        i210.set(other.i210);
-        RE.set(other.RE);
-        SP.set(other.SP);
+        // copy the items
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // i010.set(other.i010);
+// i000.set(other.i000);
+// i020.set(other.i020);
+// i140.set(other.i140);
+// i041.set(other.i041);
+// i040.set(other.i040);
+// i042.set(other.i042);
+// i200.set(other.i200);
+// i202.set(other.i202);
+// i161.set(other.i161);
+// i170.set(other.i170);
+// i060.set(other.i060);
+// i220.set(other.i220);
+// i245.set(other.i245);
+// i250.set(other.i250);
+// i300.set(other.i300);
+// i090.set(other.i090);
+// i091.set(other.i091);
+// i270.set(other.i270);
+// i550.set(other.i550);
+// i310.set(other.i310);
+// i500.set(other.i500);
+// i280.set(other.i280);
+// i131.set(other.i131);
+// i210.set(other.i210);
+// RE.set(other.RE);
+// SP.set(other.SP);
 
         return this;
 
@@ -280,19 +285,6 @@ public class C010Ver1_1 implements UapBasedChild, UapBasedParent {
                 m_parent.setFRN( m_frn );
         }
         return 0;
-    }
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    @Override
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
     }
 
     //////////////////////////////////////////////////////////////

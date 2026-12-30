@@ -17,7 +17,7 @@ import atxj.utils.variableFixedItem;
 1. Bit 3 indicates that the position reported by the target is within a credible range from the ground station. The range check is followed by the CPR validation to ensure that global and local position decoding both indicate valid position information. Bit 3=1 indicates that the range check was done, but the CPR validation is not yet completed. Once CPR validation is completed, Bit 3 will be reset to 0. 2. The second extension signals the reasons for which the report has been indicated as suspect (indication Confidence Level (CL) in the first extension). Bit 2 indicates that the Range Check failed, i.e. the target is reported outside the credible range for the Ground Station. For operational users such a target will be suppressed. In services used for monitoring the Ground Station, the target will be transmitted with bit 2 indicating the fault condition. 3. Bit 5 represents the setting of the GO/NOGO-bit as defined in item I023/100 of category 023 [Ref. 3]. 4. Bits 8/6 are reserved for future use.
  */
 
-public class Ci021_040_TargetReportDescriptor implements UapBasedChild {
+public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040_TargetReportDescriptor> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

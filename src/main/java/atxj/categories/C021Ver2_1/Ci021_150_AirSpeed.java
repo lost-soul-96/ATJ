@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_150_AirSpeed implements UapBasedChild {
+public class Ci021_150_AirSpeed implements UapBasedChild<Ci021_150_AirSpeed> {
 
     static final private int SIZE = 2;
 

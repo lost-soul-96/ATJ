@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild {
+public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_HeadingAndSpeedReport> {
 
     static final private int SIZE = 8;
 

@@ -21,7 +21,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // TYPE: Compound
 
-public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
+public class Ci021_295_DataAges implements UapBasedChild<Ci021_295_DataAges>, UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -138,29 +138,33 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         }
 
         // copy the items
-        AOS.set(other.AOS);
-        TRD.set(other.TRD);
-        M3A.set(other.M3A);
-        QI.set(other.QI);
-        TI.set(other.TI);
-        MAM.set(other.MAM);
-        GH.set(other.GH);
-        FL.set(other.FL);
-        ISA.set(other.ISA);
-        FSA.set(other.FSA);
-        AS.set(other.AS);
-        TAS.set(other.TAS);
-        MH.set(other.MH);
-        BVR.set(other.BVR);
-        GVR.set(other.GVR);
-        GV.set(other.GV);
-        TAR.set(other.TAR);
-        TID.set(other.TID);
-        TS.set(other.TS);
-        MET.set(other.MET);
-        ROA.set(other.ROA);
-        ARA.set(other.ARA);
-        SCC.set(other.SCC);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// AOS.set(other.AOS);
+// TRD.set(other.TRD);
+// M3A.set(other.M3A);
+// QI.set(other.QI);
+// TI.set(other.TI);
+// MAM.set(other.MAM);
+// GH.set(other.GH);
+// FL.set(other.FL);
+// ISA.set(other.ISA);
+// FSA.set(other.FSA);
+// AS.set(other.AS);
+// TAS.set(other.TAS);
+// MH.set(other.MH);
+// BVR.set(other.BVR);
+// GVR.set(other.GVR);
+// GV.set(other.GV);
+// TAR.set(other.TAR);
+// TID.set(other.TID);
+// TS.set(other.TS);
+// MET.set(other.MET);
+// ROA.set(other.ROA);
+// ARA.set(other.ARA);
+// SCC.set(other.SCC);
 
     }
 
@@ -181,29 +185,33 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // copy the items
-        AOS.set(other.AOS);
-        TRD.set(other.TRD);
-        M3A.set(other.M3A);
-        QI.set(other.QI);
-        TI.set(other.TI);
-        MAM.set(other.MAM);
-        GH.set(other.GH);
-        FL.set(other.FL);
-        ISA.set(other.ISA);
-        FSA.set(other.FSA);
-        AS.set(other.AS);
-        TAS.set(other.TAS);
-        MH.set(other.MH);
-        BVR.set(other.BVR);
-        GVR.set(other.GVR);
-        GV.set(other.GV);
-        TAR.set(other.TAR);
-        TID.set(other.TID);
-        TS.set(other.TS);
-        MET.set(other.MET);
-        ROA.set(other.ROA);
-        ARA.set(other.ARA);
-        SCC.set(other.SCC);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// AOS.set(other.AOS);
+// TRD.set(other.TRD);
+// M3A.set(other.M3A);
+// QI.set(other.QI);
+// TI.set(other.TI);
+// MAM.set(other.MAM);
+// GH.set(other.GH);
+// FL.set(other.FL);
+// ISA.set(other.ISA);
+// FSA.set(other.FSA);
+// AS.set(other.AS);
+// TAS.set(other.TAS);
+// MH.set(other.MH);
+// BVR.set(other.BVR);
+// GVR.set(other.GVR);
+// GV.set(other.GV);
+// TAR.set(other.TAR);
+// TID.set(other.TID);
+// TS.set(other.TS);
+// MET.set(other.MET);
+// ROA.set(other.ROA);
+// ARA.set(other.ARA);
+// SCC.set(other.SCC);
 // COPY_ITEM
 
         return this;

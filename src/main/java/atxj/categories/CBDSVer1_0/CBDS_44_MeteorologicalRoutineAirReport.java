@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild {
+public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBDS_44_MeteorologicalRoutineAirReport> {
 
     static final private int SIZE = 8;
 

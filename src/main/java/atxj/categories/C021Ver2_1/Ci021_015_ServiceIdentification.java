@@ -20,7 +20,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_015_ServiceIdentification implements UapBasedChild {
+public class Ci021_015_ServiceIdentification implements UapBasedChild<Ci021_015_ServiceIdentification> {
 
     static final private int SIZE = 1;
 

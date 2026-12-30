@@ -21,7 +21,7 @@ import atxj.common.DataItemAndUapIndex;
 
 // TYPE: Compound
 
-public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
+public class Ci021_220_MetInformation implements UapBasedChild<Ci021_220_MetInformation>, UapBasedParent {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;
@@ -73,10 +73,14 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         }
 
         // copy the items
-        WS.set(other.WS);
-        WD.set(other.WD);
-        TMP.set(other.TMP);
-        TRB.set(other.TRB);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// WS.set(other.WS);
+// WD.set(other.WD);
+// TMP.set(other.TMP);
+// TRB.set(other.TRB);
 
     }
 
@@ -97,10 +101,14 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // copy the items
-        WS.set(other.WS);
-        WD.set(other.WD);
-        TMP.set(other.TMP);
-        TRB.set(other.TRB);
+        for (int inx = 0; inx < dataItems.size(); inx++)
+            dataItems.get(inx).dataItem.set(other.dataItems.get(inx).dataItem);
+
+        // copy the items
+// WS.set(other.WS);
+// WD.set(other.WD);
+// TMP.set(other.TMP);
+// TRB.set(other.TRB);
 // COPY_ITEM
 
         return this;

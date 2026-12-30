@@ -18,7 +18,7 @@ import atxj.utils.bit;
 The time of message reception value is reset to zero at every midnight.
  */
 
-public class Ci021_073_TimeOfMessageReceptionForPosition implements UapBasedChild {
+public class Ci021_073_TimeOfMessageReceptionForPosition implements UapBasedChild<Ci021_073_TimeOfMessageReceptionForPosition> {
 
     static final private int SIZE = 3;
 

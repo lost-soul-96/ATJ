@@ -18,7 +18,7 @@ import atxj.utils.bit;
 Positive longitude indicates East. Positive latitude indicates North.
  */
 
-public class Ci021_130_PositionInWGS84CoOrdinates implements UapBasedChild {
+public class Ci021_130_PositionInWGS84CoOrdinates implements UapBasedChild<Ci021_130_PositionInWGS84CoOrdinates> {
 
     static final private int SIZE = 6;
 

@@ -17,7 +17,7 @@ import atxj.utils.variableFixedItem;
 
  */
 
-public class Ci010_270_TargetSizeAndOrientation implements UapBasedChild {
+public class Ci010_270_TargetSizeAndOrientation implements UapBasedChild<Ci010_270_TargetSizeAndOrientation> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

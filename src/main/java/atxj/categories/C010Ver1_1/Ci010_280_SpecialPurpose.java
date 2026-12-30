@@ -17,7 +17,7 @@ import atxj.common.UapBasedParent;
 
  */
 
-public class Ci010_280_SpecialPurpose implements UapBasedChild {
+public class Ci010_280_SpecialPurpose implements UapBasedChild<Ci010_280_SpecialPurpose> {
 
     protected UapBasedParent m_parent = null;
     protected int m_frn = 0xff;

@@ -19,7 +19,7 @@ import atxj.utils.bit;
 2. For the transmission of BDS30, item 260 is used.
  */
 
-public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild {
+public class Ci021_250_ModeSMBDataRepetition implements UapBasedChild<Ci021_250_ModeSMBDataRepetition> {
 
     static final private int SIZE = 8;
 

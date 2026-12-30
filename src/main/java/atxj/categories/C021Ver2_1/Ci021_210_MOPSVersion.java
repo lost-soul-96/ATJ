@@ -18,7 +18,7 @@ import atxj.utils.bit;
 Bit 7 (VNS) when set to 1 indicates that the aircraft transmits a MOPS Version indication that is not supported by the Ground Station. However, since MOPS versions are supposed to be backwards compatible, the GS has attempted to interpret the message and achieved a credible result. The fact that the MOPS version received is not supported by the GS is submitted as additional information to subsequent processing systems.
  */
 
-public class Ci021_210_MOPSVersion implements UapBasedChild {
+public class Ci021_210_MOPSVersion implements UapBasedChild<Ci021_210_MOPSVersion> {
 
     static final private int SIZE = 1;
 

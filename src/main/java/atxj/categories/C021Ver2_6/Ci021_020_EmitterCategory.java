@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_020_EmitterCategory implements UapBasedChild {
+public class Ci021_020_EmitterCategory implements UapBasedChild<Ci021_020_EmitterCategory> {
 
     static final private int SIZE = 1;
 

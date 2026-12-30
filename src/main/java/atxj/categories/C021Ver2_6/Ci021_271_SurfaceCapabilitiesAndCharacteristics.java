@@ -18,7 +18,7 @@ import atxj.utils.variableFixedItem;
 2. As of edition 2.2 the structure of this data item has been changed. Edition 2.2 is not backwards compatible with previous editions.
  */
 
-public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBasedChild {
+public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBasedChild<Ci021_271_SurfaceCapabilitiesAndCharacteristics> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

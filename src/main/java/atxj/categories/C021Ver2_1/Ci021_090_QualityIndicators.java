@@ -17,7 +17,7 @@ import atxj.utils.variableFixedItem;
 "Version 2" refers to the MOPS version as defined in data item I021/210, bits 6/4
  */
 
-public class Ci021_090_QualityIndicators implements UapBasedChild {
+public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_QualityIndicators> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

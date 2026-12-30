@@ -20,7 +20,7 @@ import atxj.utils.bit;
 3. This item will not be transmitted for the technology '1090 MHz Extended Squitter'.
  */
 
-public class Ci021_165_TrackAngleRate implements UapBasedChild {
+public class Ci021_165_TrackAngleRate implements UapBasedChild<Ci021_165_TrackAngleRate> {
 
     static final private int SIZE = 2;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 1. Negative Value indicates 'Left Wing Down'. 2. Resolution provided by the technology '1090 MHz Extended Squitter' is 1 degree.
  */
 
-public class Ci021_230_RollAngle implements UapBasedChild {
+public class Ci021_230_RollAngle implements UapBasedChild<Ci021_230_RollAngle> {
 
     static final private int SIZE = 2;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_080_TargetAddress implements UapBasedChild {
+public class Ci021_080_TargetAddress implements UapBasedChild<Ci021_080_TargetAddress> {
 
     static final private int SIZE = 3;
 

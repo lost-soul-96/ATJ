@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_090_FlightLevelInBinaryRepresentation implements UapBasedChild {
+public class Ci010_090_FlightLevelInBinaryRepresentation implements UapBasedChild<Ci010_090_FlightLevelInBinaryRepresentation> {
 
     static final private int SIZE = 2;
 

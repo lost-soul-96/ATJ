@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_140_TimeOfDay implements UapBasedChild {
+public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
 
     static final private int SIZE = 3;
 

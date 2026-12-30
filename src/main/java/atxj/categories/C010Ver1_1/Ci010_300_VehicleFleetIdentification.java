@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci010_300_VehicleFleetIdentification implements UapBasedChild {
+public class Ci010_300_VehicleFleetIdentification implements UapBasedChild<Ci010_300_VehicleFleetIdentification> {
 
     static final private int SIZE = 1;
 

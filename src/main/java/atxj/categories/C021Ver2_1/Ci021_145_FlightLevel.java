@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_145_FlightLevel implements UapBasedChild {
+public class Ci021_145_FlightLevel implements UapBasedChild<Ci021_145_FlightLevel> {
 
     static final private int SIZE = 2;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_070_Mode3ACodeInOctalRepresentation implements UapBasedChild {
+public class Ci021_070_Mode3ACodeInOctalRepresentation implements UapBasedChild<Ci021_070_Mode3ACodeInOctalRepresentation> {
 
     static final private int SIZE = 2;
 

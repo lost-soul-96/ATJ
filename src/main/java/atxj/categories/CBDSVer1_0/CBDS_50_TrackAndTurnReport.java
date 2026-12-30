@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class CBDS_50_TrackAndTurnReport implements UapBasedChild {
+public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAndTurnReport> {
 
     static final private int SIZE = 8;
 

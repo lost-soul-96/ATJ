@@ -19,7 +19,7 @@ import atxj.utils.variableFixedItem;
 3. This data item is a variant of the "Extended length data field" as described in ASTERIX part1. The LSB in the first extension is not used as FX-bit.
  */
 
-public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBasedChild {
+public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBasedChild<Ci021_271_SurfaceCapabilitiesAndCharacteristics> {
 
     // index of the last m_asterix_data touched with a setXXX
     protected int m_last_m_asterix_data_set = 0;

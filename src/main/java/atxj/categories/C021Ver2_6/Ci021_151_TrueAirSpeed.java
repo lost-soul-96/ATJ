@@ -18,7 +18,7 @@ import atxj.utils.bit;
 The RE-Bit, if set, indicates that the value to be transmitted is beyond the range defined for this specific data item and the applied technology. In this case the True Air Speed contains the maximum value that can be downloaded from the aircraft avionics and the RE- bit indicates that the actual value is greater than the value contained in the field.
  */
 
-public class Ci021_151_TrueAirSpeed implements UapBasedChild {
+public class Ci021_151_TrueAirSpeed implements UapBasedChild<Ci021_151_TrueAirSpeed> {
 
     static final private int SIZE = 2;
 

@@ -48,7 +48,7 @@ import atxj.utils.bit;
                       manual activation)\n
  */
 
-public class Ci021_200_TargetStatus implements UapBasedChild {
+public class Ci021_200_TargetStatus implements UapBasedChild<Ci021_200_TargetStatus> {
 
     static final private int SIZE = 1;
 

@@ -18,7 +18,7 @@ import atxj.utils.bit;
 
  */
 
-public class Ci021_220SubfieldTRB implements UapBasedChild {
+public class Ci021_220SubfieldTRB implements UapBasedChild<Ci021_220SubfieldTRB> {
 
     static final private int SIZE = 1;
 
