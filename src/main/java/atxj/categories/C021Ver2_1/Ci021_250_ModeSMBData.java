@@ -112,6 +112,13 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
         return ( output_stream.count() - marked_position );
     }
 
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
+    }
+
     //////////////////////////////////////////////////////////////////////////
 
     /**
@@ -124,6 +131,9 @@ public class Ci021_250_ModeSMBData implements UapBasedChild {
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
+
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
 
         int marked_position = input_stream.count();
 

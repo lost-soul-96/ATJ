@@ -62,6 +62,7 @@ public class tstCi010_170_TrackStatus implements UapBasedParent {
         // check that the empty item can not be serialized
         final Ci010_170_TrackStatus item = new Ci010_170_TrackStatus();
 
+        this.setFRN(5);
         item.setUAPFRN(this, 5);
 
         // check the item: empty
@@ -686,6 +687,7 @@ public class tstCi010_170_TrackStatus implements UapBasedParent {
         byte[] src0 = utils.hexString2ByteArray( "01 01 00" );
         AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
         int start_position0 = src0.length;
+        this.setFRN(5);
 // unserialize the item
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
@@ -723,6 +725,7 @@ public class tstCi010_170_TrackStatus implements UapBasedParent {
         byte[] src1 = utils.hexString2ByteArray( "ff ff fe" );
         AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
         int start_position1 = src1.length;
+        this.setFRN(5);
 // unserialize the item
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
@@ -771,6 +774,7 @@ public class tstCi010_170_TrackStatus implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         final Ci010_170_TrackStatus item_src = new Ci010_170_TrackStatus();
+        this.setFRN(17);
         // link the uap to the item
         item_src.setUAPFRN( this, 17 );
 
@@ -859,6 +863,7 @@ public class tstCi010_170_TrackStatus implements UapBasedParent {
         assertTrue(m_uap.isEmpty());
 
         final Ci010_170_TrackStatus item_src = new Ci010_170_TrackStatus();
+        this.setFRN(10);
         // link the uap to the item
         item_src.setUAPFRN( this, 10 );
         // set the item

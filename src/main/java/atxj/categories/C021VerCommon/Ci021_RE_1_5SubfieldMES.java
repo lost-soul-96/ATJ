@@ -3,12 +3,14 @@ package atxj.categories.C021VerCommon;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
+import atxj.common.DataItemAndUapIndex;
 
 /**
  * @brief Class Ci021_RE_1_5_ReservedExpansionField 'Reserved Expansion Field'
@@ -38,7 +40,8 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
 
     public final Ci021_RE_1_5SubfieldM2 M2 = new Ci021_RE_1_5SubfieldM2();
 
-    List<UapBasedChild> dataItems = Arrays.asList( SUM, PNO, EM1, XP, FOM, M2 );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(SUM, 0),new DataItemAndUapIndex(PNO, 1),
+        new DataItemAndUapIndex(EM1, 2),new DataItemAndUapIndex(XP, 3),new DataItemAndUapIndex(FOM, 4),new DataItemAndUapIndex(M2, 5) ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -71,13 +74,9 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // Initialize the item to set the UAP
-        SUM.setUAPFRN( this,0 );
-        PNO.setUAPFRN( this,1 );
-        EM1.setUAPFRN( this,2 );
-        XP.setUAPFRN( this,3 );
-        FOM.setUAPFRN( this,4 );
-        M2.setUAPFRN( this,5 );
-        // 7 --> Fx
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
 
         // copy the items
         SUM.set(other.SUM);
@@ -140,14 +139,21 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
         }
 
         return ( output_stream.count() - marked_position );
+    }
+
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -163,6 +169,9 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         int marked_position = input_stream.count();
 
         clear();
@@ -174,8 +183,8 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -193,8 +202,8 @@ public class Ci021_RE_1_5SubfieldMES implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
 
         m_uap.clear();
 

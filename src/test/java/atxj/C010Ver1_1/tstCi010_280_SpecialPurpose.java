@@ -87,6 +87,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         // check that the empty item can not be serialized
         final Ci010_280_SpecialPurpose item = new Ci010_280_SpecialPurpose();
 
+        this.setFRN(5);
         item.setUAPFRN(this, 5);
 
         // check the item: empty
@@ -110,6 +111,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         // TEST 1
         // verify that after filling one field of the item the others remain set to 0
         final Ci010_280_SpecialPurpose item = new Ci010_280_SpecialPurpose();
+        this.setFRN(5);
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
@@ -263,6 +265,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
 
         AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream(src0);
         int start_position0 = src0.length;
+        this.setFRN(5);
         // unserialize the item
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
@@ -280,6 +283,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
 
             byte[] src1 = Arrays.copyOfRange(src0, 0, src0.length - inx);
             AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream(src1);
+            this.setFRN(5);
 
             assertEquals(item.unserialize(atxjStream1), -1);
         }
@@ -288,18 +292,21 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         // No enough data into the stream
         byte[] src2 = new byte[] { (byte) 0xff };
         AtxjArrayInputStream atxjStream2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), -1);
         assertEquals(item.isEmpty(), true);
 
         // empty the stream
         // No enough data into the stream
         atxjStream2.read();
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), -1);
         assertEquals(item.isEmpty(), true);
 
         // 0 repetitions
         src2 = new byte[] { (byte) 0 };
         atxjStream2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), 1);
         assertEquals(item.isEmpty(), true);
     }
@@ -318,6 +325,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
 
         AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream(src0);
         int start_position0 = src0.length;
+        this.setFRN(5);
         // unserialize the item
         item.unserialize(atxjStream0);
         // verify that all the input string has been read
@@ -333,6 +341,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
 
             byte[] src1 = Arrays.copyOfRange(src0, 0, src0.length - inx);
             AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream(src1);
+            this.setFRN(5);
 
             assertEquals(item.unserialize(atxjStream1), -1);
         }
@@ -341,18 +350,21 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         // No enough data into the stream
         byte[] src2 = new byte[] { (byte) 0xff };
         AtxjArrayInputStream atxjStream2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), -1);
         assertEquals(item.isEmpty(), true);
 
         // empty the stream
         // No enough data into the stream
         atxjStream2.read();
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), -1);
         assertEquals(item.isEmpty(), true);
 
         // 0 repetitions
         src2 = new byte[] { (byte) 0 };
         atxjStream2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         assertEquals(item.unserialize(atxjStream2), 1);
         assertEquals(item.isEmpty(), true);
     }
@@ -369,6 +381,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         assertTrue(m_uap.isEmpty());
 
         final Ci010_280_SpecialPurpose item_src = new Ci010_280_SpecialPurpose();
+        this.setFRN(17);
         // link the uap to the item
         item_src.setUAPFRN(this, 17);
 
@@ -437,6 +450,7 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         assertTrue(m_uap.isEmpty());
 
         final Ci010_280_SpecialPurpose item_src = new Ci010_280_SpecialPurpose();
+        this.setFRN(10);
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item

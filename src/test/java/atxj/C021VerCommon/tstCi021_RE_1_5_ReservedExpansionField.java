@@ -63,6 +63,7 @@ public class tstCi021_RE_1_5_ReservedExpansionField implements UapBasedParent {
         final Ci021_RE_1_5_ReservedExpansionField item = new Ci021_RE_1_5_ReservedExpansionField();
 
         item.setUAPFRN( this, 5 );
+
         // check the UAP: empty
         assertEquals( m_uap.isEmpty(), true );
         // check the item: empty
@@ -94,6 +95,7 @@ public class tstCi021_RE_1_5_ReservedExpansionField implements UapBasedParent {
         final Ci021_RE_1_5_ReservedExpansionField item = new Ci021_RE_1_5_ReservedExpansionField();
         assertEquals( item.isEmpty(), true );
         item.setUAP();
+        this.setFRN(5);
         item.setUAPFRN( this, 5 );
         item.setUAP();
 
@@ -333,6 +335,7 @@ public class tstCi021_RE_1_5_ReservedExpansionField implements UapBasedParent {
         // 1. verify that as setting a single field of the item the UAP is filled in
         // 2. each time the item is cleaned up, the UAP becomes empty
         final Ci021_RE_1_5_ReservedExpansionField item = new Ci021_RE_1_5_ReservedExpansionField();
+
         // Link the item to the UAP
         item.setUAPFRN( this, 5 );
         // Verify that the item is empty
@@ -669,6 +672,7 @@ public class tstCi021_RE_1_5_ReservedExpansionField implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         final Ci021_RE_1_5_ReservedExpansionField item_src = new Ci021_RE_1_5_ReservedExpansionField();
+        this.setFRN(17);
         // link the uap to the item
         item_src.setUAPFRN( this, 17 );
 
@@ -848,6 +852,7 @@ public class tstCi021_RE_1_5_ReservedExpansionField implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         final Ci021_RE_1_5_ReservedExpansionField item_src = new Ci021_RE_1_5_ReservedExpansionField();
+        this.setFRN(10);
         // link the uap to the item
         item_src.setUAPFRN( this, 10 );
 

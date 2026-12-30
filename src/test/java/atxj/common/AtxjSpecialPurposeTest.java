@@ -155,6 +155,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // TEST 4
         AtxjArrayInputStream unserial0 = new AtxjArrayInputStream(m_string);
 
+        this.setFRN(5);
         // unserialize the item
         item.unserialize(unserial0);
         // verify that all the input string has been read
@@ -170,6 +171,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // deserialize overflow
         byte[] src2 = utils.hexString2ByteArray("ff 00");
         AtxjArrayInputStream unserial2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         // unserialize the item
         assertEquals(item.unserialize(unserial2), -1);
 

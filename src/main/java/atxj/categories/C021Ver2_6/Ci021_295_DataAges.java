@@ -3,12 +3,14 @@ package atxj.categories.C021Ver2_6;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
+import atxj.common.DataItemAndUapIndex;
 
 /**
  * @brief Class Ci021_295_DataAges 'Data Ages'
@@ -72,8 +74,13 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
 
     public final Ci021_295SubfieldSCC SCC = new Ci021_295SubfieldSCC();
 
-    List<UapBasedChild> dataItems = Arrays.asList( AOS, TRD, M3A, QI, TI, MAM, GH, FL, SAL, FSA, AS, TAS, MH, BVR, GVR, GV, TAR, TID, TS, MET, ROA, ARA,
-                                    SCC );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(AOS, 0),new DataItemAndUapIndex(TRD, 1),
+        new DataItemAndUapIndex(M3A, 2),new DataItemAndUapIndex(QI, 3),new DataItemAndUapIndex(TI, 4),new DataItemAndUapIndex(MAM, 5),
+        new DataItemAndUapIndex(GH, 6),new DataItemAndUapIndex(FL, 8),new DataItemAndUapIndex(SAL, 9),new DataItemAndUapIndex(FSA, 10),
+        new DataItemAndUapIndex(AS, 11),new DataItemAndUapIndex(TAS, 12),new DataItemAndUapIndex(MH, 13),new DataItemAndUapIndex(BVR, 14),
+        new DataItemAndUapIndex(GVR, 16),new DataItemAndUapIndex(GV, 17),new DataItemAndUapIndex(TAR, 18),new DataItemAndUapIndex(TID, 19),
+        new DataItemAndUapIndex(TS, 20),new DataItemAndUapIndex(MET, 21),new DataItemAndUapIndex(ROA, 22),new DataItemAndUapIndex(ARA, 24),
+        new DataItemAndUapIndex(SCC, 25) ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -126,33 +133,9 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // Initialize the item to set the UAP
-        AOS.setUAPFRN( this,0 );
-        TRD.setUAPFRN( this,1 );
-        M3A.setUAPFRN( this,2 );
-        QI.setUAPFRN( this,3 );
-        TI.setUAPFRN( this,4 );
-        MAM.setUAPFRN( this,5 );
-        GH.setUAPFRN( this,6 );
-        // 7 --> Fx
-        FL.setUAPFRN( this,8 );
-        SAL.setUAPFRN( this,9 );
-        FSA.setUAPFRN( this,10 );
-        AS.setUAPFRN( this,11 );
-        TAS.setUAPFRN( this,12 );
-        MH.setUAPFRN( this,13 );
-        BVR.setUAPFRN( this,14 );
-        // 15 --> Fx
-        GVR.setUAPFRN( this,16 );
-        GV.setUAPFRN( this,17 );
-        TAR.setUAPFRN( this,18 );
-        TID.setUAPFRN( this,19 );
-        TS.setUAPFRN( this,20 );
-        MET.setUAPFRN( this,21 );
-        ROA.setUAPFRN( this,22 );
-        // 23 --> Fx
-        ARA.setUAPFRN( this,24 );
-        SCC.setUAPFRN( this,25 );
-        // 31 --> Fx
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
 
         // copy the items
         AOS.set(other.AOS);
@@ -249,14 +232,21 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
         }
 
         return ( output_stream.count() - marked_position );
+    }
+
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -272,6 +262,9 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         int marked_position = input_stream.count();
 
         clear();
@@ -283,8 +276,8 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -302,8 +295,8 @@ public class Ci021_295_DataAges implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
 
         m_uap.clear();
 

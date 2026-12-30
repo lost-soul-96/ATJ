@@ -63,6 +63,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
         final Ci021_295_DataAges item = new Ci021_295_DataAges();
 
         item.setUAPFRN( this, 5 );
+
         // check the UAP: empty
         assertEquals( m_uap.isEmpty(), true );
         // check the item: empty
@@ -94,6 +95,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
         final Ci021_295_DataAges item = new Ci021_295_DataAges();
         assertEquals( item.isEmpty(), true );
         item.setUAP();
+        this.setFRN(5);
         item.setUAPFRN( this, 5 );
         item.setUAP();
 
@@ -1051,6 +1053,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
         // 1. verify that as setting a single field of the item the UAP is filled in
         // 2. each time the item is cleaned up, the UAP becomes empty
         final Ci021_295_DataAges item = new Ci021_295_DataAges();
+
         // Link the item to the UAP
         item.setUAPFRN( this, 5 );
         // Verify that the item is empty
@@ -1471,6 +1474,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         final Ci021_295_DataAges item_src = new Ci021_295_DataAges();
+        this.setFRN(17);
         // link the uap to the item
         item_src.setUAPFRN( this, 17 );
 
@@ -1611,6 +1615,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         final Ci021_295_DataAges item_src = new Ci021_295_DataAges();
+        this.setFRN(10);
         // link the uap to the item
         item_src.setUAPFRN( this, 10 );
 

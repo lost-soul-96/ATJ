@@ -5,6 +5,7 @@ package atxj.categories.C021Ver2_6;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
@@ -12,6 +13,7 @@ import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
 import atxj.common.CSpecialPurpose;
+import atxj.common.DataItemAndUapIndex;
 import atxj.categories.C021VerCommon.Ci021_RE_1_5_ReservedExpansionField;
 
 // ADS-B Target Reports
@@ -76,9 +78,19 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
     public final Ci021_RE_1_5_ReservedExpansionField RE = new Ci021_RE_1_5_ReservedExpansionField();
     public final CSpecialPurpose SP = new CSpecialPurpose();
 
-    List<UapBasedChild> dataItems = Arrays.asList( i010, i040, i161, i015, i071, i130, i131, i072, i150, i151, i080, i073, i074, i075,
-                                    i076, i140, i090, i210, i070, i230, i145, i152, i200, i155, i157, i160, i165, i077, i170, i020, i220, i146, i148, i110, i016,
-                                    i008, i271, i132, i250, i260, i400, i295, RE, SP );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(i010, 0),new DataItemAndUapIndex(i040, 1),
+        new DataItemAndUapIndex(i161, 2),new DataItemAndUapIndex(i015, 3),new DataItemAndUapIndex(i071, 4),new DataItemAndUapIndex(i130, 5),
+        new DataItemAndUapIndex(i131, 6),new DataItemAndUapIndex(i072, 8),new DataItemAndUapIndex(i150, 9),new DataItemAndUapIndex(i151, 10),
+        new DataItemAndUapIndex(i080, 11),new DataItemAndUapIndex(i073, 12),new DataItemAndUapIndex(i074, 13),new DataItemAndUapIndex(i075, 14),
+        new DataItemAndUapIndex(i076, 16),new DataItemAndUapIndex(i140, 17),new DataItemAndUapIndex(i090, 18),new DataItemAndUapIndex(i210, 19),
+        new DataItemAndUapIndex(i070, 20),new DataItemAndUapIndex(i230, 21),new DataItemAndUapIndex(i145, 22),new DataItemAndUapIndex(i152, 24),
+        new DataItemAndUapIndex(i200, 25),new DataItemAndUapIndex(i155, 26),new DataItemAndUapIndex(i157, 27),new DataItemAndUapIndex(i160, 28),
+        new DataItemAndUapIndex(i165, 29),new DataItemAndUapIndex(i077, 30),new DataItemAndUapIndex(i170, 32),new DataItemAndUapIndex(i020, 33),
+        new DataItemAndUapIndex(i220, 34),new DataItemAndUapIndex(i146, 35),new DataItemAndUapIndex(i148, 36),new DataItemAndUapIndex(i110, 37),
+        new DataItemAndUapIndex(i016, 38),new DataItemAndUapIndex(i008, 40),new DataItemAndUapIndex(i271, 41),new DataItemAndUapIndex(i132, 42),
+        new DataItemAndUapIndex(i250, 43),new DataItemAndUapIndex(i260, 44),new DataItemAndUapIndex(i400, 45),new DataItemAndUapIndex(i295, 46),
+        new DataItemAndUapIndex(RE, 53),new DataItemAndUapIndex(SP, 54)
+                                                                      ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -88,12 +100,8 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
     public C021Ver2_6() {
 
         // SET_UAP_FIXED
-        int counter = 1;
-        for (UapBasedChild item : dataItems) {
-            if ((counter % 8) == 0)
-                counter++;
-            item.setUAPFRN( this, counter - 1);
-            counter++;
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
         }
     }
 
@@ -111,12 +119,8 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // SET_UAP_FIXED
-        int counter = 1;
-        for (UapBasedChild item : dataItems) {
-            if ((counter % 8) == 0)
-                counter++;
-            item.setUAPFRN( this, counter - 1);
-            counter++;
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
         }
 
         // copy the items
@@ -252,8 +256,8 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -286,8 +290,8 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -305,8 +309,8 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
      */
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
     }
 
     //////////////////////////////////////////////////////////////
@@ -418,211 +422,211 @@ public class C021Ver2_6 implements UapBasedChild, UapBasedParent {
      *
      *  @return: in Cat 21 Version 1.18 returns "Cat 21 Ver 1.18"
      */
-    String getCategoryAndVersion() {
+    public String getCategoryAndVersion() {
         return m_category_and_version;
     }
 
-    boolean is010Set() {
+    public boolean is010Set() {
         return (m_uap.getPosition(0) != 0);
     }
 
-    boolean is040Set() {
+    public boolean is040Set() {
         return (m_uap.getPosition(1) != 0);
     }
 
-    boolean is161Set() {
+    public boolean is161Set() {
         return (m_uap.getPosition(2) != 0);
     }
 
-    boolean is015Set() {
+    public boolean is015Set() {
         return (m_uap.getPosition(3) != 0);
     }
 
-    boolean is071Set() {
+    public boolean is071Set() {
         return (m_uap.getPosition(4) != 0);
     }
 
-    boolean is130Set() {
+    public boolean is130Set() {
         return (m_uap.getPosition(5) != 0);
     }
 
-    boolean is131Set() {
+    public boolean is131Set() {
         return (m_uap.getPosition(6) != 0);
     }
 
-    boolean isFX1Set() {
+    public boolean isFX1Set() {
         return (m_uap.getPosition(7 ) != 0);
     }
 
-    boolean is072Set() {
+    public boolean is072Set() {
         return (m_uap.getPosition(8) != 0);
     }
 
-    boolean is150Set() {
+    public boolean is150Set() {
         return (m_uap.getPosition(9) != 0);
     }
 
-    boolean is151Set() {
+    public boolean is151Set() {
         return (m_uap.getPosition(10) != 0);
     }
 
-    boolean is080Set() {
+    public boolean is080Set() {
         return (m_uap.getPosition(11) != 0);
     }
 
-    boolean is073Set() {
+    public boolean is073Set() {
         return (m_uap.getPosition(12) != 0);
     }
 
-    boolean is074Set() {
+    public boolean is074Set() {
         return (m_uap.getPosition(13) != 0);
     }
 
-    boolean is075Set() {
+    public boolean is075Set() {
         return (m_uap.getPosition(14) != 0);
     }
 
-    boolean isFX2Set() {
+    public boolean isFX2Set() {
         return (m_uap.getPosition(15 ) != 0);
     }
 
-    boolean is076Set() {
+    public boolean is076Set() {
         return (m_uap.getPosition(16) != 0);
     }
 
-    boolean is140Set() {
+    public boolean is140Set() {
         return (m_uap.getPosition(17) != 0);
     }
 
-    boolean is090Set() {
+    public boolean is090Set() {
         return (m_uap.getPosition(18) != 0);
     }
 
-    boolean is210Set() {
+    public boolean is210Set() {
         return (m_uap.getPosition(19) != 0);
     }
 
-    boolean is070Set() {
+    public boolean is070Set() {
         return (m_uap.getPosition(20) != 0);
     }
 
-    boolean is230Set() {
+    public boolean is230Set() {
         return (m_uap.getPosition(21) != 0);
     }
 
-    boolean is145Set() {
+    public boolean is145Set() {
         return (m_uap.getPosition(22) != 0);
     }
 
-    boolean isFX3Set() {
+    public boolean isFX3Set() {
         return (m_uap.getPosition(23 ) != 0);
     }
 
-    boolean is152Set() {
+    public boolean is152Set() {
         return (m_uap.getPosition(24) != 0);
     }
 
-    boolean is200Set() {
+    public boolean is200Set() {
         return (m_uap.getPosition(25) != 0);
     }
 
-    boolean is155Set() {
+    public boolean is155Set() {
         return (m_uap.getPosition(26) != 0);
     }
 
-    boolean is157Set() {
+    public boolean is157Set() {
         return (m_uap.getPosition(27) != 0);
     }
 
-    boolean is160Set() {
+    public boolean is160Set() {
         return (m_uap.getPosition(28) != 0);
     }
 
-    boolean is165Set() {
+    public boolean is165Set() {
         return (m_uap.getPosition(29) != 0);
     }
 
-    boolean is077Set() {
+    public boolean is077Set() {
         return (m_uap.getPosition(30) != 0);
     }
 
-    boolean isFX4Set() {
+    public boolean isFX4Set() {
         return (m_uap.getPosition(31 ) != 0);
     }
 
-    boolean is170Set() {
+    public boolean is170Set() {
         return (m_uap.getPosition(32) != 0);
     }
 
-    boolean is020Set() {
+    public boolean is020Set() {
         return (m_uap.getPosition(33) != 0);
     }
 
-    boolean is220Set() {
+    public boolean is220Set() {
         return (m_uap.getPosition(34) != 0);
     }
 
-    boolean is146Set() {
+    public boolean is146Set() {
         return (m_uap.getPosition(35) != 0);
     }
 
-    boolean is148Set() {
+    public boolean is148Set() {
         return (m_uap.getPosition(36) != 0);
     }
 
-    boolean is110Set() {
+    public boolean is110Set() {
         return (m_uap.getPosition(37) != 0);
     }
 
-    boolean is016Set() {
+    public boolean is016Set() {
         return (m_uap.getPosition(38) != 0);
     }
 
-    boolean isFX5Set() {
+    public boolean isFX5Set() {
         return (m_uap.getPosition(39 ) != 0);
     }
 
-    boolean is008Set() {
+    public boolean is008Set() {
         return (m_uap.getPosition(40) != 0);
     }
 
-    boolean is271Set() {
+    public boolean is271Set() {
         return (m_uap.getPosition(41) != 0);
     }
 
-    boolean is132Set() {
+    public boolean is132Set() {
         return (m_uap.getPosition(42) != 0);
     }
 
-    boolean is250Set() {
+    public boolean is250Set() {
         return (m_uap.getPosition(43) != 0);
     }
 
-    boolean is260Set() {
+    public boolean is260Set() {
         return (m_uap.getPosition(44) != 0);
     }
 
-    boolean is400Set() {
+    public boolean is400Set() {
         return (m_uap.getPosition(45) != 0);
     }
 
-    boolean is295Set() {
+    public boolean is295Set() {
         return (m_uap.getPosition(46) != 0);
     }
 
-    boolean isFX6Set() {
+    public boolean isFX6Set() {
         return (m_uap.getPosition(47 ) != 0);
     }
 
-    boolean isRESet() {
+    public boolean isRESet() {
         return (m_uap.getPosition(53) != 0);
     }
 
-    boolean isSPSet() {
+    public boolean isSPSet() {
         return (m_uap.getPosition(54) != 0);
     }
 
-    boolean isFX7Set() {
+    public boolean isFX7Set() {
         return (m_uap.getPosition(55 ) != 0);
     }
 

@@ -1,7 +1,6 @@
 package atxj.common;
 
 import atxj.utils.utils;
-import java.io.ByteArrayInputStream;
 import java.util.Arrays;
 
 public class Uap {
@@ -253,7 +252,7 @@ public class Uap {
 
             m_uap[m_length++] = (byte) tmp;
 
-            if ((tmp & 1) == 0 || ( m_fixed_length && m_length == m_max_bytes))
+            if ((tmp & 1) == 0 || (m_fixed_length && m_length == m_max_bytes))
                 break;
             else {
                 if (m_length == m_uap.length) {

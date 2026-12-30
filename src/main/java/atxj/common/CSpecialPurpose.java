@@ -96,6 +96,9 @@ public class CSpecialPurpose implements UapBasedChild {
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         clear();
 
         int marked_position = input_stream.count();
@@ -211,4 +214,11 @@ public class CSpecialPurpose implements UapBasedChild {
 
     // return to_be_written;
     // }
+
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
+    }
 }

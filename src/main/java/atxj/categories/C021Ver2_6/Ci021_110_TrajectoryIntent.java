@@ -3,12 +3,14 @@ package atxj.categories.C021Ver2_6;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
+import atxj.common.DataItemAndUapIndex;
 
 /**
  * @brief Class Ci021_110_TrajectoryIntent 'Trajectory Intent'
@@ -35,7 +37,7 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
 
     public final Ci021_110SubfieldTID TID = new Ci021_110SubfieldTID();
 
-    List<UapBasedChild> dataItems = Arrays.asList( TIS, TID );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(TIS, 0),new DataItemAndUapIndex(TID, 1) ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -64,9 +66,9 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         setUAP();
 
         // Initialize the item to set the UAP
-        TIS.setUAPFRN( this,0 );
-        TID.setUAPFRN( this,1 );
-        // 7 --> Fx
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
 
         // copy the items
         TIS.set(other.TIS);
@@ -121,14 +123,21 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
         }
 
         return ( output_stream.count() - marked_position );
+    }
+
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -144,6 +153,9 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         int marked_position = input_stream.count();
 
         clear();
@@ -155,8 +167,8 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -174,8 +186,8 @@ public class Ci021_110_TrajectoryIntent implements UapBasedChild, UapBasedParent
 
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
 
         m_uap.clear();
 

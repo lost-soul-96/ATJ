@@ -92,7 +92,7 @@ public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild {
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize(AtxjArrayOutputStream output_stream) {
+    public int serialize( AtxjArrayOutputStream output_stream) {
 
         if (isEmpty())
             return 0; // no data available
@@ -110,6 +110,13 @@ public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild {
         }
     }
 
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
+    }
+
     /**
      * @brief read the class data from an input string
      *
@@ -120,6 +127,9 @@ public class Ci021_260_ACASResolutionAdvisoryReport implements UapBasedChild {
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
+
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
 
         clear();
 

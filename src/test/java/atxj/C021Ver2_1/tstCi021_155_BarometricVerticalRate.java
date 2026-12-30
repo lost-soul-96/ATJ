@@ -64,6 +64,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         // check that the empty item can not be serialized
         final Ci021_155_BarometricVerticalRate item = new Ci021_155_BarometricVerticalRate();
 
+        this.setFRN(5);
         item.setUAPFRN(this, 5);
 
         // check the item: empty
@@ -88,6 +89,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         // TEST 1
         // verify that after filling one field of the item the others remain set to 0
         final Ci021_155_BarometricVerticalRate item = new Ci021_155_BarometricVerticalRate();
+        this.setFRN(5);
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
@@ -247,6 +249,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         byte[] src0 = utils.hexString2ByteArray( "00 00" );
         AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
         int start_position0 = src0.length;
+        this.setFRN( 5 );
 // unserialize the item
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
@@ -266,6 +269,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         byte[] src1 = utils.hexString2ByteArray( "bf ff" );
         AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
         int start_position1 = src1.length;
+        this.setFRN( 5 );
 // unserialize the item
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
@@ -296,6 +300,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         assertTrue(m_uap.isEmpty());
 
         final Ci021_155_BarometricVerticalRate item_src = new Ci021_155_BarometricVerticalRate();
+        this.setFRN(17);
         // link the uap to the item
         item_src.setUAPFRN(this, 17);
 
@@ -356,6 +361,7 @@ public class tstCi021_155_BarometricVerticalRate implements UapBasedParent {
         assertTrue(m_uap.isEmpty());
 
         final Ci021_155_BarometricVerticalRate item_src = new Ci021_155_BarometricVerticalRate();
+        this.setFRN(10);
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item

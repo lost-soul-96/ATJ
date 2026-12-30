@@ -3,12 +3,14 @@ package atxj.categories.C021Ver2_1;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
+import atxj.common.DataItemAndUapIndex;
 
 /**
  * @brief Class Ci021_220_MetInformation 'Met Information'
@@ -34,7 +36,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
 
     public final Ci021_220SubfieldTRB TRB = new Ci021_220SubfieldTRB();
 
-    List<UapBasedChild> dataItems = Arrays.asList( WS, WD, TMP, TRB );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(WS, 0),new DataItemAndUapIndex(WD, 1),
+        new DataItemAndUapIndex(TMP, 2),new DataItemAndUapIndex(TRB, 3) ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -65,11 +68,9 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         setUAP();
 
         // Initialize the item to set the UAP
-        WS.setUAPFRN( this,0 );
-        WD.setUAPFRN( this,1 );
-        TMP.setUAPFRN( this,2 );
-        TRB.setUAPFRN( this,3 );
-        // 7 --> Fx
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
 
         // copy the items
         WS.set(other.WS);
@@ -128,14 +129,21 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
         }
 
         return ( output_stream.count() - marked_position );
+    }
+
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -151,6 +159,9 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         int marked_position = input_stream.count();
 
         clear();
@@ -162,8 +173,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -181,8 +192,8 @@ public class Ci021_220_MetInformation implements UapBasedChild, UapBasedParent {
 
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
 
         m_uap.clear();
 

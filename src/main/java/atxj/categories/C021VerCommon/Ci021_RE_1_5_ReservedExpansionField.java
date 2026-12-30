@@ -3,12 +3,14 @@ package atxj.categories.C021VerCommon;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.UapBasedChild;
 import atxj.common.UapBasedParent;
 import atxj.common.Uap;
+import atxj.common.DataItemAndUapIndex;
 
 /**
  * @brief Class Ci021_RE_1_5_ReservedExpansionField 'Reserved Expansion Field'
@@ -42,7 +44,9 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
 
     public final Ci021_RE_1_5SubfieldMES MES = new Ci021_RE_1_5SubfieldMES();
 
-    List<UapBasedChild> dataItems = Arrays.asList( BPS, SelH, NAV, GAO, SGV, STA, TNH, MES );
+    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(BPS, 0),new DataItemAndUapIndex(SelH, 1),
+        new DataItemAndUapIndex(NAV, 2),new DataItemAndUapIndex(GAO, 3),new DataItemAndUapIndex(SGV, 4),new DataItemAndUapIndex(STA, 5),
+        new DataItemAndUapIndex(TNH, 6),new DataItemAndUapIndex(MES, 7) ));
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -77,14 +81,9 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         setUAP();
 
         // Initialize the item to set the UAP
-        BPS.setUAPFRN( this,0 );
-        SelH.setUAPFRN( this,1 );
-        NAV.setUAPFRN( this,2 );
-        GAO.setUAPFRN( this,3 );
-        SGV.setUAPFRN( this,4 );
-        STA.setUAPFRN( this,5 );
-        TNH.setUAPFRN( this,6 );
-        MES.setUAPFRN( this,7 );
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
 
         // copy the items
         BPS.set(other.BPS);
@@ -154,8 +153,8 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         }
 
         // serialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.serialize(output_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.serialize(output_stream) < 0) {
                 output_stream.rollback(marked_position);
                 return -1;
             }
@@ -171,6 +170,13 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         return ( output_stream.count() - marked_position );
     }
 
+    public boolean isUAPSetOrEmpty(int frn) {
+        if (m_parent == null)
+            return true;
+        else
+            return m_parent.isUAPSet(frn);
+    }
+
     //////////////////////////////////////////////////////////////////////////
 
     /**
@@ -184,14 +190,19 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
      */
     public int unserialize( AtxjArrayInputStream input_stream ) {
 
+        if (!isUAPSetOrEmpty(m_frn))
+            return 0;
+
         int marked_position = input_stream.count();
 
         clear();
 
         // explicit field
-        if (marked_position + 1 > input_stream.available())
-            return -1;
         int length = input_stream.read();
+        if (length < 0 || length > input_stream.available() + 1) {
+            input_stream.rollback(marked_position);
+            return -1;
+        }
 
         if ( m_uap.unserialize(input_stream) < 0 ) {
             // no space left ==> rollback
@@ -200,8 +211,8 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         }
 
         // unserialize all the remaining fields
-        for (UapBasedChild item : dataItems) {
-            if (item.unserialize(input_stream) < 0) {
+        for (DataItemAndUapIndex item : dataItems) {
+            if (item.dataItem.unserialize(input_stream) < 0) {
                 // no space left ==> rollback
                 input_stream.rollback(marked_position);
                 return -1;
@@ -209,8 +220,10 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
         }
 
         // explicit check
-        if ( length != ( input_stream.count() - marked_position ) )
+        if ( length != ( input_stream.count() - marked_position ) ) {
+            input_stream.rollback(marked_position);
             return -1;
+        }
 
         // set the presence on the parent UAP
         setUAP();
@@ -223,8 +236,8 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild, UapBa
 
     public void clear() {
         // clear all the field of the object
-        for (UapBasedChild item : dataItems)
-            item.clear();
+        for (DataItemAndUapIndex item : dataItems)
+            item.dataItem.clear();
 
         m_uap.clear();
 
