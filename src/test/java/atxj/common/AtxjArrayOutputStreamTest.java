@@ -1,7 +1,7 @@
 package atxj.common;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.Arrays;
 import org.junit.jupiter.api.BeforeEach;
@@ -29,11 +29,13 @@ public class AtxjArrayOutputStreamTest {
     @DisplayName("add some bytes")
     public void addBytes() {
 
-        for (int inx = 0; inx < 500; inx++) assertTrue(atxjStream.write(inx) == 1);
+        for (int inx = 0; inx < 500; inx++)
+            assertTrue(atxjStream.write(inx) == 1);
         assertTrue(atxjStream.available() == 12);
         assertTrue(atxjStream.count() == 500);
 
-        for (int inx = 0; inx < 12; inx++) assertTrue(atxjStream.write(inx) == 1);
+        for (int inx = 0; inx < 12; inx++)
+            assertTrue(atxjStream.write(inx) == 1);
         assertTrue(atxjStream.available() == 0);
 
         assertTrue(atxjStream.write(3) == -1);
@@ -95,7 +97,8 @@ public class AtxjArrayOutputStreamTest {
         assertTrue(dst2.length == src2.length);
 
         atxjStream.reset();
-        for (int inx = 0; inx < 12; inx++) assertTrue(atxjStream.write(inx) == 1);
+        for (int inx = 0; inx < 12; inx++)
+            assertTrue(atxjStream.write(inx) == 1);
         byte[] dst3 = atxjStream.toByteArray();
         assertTrue(dst3.length == 12);
     }
@@ -104,11 +107,13 @@ public class AtxjArrayOutputStreamTest {
     @DisplayName("mark and rollback test")
     public void rollbackTest() {
 
-        for (int inx = 0; inx < 12; inx++) assertTrue(atxjStream.write(inx) == 1);
+        for (int inx = 0; inx < 12; inx++)
+            assertTrue(atxjStream.write(inx) == 1);
 
         int marked_position = atxjStream.count();
 
-        for (int inx = 0; inx < 12; inx++) assertTrue(atxjStream.write(inx) == 1);
+        for (int inx = 0; inx < 12; inx++)
+            assertTrue(atxjStream.write(inx) == 1);
 
         assertEquals(24, atxjStream.count());
 

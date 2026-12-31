@@ -228,7 +228,7 @@ public class Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision implements
      * @brief setter for Fractional part of the time of message reception for position in the ground station.
      *
      * @param TimeReceptionPositionHighprecision :Fractional part of the time of message reception for position in the ground station.
-     *         LSB: 0.9313225746154785 ns
+     *         LSB: 0.931322574615478515625 ns
      *         Legal value in [0..1073741823]
      */
     public void setTimeReceptionPositionHighprecision( int TimeReceptionPositionHighprecision ) {
@@ -260,7 +260,7 @@ public class Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision implements
      * @brief getter for Fractional part of the time of message reception for position in the ground station.
      *
      * @return TimeReceptionPositionHighprecision :Fractional part of the time of message reception for position in the ground station.
-     *         LSB: 0.9313225746154785 ns
+     *         LSB: 0.931322574615478515625 ns
      *         Legal value in [0..1073741823]
      */
     public int getTimeReceptionPositionHighprecision() {

@@ -1,7 +1,7 @@
 package atxj.common;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import atxj.utils.utils;
 import java.util.Arrays;
@@ -23,7 +23,8 @@ public class AtxjArrayInputStreamTest {
     }
 
     @BeforeEach
-    void init() {}
+    void init() {
+    }
 
     @Test
     @DisplayName("size of the stream")

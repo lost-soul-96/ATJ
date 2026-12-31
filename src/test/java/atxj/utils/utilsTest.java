@@ -1,6 +1,6 @@
 package atxj.utils;
 
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.Arrays;
@@ -10,13 +10,14 @@ import org.junit.jupiter.api.Test;
 
 public class utilsTest {
     @BeforeEach
-    void init() {}
+    void init() {
+    }
 
     @Test
     @DisplayName("byte Array to BitString test")
     public void byteArray2BitStringTest() {
 
-        byte[] src = {(byte) 0xff, 0x22, 0x33, 0x44};
+        byte[] src = { (byte) 0xff, 0x22, 0x33, 0x44 };
         assertEquals("11111111 00100010 00110011 01000100", utils.byteArray2BitString(src, src.length));
 
         assertEquals("11111111 00100010", utils.byteArray2BitString(src, 2));
@@ -29,7 +30,7 @@ public class utilsTest {
     public void hexString2ByteArrayTest() {
 
         String src = "ff 22 33 44";
-        byte[] cmp = {(byte) 0xff, 0x22, 0x33, 0x44};
+        byte[] cmp = { (byte) 0xff, 0x22, 0x33, 0x44 };
         assertTrue(Arrays.compare(cmp, utils.hexString2ByteArray(src)) == 0);
 
         assertTrue(Arrays.compare(new byte[0], utils.hexString2ByteArray("")) == 0);
@@ -43,7 +44,7 @@ public class utilsTest {
     @DisplayName("byte Array to Hex String test")
     public void byteArray2HexStringTest() {
 
-        byte[] src = {(byte) 0xff, 0x22, 0x33, 0x44};
+        byte[] src = { (byte) 0xff, 0x22, 0x33, 0x44 };
         assertEquals("ff 22 33 44", utils.byteArray2HexString(src, src.length));
 
         assertEquals("ff 22", utils.byteArray2HexString(src, 2));
@@ -111,7 +112,7 @@ public class utilsTest {
     @DisplayName("get byte array")
     public void getByteArrayTest() {
 
-        byte[] res = new byte[] {(byte) 0xff, (byte) 0xff, (byte) 0xff};
+        byte[] res = new byte[] { (byte) 0xff, (byte) 0xff, (byte) 0xff };
 
         byte[] returned = utils.getByteArray(3, 0xff);
         assertTrue(Arrays.equals(returned, res));

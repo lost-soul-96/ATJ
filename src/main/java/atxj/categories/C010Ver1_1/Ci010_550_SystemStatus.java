@@ -13,9 +13,9 @@ import atxj.utils.bit;
 
 /**
  * @brief Class Ci010_550_SystemStatus 'System Status'
- *        Information concerning the configuration and status of a System.
- *        Note:
- * 
+ *  Information concerning the configuration and status of a System.
+ * Note:
+
  */
 
 public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemStatus> {
@@ -83,13 +83,13 @@ public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemSta
     /**
      * @brief write the class data into an output string
      *
-     * @param output_stream: string where the object shall written to
+     * @param output_stream:     string where the object shall written to
      *
      * @return
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize(AtxjArrayOutputStream output_stream) {
+    public int serialize( AtxjArrayOutputStream output_stream) {
 
         if (isEmpty())
             return 0; // no data available
@@ -117,10 +117,10 @@ public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemSta
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream: string containing the input data
+     * @param input_stream:     string containing the input data
      *
      * @return
-     *         >=0 : number of bytes red from the input stream
+     *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -158,7 +158,7 @@ public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemSta
      * @brief checks if the item is empty (no data written)
      *
      * @return
-     *         true empty item (never written)
+     *         true  empty item (never written)
      *         false data item contains data
      */
     public boolean isEmpty() {
@@ -208,173 +208,173 @@ public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemSta
      * @brief setter for Operational Release Status of System
      *
      * @param NOGO :Operational Release Status of System
-     *             0 Operational
-     *             1 Degraded
-     *             2 NOGO
-     *             Legal value in [0..3]
+     *     0   Operational
+     *     1   Degraded
+     *     2   NOGO
+     *         Legal value in [0..3]
      */
-    public void setNOGO(int NOGO) {
-        bit.checkUnsignedBitValue(NOGO, 2);
-        bit.setUnsigned(m_asterix_data, NOGO, 8, 7);
+    public void setNOGO( int NOGO ) {
+        bit.checkUnsignedBitValue( NOGO, 2 );
+        bit.setUnsigned( m_asterix_data, NOGO, 8, 7 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief setter for Overload indicator
      *
      * @param OVL :Overload indicator
-     *            0 NO Overload
-     *            1 Overload
-     *            Legal value in [0..1]
+     *     0   NO Overload
+     *     1   Overload
+     *         Legal value in [0..1]
      */
-    public void setOVL(int OVL) {
-        bit.checkUnsignedBitValue(OVL, 1);
-        bit.setUnsigned(m_asterix_data, OVL, 6, 6);
+    public void setOVL( int OVL ) {
+        bit.checkUnsignedBitValue( OVL, 1 );
+        bit.setUnsigned( m_asterix_data, OVL, 6, 6 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief setter for Time Source Validity
      *
      * @param TSV :Time Source Validity
-     *            0 valid
-     *            1 invalid
-     *            Legal value in [0..1]
+     *     0   valid
+     *     1   invalid
+     *         Legal value in [0..1]
      */
-    public void setTSV(int TSV) {
-        bit.checkUnsignedBitValue(TSV, 1);
-        bit.setUnsigned(m_asterix_data, TSV, 5, 5);
+    public void setTSV( int TSV ) {
+        bit.checkUnsignedBitValue( TSV, 1 );
+        bit.setUnsigned( m_asterix_data, TSV, 5, 5 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief setter for Diversity indicator
      *
      * @param DIV :Diversity indicator
-     *            0 Normal Operation
-     *            1 Diversity degraded
-     *            Legal value in [0..1]
+     *     0   Normal Operation
+     *     1   Diversity degraded
+     *         Legal value in [0..1]
      */
-    public void setDIV(int DIV) {
-        bit.checkUnsignedBitValue(DIV, 1);
-        bit.setUnsigned(m_asterix_data, DIV, 4, 4);
+    public void setDIV( int DIV ) {
+        bit.checkUnsignedBitValue( DIV, 1 );
+        bit.setUnsigned( m_asterix_data, DIV, 4, 4 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief setter for Test Target indicator
      *
      * @param TTF :Test Target indicator
-     *            0 Test Target Operative
-     *            1 Test Target Failure
-     *            Legal value in [0..1]
+     *     0   Test Target Operative
+     *     1   Test Target Failure
+     *         Legal value in [0..1]
      */
-    public void setTTF(int TTF) {
-        bit.checkUnsignedBitValue(TTF, 1);
-        bit.setUnsigned(m_asterix_data, TTF, 3, 3);
+    public void setTTF( int TTF ) {
+        bit.checkUnsignedBitValue( TTF, 1 );
+        bit.setUnsigned( m_asterix_data, TTF, 3, 3 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief setter for Spare bits set to zero
      *
      * @param Spare1 :Spare bits set to zero
-     *               Legal value in [0..3]
+     *         Legal value in [0..3]
      */
-    public void setSpare1(int Spare1) {
-        bit.checkUnsignedBitValue(Spare1, 2);
-        bit.setUnsigned(m_asterix_data, Spare1, 2, 1);
+    public void setSpare1( int Spare1 ) {
+        bit.checkUnsignedBitValue( Spare1, 2 );
+        bit.setUnsigned( m_asterix_data, Spare1, 2, 1 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Operational Release Status of System
      *
      * @return NOGO :Operational Release Status of System
-     *         0 Operational
-     *         1 Degraded
-     *         2 NOGO
+     *     0   Operational
+     *     1   Degraded
+     *     2   NOGO
      *         Legal value in [0..3]
      */
     public int getNOGO() {
-        return (int) bit.getUnsigned(m_asterix_data, 8, 7);
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 7 );
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Overload indicator
      *
      * @return OVL :Overload indicator
-     *         0 NO Overload
-     *         1 Overload
+     *     0   NO Overload
+     *     1   Overload
      *         Legal value in [0..1]
      */
     public int getOVL() {
-        return (int) bit.getUnsigned(m_asterix_data, 6, 6);
+        return ( int )bit.getUnsigned( m_asterix_data, 6, 6 );
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Time Source Validity
      *
      * @return TSV :Time Source Validity
-     *         0 valid
-     *         1 invalid
+     *     0   valid
+     *     1   invalid
      *         Legal value in [0..1]
      */
     public int getTSV() {
-        return (int) bit.getUnsigned(m_asterix_data, 5, 5);
+        return ( int )bit.getUnsigned( m_asterix_data, 5, 5 );
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Diversity indicator
      *
      * @return DIV :Diversity indicator
-     *         0 Normal Operation
-     *         1 Diversity degraded
+     *     0   Normal Operation
+     *     1   Diversity degraded
      *         Legal value in [0..1]
      */
     public int getDIV() {
-        return (int) bit.getUnsigned(m_asterix_data, 4, 4);
+        return ( int )bit.getUnsigned( m_asterix_data, 4, 4 );
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Test Target indicator
      *
      * @return TTF :Test Target indicator
-     *         0 Test Target Operative
-     *         1 Test Target Failure
+     *     0   Test Target Operative
+     *     1   Test Target Failure
      *         Legal value in [0..1]
      */
     public int getTTF() {
-        return (int) bit.getUnsigned(m_asterix_data, 3, 3);
+        return ( int )bit.getUnsigned( m_asterix_data, 3, 3 );
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Spare bits set to zero
@@ -383,7 +383,7 @@ public class Ci010_550_SystemStatus implements UapBasedChild<Ci010_550_SystemSta
      *         Legal value in [0..3]
      */
     public int getSpare1() {
-        return (int) bit.getUnsigned(m_asterix_data, 2, 1);
+        return ( int )bit.getUnsigned( m_asterix_data, 2, 1 );
     }
 
 }
