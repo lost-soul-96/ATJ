@@ -1,5 +1,5 @@
 
-// TYPE Repetitive
+// TYPE: Repetitive
 
 package atxj.C010Ver1_1;
 
@@ -50,8 +50,8 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
 
         m_payload = new Ci010_280_SpecialPurposeRepetition();
 
-        m_payload.setDRHO(127);
-        m_payload.setDTHETA(127);
+        m_payload.setDeltaRho(127);
+        m_payload.setDeltaTheta(127);
 
         // set the payload string representation
         m_serialized_payload_string = "7f 7f";
@@ -272,8 +272,8 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         assertEquals(start_position0, atxjStream0.count());
 
         // verify the content of the item
-        assertEquals( item.get( 0 ).getDRHO(), m_payload.getDRHO() );
-        assertEquals( item.get( 0 ).getDTHETA(), m_payload.getDTHETA() );
+        assertEquals( item.get( 0 ).getDeltaRho(), m_payload.getDeltaRho() );
+        assertEquals( item.get( 0 ).getDeltaTheta(), m_payload.getDeltaTheta() );
 
         // clean up
         item.clear();
@@ -401,8 +401,8 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        assertEquals(item_dst.get(0).getDRHO(), item_src.get(0).getDRHO());
-        assertEquals(item_dst.get(0).getDTHETA(), item_src.get(0).getDTHETA());
+        assertEquals(item_dst.get(0).getDeltaRho(), item_src.get(0).getDeltaRho());
+        assertEquals(item_dst.get(0).getDeltaTheta(), item_src.get(0).getDeltaTheta());
 
         ///////////////////////////////////////
         // Verify that clearing the item_dst, the UAP does not change
@@ -464,8 +464,8 @@ public class tstCi010_280_SpecialPurpose implements UapBasedParent {
         Ci010_280_SpecialPurpose item_dst = new Ci010_280_SpecialPurpose(item_src);
 
         // verify the correctness of the assignment
-        assertEquals(item_dst.get(0).getDRHO(), item_src.get(0).getDRHO());
-        assertEquals(item_dst.get(0).getDTHETA(), item_src.get(0).getDTHETA());
+        assertEquals(item_dst.get(0).getDeltaRho(), item_src.get(0).getDeltaRho());
+        assertEquals(item_dst.get(0).getDeltaTheta(), item_src.get(0).getDeltaTheta());
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

@@ -208,13 +208,13 @@ public class Ci021_140_GeometricHeight implements UapBasedChild<Ci021_140_Geomet
     /**
      * @brief setter for Geometric Height
      *
-     * @param geometric_height :Geometric Height
+     * @param GeometricHeight :Geometric Height
      *         LSB: 6.25 ft
      *         Legal value in [-32768..32767]
      */
-    public void setgeometric_height( int geometric_height ) {
-        bit.checkUnsignedBitValue( geometric_height, 16 );
-        bit.setUnsigned( m_asterix_data, geometric_height, 16, 1 );
+    public void setGeometricHeight( int GeometricHeight ) {
+        bit.checkUnsignedBitValue( GeometricHeight, 16 );
+        bit.setUnsigned( m_asterix_data, GeometricHeight, 16, 1 );
 
         setFull();
     }
@@ -224,11 +224,11 @@ public class Ci021_140_GeometricHeight implements UapBasedChild<Ci021_140_Geomet
     /**
      * @brief getter for Geometric Height
      *
-     * @return geometric_height :Geometric Height
+     * @return GeometricHeight :Geometric Height
      *         LSB: 6.25 ft
      *         Legal value in [-32768..32767]
      */
-    public int getgeometric_height() {
+    public int getGeometricHeight() {
         return ( int )bit.getSigned( m_asterix_data, 16, 1 );
     }
 

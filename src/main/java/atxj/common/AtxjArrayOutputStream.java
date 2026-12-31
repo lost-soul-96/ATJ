@@ -84,20 +84,11 @@ public class AtxjArrayOutputStream {
     }
 
     public int writeAt(int position, int b) {
-        if ((position < 0) || (position > m_current_position ))
+        if ((position < 0) || (position > m_current_position))
             return -1;
         else {
-            m_byte_array[position] = (byte)b;
+            m_byte_array[position] = (byte) b;
             return 1;
         }
     }
-
-    // /**
-    // * @return a new byte array all the m_byte_array
-    // */
-    // public byte[] getByteArray() {
-
-    // byte[] result = Arrays.copyOf(m_byte_array, m_byte_array.length);
-    // return result;
-    // }
 }

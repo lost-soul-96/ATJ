@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.CBDSVer1_0;
 
@@ -93,54 +93,54 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for STATUS_TURBULENCE
+        // Test for StatusTurbulence
 // test for minimum value
-        item.setSTATUS_TURBULENCE(0);
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        item.setStatusTurbulence(0);
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for minimum value
@@ -148,21 +148,21 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getTURBULENCE(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -170,173 +170,173 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getTURBULENCE(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for TURBULENCE
 
-// Test for STATUS_WIND_SHEAR
+// Test for StatusWindShear
 // test for minimum value
-        item.setSTATUS_WIND_SHEAR(0);
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
+        item.setStatusWindShear(0);
+        assertEquals( item.getStatusWindShear(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_WIND_SHEAR(1);
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 1 );
+        item.setStatusWindShear(1);
+        assertEquals( item.getStatusWindShear(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_WIND_SHEAR
+// End test for StatusWindShear
 
-// Test for WIND_SHEAR
+// Test for WindShear
 // test for minimum value
-        item.setWIND_SHEAR(0);
-        assertEquals( item.getWIND_SHEAR(), 0 );
+        item.setWindShear(0);
+        assertEquals( item.getWindShear(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setWIND_SHEAR(3);
-        assertEquals( item.getWIND_SHEAR(), 3 );
+        item.setWindShear(3);
+        assertEquals( item.getWindShear(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for WIND_SHEAR
+// End test for WindShear
 
-// Test for STATUS_MICROBURST
+// Test for StatusMicroburst
 // test for minimum value
-        item.setSTATUS_MICROBURST(0);
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        item.setStatusMicroburst(0);
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_MICROBURST(1);
-        assertEquals( item.getSTATUS_MICROBURST(), 1 );
+        item.setStatusMicroburst(1);
+        assertEquals( item.getStatusMicroburst(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_MICROBURST
+// End test for StatusMicroburst
 
 // Test for MICROBURST
 // test for minimum value
@@ -344,21 +344,21 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getMICROBURST(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -366,75 +366,75 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getMICROBURST(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for MICROBURST
 
-// Test for STATUS_ICING
+// Test for StatusIcing
 // test for minimum value
-        item.setSTATUS_ICING(0);
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        item.setStatusIcing(0);
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_ICING(1);
-        assertEquals( item.getSTATUS_ICING(), 1 );
+        item.setStatusIcing(1);
+        assertEquals( item.getStatusIcing(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_ICING
+// End test for StatusIcing
 
 // Test for ICING
 // test for minimum value
@@ -442,21 +442,21 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getICING(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -464,441 +464,441 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getICING(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for ICING
 
-// Test for STATUS_WAKE_VORTEX
+// Test for StatusWakeVortex
 // test for minimum value
-        item.setSTATUS_WAKE_VORTEX(0);
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
+        item.setStatusWakeVortex(0);
+        assertEquals( item.getStatusWakeVortex(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_WAKE_VORTEX(1);
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 1 );
+        item.setStatusWakeVortex(1);
+        assertEquals( item.getStatusWakeVortex(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_WAKE_VORTEX
+// End test for StatusWakeVortex
 
-// Test for WAKE_VORTEX
+// Test for WakeVortex
 // test for minimum value
-        item.setWAKE_VORTEX(0);
-        assertEquals( item.getWAKE_VORTEX(), 0 );
+        item.setWakeVortex(0);
+        assertEquals( item.getWakeVortex(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setWAKE_VORTEX(3);
-        assertEquals( item.getWAKE_VORTEX(), 3 );
+        item.setWakeVortex(3);
+        assertEquals( item.getWakeVortex(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for WAKE_VORTEX
+// End test for WakeVortex
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for minimum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(0);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
+        item.setStatusStaticAirTemperature(0);
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for minimum value
-        item.setSTATIC_AIR_TEMPERATURE(-512);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), -512 );
+        item.setStaticAirTemperature(-512);
+        assertEquals( item.getStaticAirTemperature(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
 // test for zero value
-        item.setSTATIC_AIR_TEMPERATURE(0);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
+        item.setStaticAirTemperature(0);
+        assertEquals( item.getStaticAirTemperature(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for minimum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(0);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
+        item.setStatusAverageStaticPressure(0);
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for minimum value
-        item.setAVERAGE_STATIC_PRESSURE(0);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
+        item.setAverageStaticPressure(0);
+        assertEquals( item.getAverageStaticPressure(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_RADIO_HEIGHT
+// Test for StatusRadioHeight
 // test for minimum value
-        item.setSTATUS_RADIO_HEIGHT(0);
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
+        item.setStatusRadioHeight(0);
+        assertEquals( item.getStatusRadioHeight(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_RADIO_HEIGHT(1);
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 1 );
+        item.setStatusRadioHeight(1);
+        assertEquals( item.getStatusRadioHeight(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_RADIO_HEIGHT
+// End test for StatusRadioHeight
 
-// Test for RADIO_HEIGHT
+// Test for RadioHeight
 // test for minimum value
-        item.setRADIO_HEIGHT(0);
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        item.setRadioHeight(0);
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setRADIO_HEIGHT(4095);
-        assertEquals( item.getRADIO_HEIGHT(), 4095 );
+        item.setRadioHeight(4095);
+        assertEquals( item.getRadioHeight(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for RADIO_HEIGHT
+// End test for RadioHeight
 
 // Test for RESERVED
 // test for minimum value
@@ -906,44 +906,44 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getRESERVED(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setRESERVED(31);
         assertEquals( item.getRESERVED(), 31 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -955,44 +955,44 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertEquals( item.getBDS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
 // test for maximum value
         item.setBDS(255);
         assertEquals( item.getBDS(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-        assertEquals( item.getWIND_SHEAR(), 0 );
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+        assertEquals( item.getStatusWindShear(), 0 );
+        assertEquals( item.getWindShear(), 0 );
+        assertEquals( item.getStatusMicroburst(), 0 );
         assertEquals( item.getMICROBURST(), 0 );
-        assertEquals( item.getSTATUS_ICING(), 0 );
+        assertEquals( item.getStatusIcing(), 0 );
         assertEquals( item.getICING(), 0 );
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+        assertEquals( item.getStatusWakeVortex(), 0 );
+        assertEquals( item.getWakeVortex(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusRadioHeight(), 0 );
+        assertEquals( item.getRadioHeight(), 0 );
         assertEquals( item.getRESERVED(), 0 );
 
         item.clear();
@@ -1015,17 +1015,17 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for STATUS_TURBULENCE
+        // Test for StatusTurbulence
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for maximum value
@@ -1039,41 +1039,41 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for TURBULENCE
 
-// Test for STATUS_WIND_SHEAR
+// Test for StatusWindShear
 // test for maximum value
-        item.setSTATUS_WIND_SHEAR(1);
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 1 );
+        item.setStatusWindShear(1);
+        assertEquals( item.getStatusWindShear(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_WIND_SHEAR
+// End test for StatusWindShear
 
-// Test for WIND_SHEAR
+// Test for WindShear
 // test for maximum value
-        item.setWIND_SHEAR(3);
-        assertEquals( item.getWIND_SHEAR(), 3 );
+        item.setWindShear(3);
+        assertEquals( item.getWindShear(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for WIND_SHEAR
+// End test for WindShear
 
-// Test for STATUS_MICROBURST
+// Test for StatusMicroburst
 // test for maximum value
-        item.setSTATUS_MICROBURST(1);
-        assertEquals( item.getSTATUS_MICROBURST(), 1 );
+        item.setStatusMicroburst(1);
+        assertEquals( item.getStatusMicroburst(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_MICROBURST
+// End test for StatusMicroburst
 
 // Test for MICROBURST
 // test for maximum value
@@ -1087,17 +1087,17 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for MICROBURST
 
-// Test for STATUS_ICING
+// Test for StatusIcing
 // test for maximum value
-        item.setSTATUS_ICING(1);
-        assertEquals( item.getSTATUS_ICING(), 1 );
+        item.setStatusIcing(1);
+        assertEquals( item.getStatusIcing(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_ICING
+// End test for StatusIcing
 
 // Test for ICING
 // test for maximum value
@@ -1111,101 +1111,101 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for ICING
 
-// Test for STATUS_WAKE_VORTEX
+// Test for StatusWakeVortex
 // test for maximum value
-        item.setSTATUS_WAKE_VORTEX(1);
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 1 );
+        item.setStatusWakeVortex(1);
+        assertEquals( item.getStatusWakeVortex(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_WAKE_VORTEX
+// End test for StatusWakeVortex
 
-// Test for WAKE_VORTEX
+// Test for WakeVortex
 // test for maximum value
-        item.setWAKE_VORTEX(3);
-        assertEquals( item.getWAKE_VORTEX(), 3 );
+        item.setWakeVortex(3);
+        assertEquals( item.getWakeVortex(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for WAKE_VORTEX
+// End test for WakeVortex
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_RADIO_HEIGHT
+// Test for StatusRadioHeight
 // test for maximum value
-        item.setSTATUS_RADIO_HEIGHT(1);
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 1 );
+        item.setStatusRadioHeight(1);
+        assertEquals( item.getStatusRadioHeight(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_RADIO_HEIGHT
+// End test for StatusRadioHeight
 
-// Test for RADIO_HEIGHT
+// Test for RadioHeight
 // test for maximum value
-        item.setRADIO_HEIGHT(4095);
-        assertEquals( item.getRADIO_HEIGHT(), 4095 );
+        item.setRadioHeight(4095);
+        assertEquals( item.getRadioHeight(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RADIO_HEIGHT
+// End test for RadioHeight
 
 // Test for RESERVED
 // test for maximum value
@@ -1249,16 +1249,16 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for STATUS_TURBULENCE
+// Test for StatusTurbulence
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for maximum value
@@ -1271,38 +1271,38 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.clear();
 // End test for TURBULENCE
 
-// Test for STATUS_WIND_SHEAR
+// Test for StatusWindShear
 // test for maximum value
-        item.setSTATUS_WIND_SHEAR(1);
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 1 );
+        item.setStatusWindShear(1);
+        assertEquals( item.getStatusWindShear(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "10 00 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_WIND_SHEAR
+// End test for StatusWindShear
 
-// Test for WIND_SHEAR
+// Test for WindShear
 // test for maximum value
-        item.setWIND_SHEAR(3);
-        assertEquals( item.getWIND_SHEAR(), 3 );
+        item.setWindShear(3);
+        assertEquals( item.getWindShear(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "0c 00 00 00 00 00 00 00" );
         item.clear();
-// End test for WIND_SHEAR
+// End test for WindShear
 
-// Test for STATUS_MICROBURST
+// Test for StatusMicroburst
 // test for maximum value
-        item.setSTATUS_MICROBURST(1);
-        assertEquals( item.getSTATUS_MICROBURST(), 1 );
+        item.setStatusMicroburst(1);
+        assertEquals( item.getStatusMicroburst(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "02 00 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_MICROBURST
+// End test for StatusMicroburst
 
 // Test for MICROBURST
 // test for maximum value
@@ -1315,16 +1315,16 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.clear();
 // End test for MICROBURST
 
-// Test for STATUS_ICING
+// Test for StatusIcing
 // test for maximum value
-        item.setSTATUS_ICING(1);
-        assertEquals( item.getSTATUS_ICING(), 1 );
+        item.setStatusIcing(1);
+        assertEquals( item.getStatusIcing(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 40 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_ICING
+// End test for StatusIcing
 
 // Test for ICING
 // test for maximum value
@@ -1337,93 +1337,93 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.clear();
 // End test for ICING
 
-// Test for STATUS_WAKE_VORTEX
+// Test for StatusWakeVortex
 // test for maximum value
-        item.setSTATUS_WAKE_VORTEX(1);
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 1 );
+        item.setStatusWakeVortex(1);
+        assertEquals( item.getStatusWakeVortex(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 08 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_WAKE_VORTEX
+// End test for StatusWakeVortex
 
-// Test for WAKE_VORTEX
+// Test for WakeVortex
 // test for maximum value
-        item.setWAKE_VORTEX(3);
-        assertEquals( item.getWAKE_VORTEX(), 3 );
+        item.setWakeVortex(3);
+        assertEquals( item.getWakeVortex(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 06 00 00 00 00 00 00" );
         item.clear();
-// End test for WAKE_VORTEX
+// End test for WakeVortex
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 01 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 7f c0 00 00 00 00" );
         item.clear();
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 20 00 00 00 00" );
         item.clear();
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 1f fc 00 00 00" );
         item.clear();
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_RADIO_HEIGHT
+// Test for StatusRadioHeight
 // test for maximum value
-        item.setSTATUS_RADIO_HEIGHT(1);
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 1 );
+        item.setStatusRadioHeight(1);
+        assertEquals( item.getStatusRadioHeight(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 02 00 00 00" );
         item.clear();
-// End test for STATUS_RADIO_HEIGHT
+// End test for StatusRadioHeight
 
-// Test for RADIO_HEIGHT
+// Test for RadioHeight
 // test for maximum value
-        item.setRADIO_HEIGHT(4095);
-        assertEquals( item.getRADIO_HEIGHT(), 4095 );
+        item.setRadioHeight(4095);
+        assertEquals( item.getRadioHeight(), 4095 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 01 ff e0 00" );
         item.clear();
-// End test for RADIO_HEIGHT
+// End test for RadioHeight
 
 // Test for RESERVED
 // test for maximum value
@@ -1486,38 +1486,38 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 0 );
 // verify the content of TURBULENCE
         assertEquals( item.getTURBULENCE(), 0 );
-// verify the content of STATUS_WIND_SHEAR
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 0 );
-// verify the content of WIND_SHEAR
-        assertEquals( item.getWIND_SHEAR(), 0 );
-// verify the content of STATUS_MICROBURST
-        assertEquals( item.getSTATUS_MICROBURST(), 0 );
+// verify the content of StatusWindShear
+        assertEquals( item.getStatusWindShear(), 0 );
+// verify the content of WindShear
+        assertEquals( item.getWindShear(), 0 );
+// verify the content of StatusMicroburst
+        assertEquals( item.getStatusMicroburst(), 0 );
 // verify the content of MICROBURST
         assertEquals( item.getMICROBURST(), 0 );
-// verify the content of STATUS_ICING
-        assertEquals( item.getSTATUS_ICING(), 0 );
+// verify the content of StatusIcing
+        assertEquals( item.getStatusIcing(), 0 );
 // verify the content of ICING
         assertEquals( item.getICING(), 0 );
-// verify the content of STATUS_WAKE_VORTEX
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 0 );
-// verify the content of WAKE_VORTEX
-        assertEquals( item.getWAKE_VORTEX(), 0 );
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-// verify the content of STATUS_RADIO_HEIGHT
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 0 );
-// verify the content of RADIO_HEIGHT
-        assertEquals( item.getRADIO_HEIGHT(), 0 );
+// verify the content of StatusWakeVortex
+        assertEquals( item.getStatusWakeVortex(), 0 );
+// verify the content of WakeVortex
+        assertEquals( item.getWakeVortex(), 0 );
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 0 );
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 0 );
+// verify the content of StatusRadioHeight
+        assertEquals( item.getStatusRadioHeight(), 0 );
+// verify the content of RadioHeight
+        assertEquals( item.getRadioHeight(), 0 );
 // verify the content of RESERVED
         assertEquals( item.getRESERVED(), 0 );
 // verify the content of BDS
@@ -1538,38 +1538,38 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item.getSTATUS_TURBULENCE(), 1);
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item.getTURBULENCE(), 3);
-// verify the content of STATUS_WIND_SHEAR
-        assertEquals( item.getSTATUS_WIND_SHEAR(), 1);
-// verify the content of WIND_SHEAR
-        assertEquals( item.getWIND_SHEAR(), 3);
-// verify the content of STATUS_MICROBURST
-        assertEquals( item.getSTATUS_MICROBURST(), 1);
+// verify the content of StatusWindShear
+        assertEquals( item.getStatusWindShear(), 1);
+// verify the content of WindShear
+        assertEquals( item.getWindShear(), 3);
+// verify the content of StatusMicroburst
+        assertEquals( item.getStatusMicroburst(), 1);
 // verify the content of MICROBURST
         assertEquals( item.getMICROBURST(), 3);
-// verify the content of STATUS_ICING
-        assertEquals( item.getSTATUS_ICING(), 1);
+// verify the content of StatusIcing
+        assertEquals( item.getStatusIcing(), 1);
 // verify the content of ICING
         assertEquals( item.getICING(), 3);
-// verify the content of STATUS_WAKE_VORTEX
-        assertEquals( item.getSTATUS_WAKE_VORTEX(), 1);
-// verify the content of WAKE_VORTEX
-        assertEquals( item.getWAKE_VORTEX(), 3);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047);
-// verify the content of STATUS_RADIO_HEIGHT
-        assertEquals( item.getSTATUS_RADIO_HEIGHT(), 1);
-// verify the content of RADIO_HEIGHT
-        assertEquals( item.getRADIO_HEIGHT(), 4095);
+// verify the content of StatusWakeVortex
+        assertEquals( item.getStatusWakeVortex(), 1);
+// verify the content of WakeVortex
+        assertEquals( item.getWakeVortex(), 3);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 511);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 2047);
+// verify the content of StatusRadioHeight
+        assertEquals( item.getStatusRadioHeight(), 1);
+// verify the content of RadioHeight
+        assertEquals( item.getRadioHeight(), 4095);
 // verify the content of RESERVED
         assertEquals( item.getRESERVED(), 31);
 // verify the content of BDS
@@ -1601,22 +1601,22 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setSTATUS_TURBULENCE(1 );
+        item_src.setStatusTurbulence(1 );
         item_src.setTURBULENCE(3 );
-        item_src.setSTATUS_WIND_SHEAR(1 );
-        item_src.setWIND_SHEAR(3 );
-        item_src.setSTATUS_MICROBURST(1 );
+        item_src.setStatusWindShear(1 );
+        item_src.setWindShear(3 );
+        item_src.setStatusMicroburst(1 );
         item_src.setMICROBURST(3 );
-        item_src.setSTATUS_ICING(1 );
+        item_src.setStatusIcing(1 );
         item_src.setICING(3 );
-        item_src.setSTATUS_WAKE_VORTEX(1 );
-        item_src.setWAKE_VORTEX(3 );
-        item_src.setSTATUS_STATIC_AIR_TEMPERATURE(1 );
-        item_src.setSTATIC_AIR_TEMPERATURE(510 );
-        item_src.setSTATUS_AVERAGE_STATIC_PRESSURE(1 );
-        item_src.setAVERAGE_STATIC_PRESSURE(2045 );
-        item_src.setSTATUS_RADIO_HEIGHT(1 );
-        item_src.setRADIO_HEIGHT(4092 );
+        item_src.setStatusWakeVortex(1 );
+        item_src.setWakeVortex(3 );
+        item_src.setStatusStaticAirTemperature(1 );
+        item_src.setStaticAirTemperature(510 );
+        item_src.setStatusAverageStaticPressure(1 );
+        item_src.setAverageStaticPressure(2045 );
+        item_src.setStatusRadioHeight(1 );
+        item_src.setRadioHeight(4092 );
         item_src.setRESERVED(31 );
         item_src.setBDS(251 );
 
@@ -1634,38 +1634,38 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of STATUS_TURBULENCE
-        assertEquals( item_dst.getSTATUS_TURBULENCE(), 1);
+        // verify the content of StatusTurbulence
+        assertEquals( item_dst.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item_dst.getTURBULENCE(), 3);
-// verify the content of STATUS_WIND_SHEAR
-        assertEquals( item_dst.getSTATUS_WIND_SHEAR(), 1);
-// verify the content of WIND_SHEAR
-        assertEquals( item_dst.getWIND_SHEAR(), 3);
-// verify the content of STATUS_MICROBURST
-        assertEquals( item_dst.getSTATUS_MICROBURST(), 1);
+// verify the content of StatusWindShear
+        assertEquals( item_dst.getStatusWindShear(), 1);
+// verify the content of WindShear
+        assertEquals( item_dst.getWindShear(), 3);
+// verify the content of StatusMicroburst
+        assertEquals( item_dst.getStatusMicroburst(), 1);
 // verify the content of MICROBURST
         assertEquals( item_dst.getMICROBURST(), 3);
-// verify the content of STATUS_ICING
-        assertEquals( item_dst.getSTATUS_ICING(), 1);
+// verify the content of StatusIcing
+        assertEquals( item_dst.getStatusIcing(), 1);
 // verify the content of ICING
         assertEquals( item_dst.getICING(), 3);
-// verify the content of STATUS_WAKE_VORTEX
-        assertEquals( item_dst.getSTATUS_WAKE_VORTEX(), 1);
-// verify the content of WAKE_VORTEX
-        assertEquals( item_dst.getWAKE_VORTEX(), 3);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATIC_AIR_TEMPERATURE(), 510);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getAVERAGE_STATIC_PRESSURE(), 2045);
-// verify the content of STATUS_RADIO_HEIGHT
-        assertEquals( item_dst.getSTATUS_RADIO_HEIGHT(), 1);
-// verify the content of RADIO_HEIGHT
-        assertEquals( item_dst.getRADIO_HEIGHT(), 4092);
+// verify the content of StatusWakeVortex
+        assertEquals( item_dst.getStatusWakeVortex(), 1);
+// verify the content of WakeVortex
+        assertEquals( item_dst.getWakeVortex(), 3);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item_dst.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item_dst.getStaticAirTemperature(), 510);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item_dst.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item_dst.getAverageStaticPressure(), 2045);
+// verify the content of StatusRadioHeight
+        assertEquals( item_dst.getStatusRadioHeight(), 1);
+// verify the content of RadioHeight
+        assertEquals( item_dst.getRadioHeight(), 4092);
 // verify the content of RESERVED
         assertEquals( item_dst.getRESERVED(), 31);
 // verify the content of BDS
@@ -1709,22 +1709,22 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setSTATUS_TURBULENCE(1 );
+        item_src.setStatusTurbulence(1 );
         item_src.setTURBULENCE(3 );
-        item_src.setSTATUS_WIND_SHEAR(1 );
-        item_src.setWIND_SHEAR(3 );
-        item_src.setSTATUS_MICROBURST(1 );
+        item_src.setStatusWindShear(1 );
+        item_src.setWindShear(3 );
+        item_src.setStatusMicroburst(1 );
         item_src.setMICROBURST(3 );
-        item_src.setSTATUS_ICING(1 );
+        item_src.setStatusIcing(1 );
         item_src.setICING(3 );
-        item_src.setSTATUS_WAKE_VORTEX(1 );
-        item_src.setWAKE_VORTEX(3 );
-        item_src.setSTATUS_STATIC_AIR_TEMPERATURE(1 );
-        item_src.setSTATIC_AIR_TEMPERATURE(500 );
-        item_src.setSTATUS_AVERAGE_STATIC_PRESSURE(1 );
-        item_src.setAVERAGE_STATIC_PRESSURE(2035 );
-        item_src.setSTATUS_RADIO_HEIGHT(1 );
-        item_src.setRADIO_HEIGHT(4082 );
+        item_src.setStatusWakeVortex(1 );
+        item_src.setWakeVortex(3 );
+        item_src.setStatusStaticAirTemperature(1 );
+        item_src.setStaticAirTemperature(500 );
+        item_src.setStatusAverageStaticPressure(1 );
+        item_src.setAverageStaticPressure(2035 );
+        item_src.setStatusRadioHeight(1 );
+        item_src.setRadioHeight(4082 );
         item_src.setRESERVED(31 );
         item_src.setBDS(241 );
 
@@ -1735,38 +1735,38 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
         // Copy
         CBDS_45_MeteorologicalHazardReport item_dst = new CBDS_45_MeteorologicalHazardReport(item_src);
 
-        // verify the content of STATUS_TURBULENCE
-        assertEquals( item_dst.getSTATUS_TURBULENCE(), 1);
+        // verify the content of StatusTurbulence
+        assertEquals( item_dst.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item_dst.getTURBULENCE(), 3);
-// verify the content of STATUS_WIND_SHEAR
-        assertEquals( item_dst.getSTATUS_WIND_SHEAR(), 1);
-// verify the content of WIND_SHEAR
-        assertEquals( item_dst.getWIND_SHEAR(), 3);
-// verify the content of STATUS_MICROBURST
-        assertEquals( item_dst.getSTATUS_MICROBURST(), 1);
+// verify the content of StatusWindShear
+        assertEquals( item_dst.getStatusWindShear(), 1);
+// verify the content of WindShear
+        assertEquals( item_dst.getWindShear(), 3);
+// verify the content of StatusMicroburst
+        assertEquals( item_dst.getStatusMicroburst(), 1);
 // verify the content of MICROBURST
         assertEquals( item_dst.getMICROBURST(), 3);
-// verify the content of STATUS_ICING
-        assertEquals( item_dst.getSTATUS_ICING(), 1);
+// verify the content of StatusIcing
+        assertEquals( item_dst.getStatusIcing(), 1);
 // verify the content of ICING
         assertEquals( item_dst.getICING(), 3);
-// verify the content of STATUS_WAKE_VORTEX
-        assertEquals( item_dst.getSTATUS_WAKE_VORTEX(), 1);
-// verify the content of WAKE_VORTEX
-        assertEquals( item_dst.getWAKE_VORTEX(), 3);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATIC_AIR_TEMPERATURE(), 500);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getAVERAGE_STATIC_PRESSURE(), 2035);
-// verify the content of STATUS_RADIO_HEIGHT
-        assertEquals( item_dst.getSTATUS_RADIO_HEIGHT(), 1);
-// verify the content of RADIO_HEIGHT
-        assertEquals( item_dst.getRADIO_HEIGHT(), 4082);
+// verify the content of StatusWakeVortex
+        assertEquals( item_dst.getStatusWakeVortex(), 1);
+// verify the content of WakeVortex
+        assertEquals( item_dst.getWakeVortex(), 3);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item_dst.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item_dst.getStaticAirTemperature(), 500);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item_dst.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item_dst.getAverageStaticPressure(), 2035);
+// verify the content of StatusRadioHeight
+        assertEquals( item_dst.getStatusRadioHeight(), 1);
+// verify the content of RadioHeight
+        assertEquals( item_dst.getRadioHeight(), 4082);
 // verify the content of RESERVED
         assertEquals( item_dst.getRESERVED(), 31);
 // verify the content of BDS
@@ -1794,6 +1794,114 @@ public class tstCBDS_45_MeteorologicalHazardReport implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(CBDS_45_MeteorologicalHazardReport.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final CBDS_45_MeteorologicalHazardReport item = new CBDS_45_MeteorologicalHazardReport();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 0 );
+// verify the content of TURBULENCE
+        assertEquals( item.getTURBULENCE(), 0 );
+// verify the content of StatusWindShear
+        assertEquals( item.getStatusWindShear(), 0 );
+// verify the content of WindShear
+        assertEquals( item.getWindShear(), 0 );
+// verify the content of StatusMicroburst
+        assertEquals( item.getStatusMicroburst(), 0 );
+// verify the content of MICROBURST
+        assertEquals( item.getMICROBURST(), 0 );
+// verify the content of StatusIcing
+        assertEquals( item.getStatusIcing(), 0 );
+// verify the content of ICING
+        assertEquals( item.getICING(), 0 );
+// verify the content of StatusWakeVortex
+        assertEquals( item.getStatusWakeVortex(), 0 );
+// verify the content of WakeVortex
+        assertEquals( item.getWakeVortex(), 0 );
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 0 );
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 0 );
+// verify the content of StatusRadioHeight
+        assertEquals( item.getStatusRadioHeight(), 0 );
+// verify the content of RadioHeight
+        assertEquals( item.getRadioHeight(), 0 );
+// verify the content of RESERVED
+        assertEquals( item.getRESERVED(), 0 );
+// verify the content of BDS
+        assertEquals( item.getBDS(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff 7f ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 1);
+// verify the content of TURBULENCE
+        assertEquals( item.getTURBULENCE(), 3);
+// verify the content of StatusWindShear
+        assertEquals( item.getStatusWindShear(), 1);
+// verify the content of WindShear
+        assertEquals( item.getWindShear(), 3);
+// verify the content of StatusMicroburst
+        assertEquals( item.getStatusMicroburst(), 1);
+// verify the content of MICROBURST
+        assertEquals( item.getMICROBURST(), 3);
+// verify the content of StatusIcing
+        assertEquals( item.getStatusIcing(), 1);
+// verify the content of ICING
+        assertEquals( item.getICING(), 3);
+// verify the content of StatusWakeVortex
+        assertEquals( item.getStatusWakeVortex(), 1);
+// verify the content of WakeVortex
+        assertEquals( item.getWakeVortex(), 3);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 511);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 2047);
+// verify the content of StatusRadioHeight
+        assertEquals( item.getStatusRadioHeight(), 1);
+// verify the content of RadioHeight
+        assertEquals( item.getRadioHeight(), 4095);
+// verify the content of RESERVED
+        assertEquals( item.getRESERVED(), 31);
+// verify the content of BDS
+        assertEquals( item.getBDS(), 255);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

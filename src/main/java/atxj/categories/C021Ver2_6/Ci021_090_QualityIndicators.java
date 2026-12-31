@@ -50,9 +50,9 @@ public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_Qual
     protected variableFixedItem[] m_setter = new variableFixedItem[] {
         /**
         * Data structure Fixed #0
-        * NUCr_or_NACv: Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
+        * NucrOrNacv: Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
         *      Bits 8-6
-        * NUCp_or_NIC: Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
+        * NucpOrNic: Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
         *      Bits 5-2
         * FX1: Extension Indicator
         *      Bits 1-1
@@ -307,12 +307,12 @@ public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_Qual
     /**
      * @brief setter for Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
      *
-     * @param NUCr_or_NACv :Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
+     * @param NucrOrNacv :Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
      *         Legal value in [0..7]
      */
-    public void setNUCr_or_NACv( int NUCr_or_NACv ) {
-        bit.checkUnsignedBitValue( NUCr_or_NACv, 3 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, NUCr_or_NACv, 8, 6 );
+    public void setNucrOrNacv( int NucrOrNacv ) {
+        bit.checkUnsignedBitValue( NucrOrNacv, 3 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, NucrOrNacv, 8, 6 );
         setFX( 0 );
     }
 
@@ -321,12 +321,12 @@ public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_Qual
     /**
      * @brief setter for Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
      *
-     * @param NUCp_or_NIC :Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
+     * @param NucpOrNic :Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
      *         Legal value in [0..15]
      */
-    public void setNUCp_or_NIC( int NUCp_or_NIC ) {
-        bit.checkUnsignedBitValue( NUCp_or_NIC, 4 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, NUCp_or_NIC, 5, 2 );
+    public void setNucpOrNic( int NucpOrNic ) {
+        bit.checkUnsignedBitValue( NucpOrNic, 4 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, NucpOrNic, 5, 2 );
         setFX( 0 );
     }
 
@@ -463,10 +463,10 @@ public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_Qual
     /**
      * @brief getter for Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
      *
-     * @return NUCr_or_NACv :Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
+     * @return NucrOrNacv :Navigation Uncertainty Category for velocity or Navigation Accuracy Category for Velocity
      *         Legal value in [0..7]
      */
-    public int getNUCr_or_NACv() {
+    public int getNucrOrNacv() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 8, 6 );
     }
 
@@ -475,10 +475,10 @@ public class Ci021_090_QualityIndicators implements UapBasedChild<Ci021_090_Qual
     /**
      * @brief getter for Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
      *
-     * @return NUCp_or_NIC :Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
+     * @return NucpOrNic :Navigation Uncertainty Category for Position NUCp or Navigation Integrity Category NIC.
      *         Legal value in [0..15]
      */
-    public int getNUCp_or_NIC() {
+    public int getNucpOrNic() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 5, 2 );
     }
 

@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_6;
 
@@ -99,33 +99,33 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         assertEquals( item.getFSI(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.gettime_reception_position_highprecision(), 0 );
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 0 );
 // test for maximum value
         item.setFSI(3);
         assertEquals( item.getFSI(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.gettime_reception_position_highprecision(), 0 );
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 0 );
 
         item.clear();
 // End test for FSI
 
-// Test for time_reception_position_highprecision
+// Test for TimeReceptionPositionHighprecision
 // test for minimum value
-        item.settime_reception_position_highprecision(0);
-        assertEquals( item.gettime_reception_position_highprecision(), 0 );
+        item.setTimeReceptionPositionHighprecision(0);
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getFSI(), 0 );
 // test for maximum value
-        item.settime_reception_position_highprecision(1073741823);
-        assertEquals( item.gettime_reception_position_highprecision(), 1073741823 );
+        item.setTimeReceptionPositionHighprecision(1073741823);
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getFSI(), 0 );
 
         item.clear();
-// End test for time_reception_position_highprecision
+// End test for TimeReceptionPositionHighprecision
 
     }
 
@@ -156,17 +156,17 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for FSI
 
-// Test for time_reception_position_highprecision
+// Test for TimeReceptionPositionHighprecision
 // test for maximum value
-        item.settime_reception_position_highprecision(1073741823);
-        assertEquals( item.gettime_reception_position_highprecision(), 1073741823 );
+        item.setTimeReceptionPositionHighprecision(1073741823);
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for time_reception_position_highprecision
+// End test for TimeReceptionPositionHighprecision
 
     }
 
@@ -197,22 +197,22 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         item.clear();
 // End test for FSI
 
-// Test for time_reception_position_highprecision
+// Test for TimeReceptionPositionHighprecision
 // test for maximum value
-        item.settime_reception_position_highprecision(1073741823);
-        assertEquals( item.gettime_reception_position_highprecision(), 1073741823 );
+        item.setTimeReceptionPositionHighprecision(1073741823);
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "3f ff ff ff" );
         item.clear();
-// End test for time_reception_position_highprecision
+// End test for TimeReceptionPositionHighprecision
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.settime_reception_position_highprecision(1073741823);
-        assertEquals( item.gettime_reception_position_highprecision(), 1073741823 );
+        item.setTimeReceptionPositionHighprecision(1073741823);
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -249,8 +249,8 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         assertEquals( start_position0, atxjStream0.count() );
 // verify the content of FSI
         assertEquals( item.getFSI(), 0 );
-// verify the content of time_reception_position_highprecision
-        assertEquals( item.gettime_reception_position_highprecision(), 0 );
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -269,8 +269,8 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         assertEquals( start_position1, atxjStream1.count() );
 // verify the content of FSI
         assertEquals( item.getFSI(), 3);
-// verify the content of time_reception_position_highprecision
-        assertEquals( item.gettime_reception_position_highprecision(), 1073741823);
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -299,7 +299,7 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
 
         // set the item
         item_src.setFSI(3 );
-        item_src.settime_reception_position_highprecision(1073741822 );
+        item_src.setTimeReceptionPositionHighprecision(1073741822 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -317,8 +317,8 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         // verify the correctness of the assignment
         // verify the content of FSI
         assertEquals( item_dst.getFSI(), 3);
-// verify the content of time_reception_position_highprecision
-        assertEquals( item_dst.gettime_reception_position_highprecision(), 1073741822);
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item_dst.getTimeReceptionPositionHighprecision(), 1073741822);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -359,7 +359,7 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
         item_src.setUAPFRN(this, 10);
         // set the item
         item_src.setFSI(3 );
-        item_src.settime_reception_position_highprecision(1073741812 );
+        item_src.setTimeReceptionPositionHighprecision(1073741812 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -370,8 +370,8 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
 
         // verify the content of FSI
         assertEquals( item_dst.getFSI(), 3);
-// verify the content of time_reception_position_highprecision
-        assertEquals( item_dst.gettime_reception_position_highprecision(), 1073741812);
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item_dst.getTimeReceptionPositionHighprecision(), 1073741812);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();
@@ -395,6 +395,50 @@ public class tstCi021_074_TimeOfMessageReceptionOfPositionHighPrecision implemen
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision item = new Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of FSI
+        assertEquals( item.getFSI(), 0 );
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of FSI
+        assertEquals( item.getFSI(), 3);
+// verify the content of TimeReceptionPositionHighprecision
+        assertEquals( item.getTimeReceptionPositionHighprecision(), 1073741823);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

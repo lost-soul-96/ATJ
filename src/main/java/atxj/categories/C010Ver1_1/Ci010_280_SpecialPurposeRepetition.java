@@ -205,15 +205,15 @@ public class Ci010_280_SpecialPurposeRepetition implements UapBasedChild<Ci010_2
     //////////////////////////////////////////////////////////////
 
     /**
-     * @brief setter for DRHO
+     * @brief setter for DeltaRho
      *
-     * @param DRHO :DRHO
+     * @param DeltaRho :DeltaRho
      *         LSB: 1 m
      *         Legal value in [-128..127]
      */
-    public void setDRHO( int DRHO ) {
-        bit.checkUnsignedBitValue( DRHO, 8 );
-        bit.setUnsigned( m_asterix_data, DRHO, 16, 9 );
+    public void setDeltaRho( int DeltaRho ) {
+        bit.checkUnsignedBitValue( DeltaRho, 8 );
+        bit.setUnsigned( m_asterix_data, DeltaRho, 16, 9 );
 
         setFull();
     }
@@ -221,15 +221,15 @@ public class Ci010_280_SpecialPurposeRepetition implements UapBasedChild<Ci010_2
 //////////////////////////////////////////////////////////////
 
     /**
-     * @brief setter for DTHETA
+     * @brief setter for DeltaTheta
      *
-     * @param DTHETA :DTHETA
+     * @param DeltaTheta :DeltaTheta
      *         LSB: 0.15 deg
      *         Legal value in [-128..127]
      */
-    public void setDTHETA( int DTHETA ) {
-        bit.checkUnsignedBitValue( DTHETA, 8 );
-        bit.setUnsigned( m_asterix_data, DTHETA, 8, 1 );
+    public void setDeltaTheta( int DeltaTheta ) {
+        bit.checkUnsignedBitValue( DeltaTheta, 8 );
+        bit.setUnsigned( m_asterix_data, DeltaTheta, 8, 1 );
 
         setFull();
     }
@@ -237,26 +237,26 @@ public class Ci010_280_SpecialPurposeRepetition implements UapBasedChild<Ci010_2
 //////////////////////////////////////////////////////////////
 
     /**
-     * @brief getter for DRHO
+     * @brief getter for DeltaRho
      *
-     * @return DRHO :DRHO
+     * @return DeltaRho :DeltaRho
      *         LSB: 1 m
      *         Legal value in [-128..127]
      */
-    public int getDRHO() {
+    public int getDeltaRho() {
         return ( int )bit.getSigned( m_asterix_data, 16, 9 );
     }
 
 //////////////////////////////////////////////////////////////
 
     /**
-     * @brief getter for DTHETA
+     * @brief getter for DeltaTheta
      *
-     * @return DTHETA :DTHETA
+     * @return DeltaTheta :DeltaTheta
      *         LSB: 0.15 deg
      *         Legal value in [-128..127]
      */
-    public int getDTHETA() {
+    public int getDeltaTheta() {
         return ( int )bit.getSigned( m_asterix_data, 8, 1 );
     }
 

@@ -227,13 +227,13 @@ public class Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision implements
     /**
      * @brief setter for Fractional part of the time of message reception for position in the ground station.
      *
-     * @param time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station.
+     * @param TimeReceptionPositionHighprecision :Fractional part of the time of message reception for position in the ground station.
      *         LSB: 0.9313225746154785 ns
      *         Legal value in [0..1073741823]
      */
-    public void settime_reception_position_highprecision( int time_reception_position_highprecision ) {
-        bit.checkUnsignedBitValue( time_reception_position_highprecision, 30 );
-        bit.setUnsigned( m_asterix_data, time_reception_position_highprecision, 30, 1 );
+    public void setTimeReceptionPositionHighprecision( int TimeReceptionPositionHighprecision ) {
+        bit.checkUnsignedBitValue( TimeReceptionPositionHighprecision, 30 );
+        bit.setUnsigned( m_asterix_data, TimeReceptionPositionHighprecision, 30, 1 );
 
         setFull();
     }
@@ -259,11 +259,11 @@ public class Ci021_074_TimeOfMessageReceptionOfPositionHighPrecision implements
     /**
      * @brief getter for Fractional part of the time of message reception for position in the ground station.
      *
-     * @return time_reception_position_highprecision :Fractional part of the time of message reception for position in the ground station.
+     * @return TimeReceptionPositionHighprecision :Fractional part of the time of message reception for position in the ground station.
      *         LSB: 0.9313225746154785 ns
      *         Legal value in [0..1073741823]
      */
-    public int gettime_reception_position_highprecision() {
+    public int getTimeReceptionPositionHighprecision() {
         return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
     }
 

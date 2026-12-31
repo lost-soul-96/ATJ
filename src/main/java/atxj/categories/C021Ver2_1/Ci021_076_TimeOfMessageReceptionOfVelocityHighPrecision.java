@@ -227,13 +227,13 @@ public class Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision implements
     /**
      * @brief setter for Fractional part of the time of message reception for velocity in the ground station.
      *
-     * @param time_reception_velocity_highprecision :Fractional part of the time of message reception for velocity in the ground station.
+     * @param TimeReceptionVelocityHighprecision :Fractional part of the time of message reception for velocity in the ground station.
      *         LSB: 0.9313225746154785 ns
      *         Legal value in [0..1073741823]
      */
-    public void settime_reception_velocity_highprecision( int time_reception_velocity_highprecision ) {
-        bit.checkUnsignedBitValue( time_reception_velocity_highprecision, 30 );
-        bit.setUnsigned( m_asterix_data, time_reception_velocity_highprecision, 30, 1 );
+    public void setTimeReceptionVelocityHighprecision( int TimeReceptionVelocityHighprecision ) {
+        bit.checkUnsignedBitValue( TimeReceptionVelocityHighprecision, 30 );
+        bit.setUnsigned( m_asterix_data, TimeReceptionVelocityHighprecision, 30, 1 );
 
         setFull();
     }
@@ -259,11 +259,11 @@ public class Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision implements
     /**
      * @brief getter for Fractional part of the time of message reception for velocity in the ground station.
      *
-     * @return time_reception_velocity_highprecision :Fractional part of the time of message reception for velocity in the ground station.
+     * @return TimeReceptionVelocityHighprecision :Fractional part of the time of message reception for velocity in the ground station.
      *         LSB: 0.9313225746154785 ns
      *         Legal value in [0..1073741823]
      */
-    public int gettime_reception_velocity_highprecision() {
+    public int getTimeReceptionVelocityHighprecision() {
         return ( int )bit.getUnsigned( m_asterix_data, 30, 1 );
     }
 

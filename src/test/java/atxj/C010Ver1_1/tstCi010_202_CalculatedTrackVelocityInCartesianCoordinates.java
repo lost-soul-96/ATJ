@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C010Ver1_1;
 
@@ -409,6 +409,50 @@ public class tstCi010_202_CalculatedTrackVelocityInCartesianCoordinates implemen
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci010_202_CalculatedTrackVelocityInCartesianCoordinates.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci010_202_CalculatedTrackVelocityInCartesianCoordinates item = new Ci010_202_CalculatedTrackVelocityInCartesianCoordinates();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of Vx
+        assertEquals( item.getVx(), 0 );
+// verify the content of Vy
+        assertEquals( item.getVy(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "7f ff 7f ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of Vx
+        assertEquals( item.getVx(), 32767);
+// verify the content of Vy
+        assertEquals( item.getVy(), 32767);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

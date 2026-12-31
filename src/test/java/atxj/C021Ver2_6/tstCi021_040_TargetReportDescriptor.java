@@ -1,4 +1,4 @@
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.C021Ver2_6;
 
@@ -123,8 +123,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
         assertEquals( item.isFX2Set(), false);
@@ -156,8 +156,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
         assertEquals( item.isFX2Set(), false);
@@ -189,8 +189,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
         assertEquals( item.isFX2Set(), false);
@@ -222,8 +222,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
         assertEquals( item.isFX2Set(), false);
@@ -255,8 +255,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -288,8 +288,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -321,8 +321,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -354,8 +354,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -387,8 +387,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -420,8 +420,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), false);
@@ -453,8 +453,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -486,8 +486,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -519,8 +519,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -552,8 +552,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -585,8 +585,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getNOGO(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -618,8 +618,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getNOGO(), 0 );
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -651,8 +651,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getNOGO(), 0 );
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -662,10 +662,10 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         item.clear();
 // End test for RCF
 
-// Test for TBC_EP
+// Test for TbcEp
 // test for maximum value
-        item.setTBC_EP(1);
-        assertEquals( item.getTBC_EP(), 1 );
+        item.setTbcEp(1);
+        assertEquals( item.getTbcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getATP(), 0 );
@@ -685,7 +685,7 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_VALUE(), 0 );
+        assertEquals( item.getTbcValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -693,12 +693,12 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.isFX4Set(), false);
 
         item.clear();
-// End test for TBC_EP
+// End test for TbcEp
 
-// Test for TBC_VALUE
+// Test for TbcValue
 // test for maximum value
-        item.setTBC_VALUE(63);
-        assertEquals( item.getTBC_VALUE(), 63 );
+        item.setTbcValue(63);
+        assertEquals( item.getTbcValue(), 63 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getATP(), 0 );
@@ -718,7 +718,7 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getCPR(), 0 );
         assertEquals( item.getLDPJ(), 0 );
         assertEquals( item.getRCF(), 0 );
-        assertEquals( item.getTBC_EP(), 0 );
+        assertEquals( item.getTbcEp(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -726,7 +726,7 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.isFX4Set(), false);
 
         item.clear();
-// End test for TBC_VALUE
+// End test for TbcValue
 
     }
 
@@ -950,29 +950,29 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for RCF
 
-// Test for TBC_EP
+// Test for TbcEp
 // test for maximum value
-        item.setTBC_EP(1);
-        assertEquals( item.getTBC_EP(), 1 );
+        item.setTbcEp(1);
+        assertEquals( item.getTbcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TBC_EP
+// End test for TbcEp
 
-// Test for TBC_VALUE
+// Test for TbcValue
 // test for maximum value
-        item.setTBC_VALUE(63);
-        assertEquals( item.getTBC_VALUE(), 63 );
+        item.setTbcValue(63);
+        assertEquals( item.getTbcValue(), 63 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TBC_VALUE
+// End test for TbcValue
 
     }
 
@@ -1180,27 +1180,27 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         item.clear();
 // End test for RCF
 
-// Test for TBC_EP
+// Test for TbcEp
 // test for maximum value
-        item.setTBC_EP(1);
-        assertEquals( item.getTBC_EP(), 1 );
+        item.setTbcEp(1);
+        assertEquals( item.getTbcEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 80" );
         item.clear();
-// End test for TBC_EP
+// End test for TbcEp
 
-// Test for TBC_VALUE
+// Test for TbcValue
 // test for maximum value
-        item.setTBC_VALUE(63);
-        assertEquals( item.getTBC_VALUE(), 63 );
+        item.setTbcValue(63);
+        assertEquals( item.getTbcValue(), 63 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 7e" );
         item.clear();
-// End test for TBC_VALUE
+// End test for TbcValue
 
         // test for serialize overflow
         serial.reset();
@@ -1273,10 +1273,10 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getLDPJ(), 0 );
 // verify the content of RCF
         assertEquals( item.getRCF(), 0 );
-// verify the content of TBC_EP
-        assertEquals( item.getTBC_EP(), 0 );
-// verify the content of TBC_VALUE
-        assertEquals( item.getTBC_VALUE(), 0 );
+// verify the content of TbcEp
+        assertEquals( item.getTbcEp(), 0 );
+// verify the content of TbcValue
+        assertEquals( item.getTbcValue(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -1327,10 +1327,10 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item.getLDPJ(), 1);
 // verify the content of RCF
         assertEquals( item.getRCF(), 1);
-// verify the content of TBC_EP
-        assertEquals( item.getTBC_EP(), 1);
-// verify the content of TBC_VALUE
-        assertEquals( item.getTBC_VALUE(), 63);
+// verify the content of TbcEp
+        assertEquals( item.getTbcEp(), 1);
+// verify the content of TbcValue
+        assertEquals( item.getTbcValue(), 63);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -1375,8 +1375,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         item_src.setCPR(1 );
         item_src.setLDPJ(1 );
         item_src.setRCF(1 );
-        item_src.setTBC_EP(1 );
-        item_src.setTBC_VALUE(62 );
+        item_src.setTbcEp(1 );
+        item_src.setTbcValue(62 );
 
         assertEquals( item_src.isEmpty(), false );
 
@@ -1426,10 +1426,10 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item_dst.getLDPJ(), 1);
 // verify the content of RCF
         assertEquals( item_dst.getRCF(), 1);
-// verify the content of TBC_EP
-        assertEquals( item_dst.getTBC_EP(), 1);
-// verify the content of TBC_VALUE
-        assertEquals( item_dst.getTBC_VALUE(), 62);
+// verify the content of TbcEp
+        assertEquals( item_dst.getTbcEp(), 1);
+// verify the content of TbcValue
+        assertEquals( item_dst.getTbcValue(), 62);
 
         assertEquals( item_dst.isEmpty(), false );
 
@@ -1487,8 +1487,8 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         item_src.setCPR(1 );
         item_src.setLDPJ(1 );
         item_src.setRCF(1 );
-        item_src.setTBC_EP(1 );
-        item_src.setTBC_VALUE(52 );
+        item_src.setTbcEp(1 );
+        item_src.setTbcValue(52 );
 
         assertEquals( item_src.isEmpty(), false );
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -1531,10 +1531,10 @@ public class tstCi021_040_TargetReportDescriptor implements UapBasedParent {
         assertEquals( item_dst.getLDPJ(), 1);
 // verify the content of RCF
         assertEquals( item_dst.getRCF(), 1);
-// verify the content of TBC_EP
-        assertEquals( item_dst.getTBC_EP(), 1);
-// verify the content of TBC_VALUE
-        assertEquals( item_dst.getTBC_VALUE(), 52);
+// verify the content of TbcEp
+        assertEquals( item_dst.getTbcEp(), 1);
+// verify the content of TbcValue
+        assertEquals( item_dst.getTbcValue(), 52);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

@@ -82,17 +82,7 @@ public class AtxjArrayInputStream {
      *         [0..m_current_position]
      */
     public byte[] toByteArray() {
-
         byte[] result = Arrays.copyOf(m_byte_array, m_current_position);
         return result;
     }
-
-    // /**
-    // * @return a new byte array all the m_byte_array
-    // */
-    // public byte[] getByteArray() {
-
-    // byte[] result = Arrays.copyOf(m_byte_array, m_byte_array.length);
-    // return result;
-    // }
 }

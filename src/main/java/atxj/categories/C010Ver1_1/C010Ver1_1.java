@@ -17,9 +17,6 @@ import atxj.common.DataItemAndUapIndex;
 
 public class C010Ver1_1 implements UapBasedParent {
 
-    protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
-
     protected Uap m_uap = new Uap(32);
 
     int m_category = 10;
@@ -278,12 +275,6 @@ public class C010Ver1_1 implements UapBasedParent {
     //////////////////////////////////////////////////////////////
 
     public int setUAP() {
-        if ( m_parent != null ) {
-            if (m_uap.isEmpty())
-                m_parent.resetFRN( m_frn );
-            else
-                m_parent.setFRN( m_frn );
-        }
         return 0;
     }
 
@@ -296,9 +287,6 @@ public class C010Ver1_1 implements UapBasedParent {
      */
     @Override
     public void setFRN( int frn ) {
-        if ( m_uap.isEmpty() && m_parent != null )
-            m_parent.setFRN( m_frn );
-
         m_uap.setPosition( frn );
     }
 
@@ -313,9 +301,6 @@ public class C010Ver1_1 implements UapBasedParent {
     @Override
     public void resetFRN( int frn ) {
         m_uap.resetPosition( frn );
-
-        if ( m_uap.isEmpty() && m_parent != null )
-            m_parent.resetFRN( m_frn );
     }
 
     /**

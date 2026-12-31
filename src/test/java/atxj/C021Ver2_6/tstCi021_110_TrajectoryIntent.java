@@ -1,3 +1,4 @@
+// TYPE: Compound
 
 package atxj.C021Ver2_6;
 
@@ -17,8 +18,6 @@ import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
-
-// compound
 
 public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
 
@@ -452,5 +451,15 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_110_TrajectoryIntent.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("self assignment")
+    public void selfAssignment() {
+
+        final Ci021_110_TrajectoryIntent item_src = new Ci021_110_TrajectoryIntent();
+
+        item_src.set(item_src);
     }
 }

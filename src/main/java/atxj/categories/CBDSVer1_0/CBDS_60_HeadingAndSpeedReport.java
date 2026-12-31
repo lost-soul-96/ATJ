@@ -207,12 +207,12 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief setter for Heading Status
      *
-     * @param HDG_STATUS :Heading Status
+     * @param HdgStatus :Heading Status
      *         Legal value in [0..1]
      */
-    public void setHDG_STATUS( int HDG_STATUS ) {
-        bit.checkUnsignedBitValue( HDG_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, HDG_STATUS, 64, 64 );
+    public void setHdgStatus( int HdgStatus ) {
+        bit.checkUnsignedBitValue( HdgStatus, 1 );
+        bit.setUnsigned( m_asterix_data, HdgStatus, 64, 64 );
 
         setFull();
     }
@@ -238,12 +238,12 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief setter for Indicated Airspeed Status
      *
-     * @param IAS_STAT :Indicated Airspeed Status
+     * @param IasStat :Indicated Airspeed Status
      *         Legal value in [0..1]
      */
-    public void setIAS_STAT( int IAS_STAT ) {
-        bit.checkUnsignedBitValue( IAS_STAT, 1 );
-        bit.setUnsigned( m_asterix_data, IAS_STAT, 52, 52 );
+    public void setIasStat( int IasStat ) {
+        bit.checkUnsignedBitValue( IasStat, 1 );
+        bit.setUnsigned( m_asterix_data, IasStat, 52, 52 );
 
         setFull();
     }
@@ -269,12 +269,12 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief setter for Mach Speed Status
      *
-     * @param MACH_STATUS :Mach Speed Status
+     * @param MachStatus :Mach Speed Status
      *         Legal value in [0..1]
      */
-    public void setMACH_STATUS( int MACH_STATUS ) {
-        bit.checkUnsignedBitValue( MACH_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, MACH_STATUS, 41, 41 );
+    public void setMachStatus( int MachStatus ) {
+        bit.checkUnsignedBitValue( MachStatus, 1 );
+        bit.setUnsigned( m_asterix_data, MachStatus, 41, 41 );
 
         setFull();
     }
@@ -300,12 +300,12 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief setter for Barometric Altitude Rate Status
      *
-     * @param BAR_STATUS :Barometric Altitude Rate Status
+     * @param BarStatus :Barometric Altitude Rate Status
      *         Legal value in [0..1]
      */
-    public void setBAR_STATUS( int BAR_STATUS ) {
-        bit.checkUnsignedBitValue( BAR_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, BAR_STATUS, 30, 30 );
+    public void setBarStatus( int BarStatus ) {
+        bit.checkUnsignedBitValue( BarStatus, 1 );
+        bit.setUnsigned( m_asterix_data, BarStatus, 30, 30 );
 
         setFull();
     }
@@ -331,12 +331,12 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief setter for Inertial Vertical Velocity Status
      *
-     * @param IVV_STATUS :Inertial Vertical Velocity Status
+     * @param IvvStatus :Inertial Vertical Velocity Status
      *         Legal value in [0..1]
      */
-    public void setIVV_STATUS( int IVV_STATUS ) {
-        bit.checkUnsignedBitValue( IVV_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, IVV_STATUS, 19, 19 );
+    public void setIvvStatus( int IvvStatus ) {
+        bit.checkUnsignedBitValue( IvvStatus, 1 );
+        bit.setUnsigned( m_asterix_data, IvvStatus, 19, 19 );
 
         setFull();
     }
@@ -377,10 +377,10 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief getter for Heading Status
      *
-     * @return HDG_STATUS :Heading Status
+     * @return HdgStatus :Heading Status
      *         Legal value in [0..1]
      */
-    public int getHDG_STATUS() {
+    public int getHdgStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 64, 64 );
     }
 
@@ -402,10 +402,10 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief getter for Indicated Airspeed Status
      *
-     * @return IAS_STAT :Indicated Airspeed Status
+     * @return IasStat :Indicated Airspeed Status
      *         Legal value in [0..1]
      */
-    public int getIAS_STAT() {
+    public int getIasStat() {
         return ( int )bit.getUnsigned( m_asterix_data, 52, 52 );
     }
 
@@ -427,10 +427,10 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief getter for Mach Speed Status
      *
-     * @return MACH_STATUS :Mach Speed Status
+     * @return MachStatus :Mach Speed Status
      *         Legal value in [0..1]
      */
-    public int getMACH_STATUS() {
+    public int getMachStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 41, 41 );
     }
 
@@ -452,10 +452,10 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief getter for Barometric Altitude Rate Status
      *
-     * @return BAR_STATUS :Barometric Altitude Rate Status
+     * @return BarStatus :Barometric Altitude Rate Status
      *         Legal value in [0..1]
      */
-    public int getBAR_STATUS() {
+    public int getBarStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 30, 30 );
     }
 
@@ -477,10 +477,10 @@ public class CBDS_60_HeadingAndSpeedReport implements UapBasedChild<CBDS_60_Head
     /**
      * @brief getter for Inertial Vertical Velocity Status
      *
-     * @return IVV_STATUS :Inertial Vertical Velocity Status
+     * @return IvvStatus :Inertial Vertical Velocity Status
      *         Legal value in [0..1]
      */
-    public int getIVV_STATUS() {
+    public int getIvvStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 19, 19 );
     }
 

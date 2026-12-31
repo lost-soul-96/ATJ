@@ -1,3 +1,4 @@
+// TYPE: Compound
 
 package atxj.C021VerCommon;
 
@@ -16,8 +17,6 @@ import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
-
-// compound
 
 public class tstCi021_RE_1_5SubfieldMES implements UapBasedParent {
 
@@ -672,5 +671,15 @@ public class tstCi021_RE_1_5SubfieldMES implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_RE_1_5SubfieldMES.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("self assignment")
+    public void selfAssignment() {
+
+        final Ci021_RE_1_5SubfieldMES item_src = new Ci021_RE_1_5SubfieldMES();
+
+        item_src.set(item_src);
     }
 }

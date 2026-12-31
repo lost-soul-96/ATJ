@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_1;
 
-import java.util.Arrays;
+// TYPE: Compound
+
 import java.util.List;
 import java.util.Vector;
 
@@ -18,8 +19,6 @@ import atxj.common.DataItemAndUapIndex;
  * Note:
 1. In all the subfields, the age is the time delay since the latest update received from the target. 2. In all the subfields, the maximum value indicates "maximum value or above".
  */
-
-// TYPE: Compound
 
 public class Ci021_295_DataAges implements UapBasedChild<Ci021_295_DataAges>, UapBasedParent {
 

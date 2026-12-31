@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_1;
 
@@ -791,6 +791,74 @@ public class tstCi021_260_ACASResolutionAdvisoryReport implements UapBasedParent
     public void mandatoryTest() {
         // TEST 7
         assertTrue(Ci021_260_ACASResolutionAdvisoryReport.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_260_ACASResolutionAdvisoryReport item = new Ci021_260_ACASResolutionAdvisoryReport();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of TYP
+        assertEquals( item.getTYP(), 0 );
+// verify the content of STYP
+        assertEquals( item.getSTYP(), 0 );
+// verify the content of ARA
+        assertEquals( item.getARA(), 0 );
+// verify the content of RAC
+        assertEquals( item.getRAC(), 0 );
+// verify the content of RAT
+        assertEquals( item.getRAT(), 0 );
+// verify the content of MTE
+        assertEquals( item.getMTE(), 0 );
+// verify the content of TTI
+        assertEquals( item.getTTI(), 0 );
+// verify the content of TID
+        assertEquals( item.getTID(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of TYP
+        assertEquals( item.getTYP(), 31);
+// verify the content of STYP
+        assertEquals( item.getSTYP(), 7);
+// verify the content of ARA
+        assertEquals( item.getARA(), 16383);
+// verify the content of RAC
+        assertEquals( item.getRAC(), 15);
+// verify the content of RAT
+        assertEquals( item.getRAT(), 1);
+// verify the content of MTE
+        assertEquals( item.getMTE(), 1);
+// verify the content of TTI
+        assertEquals( item.getTTI(), 3);
+// verify the content of TID
+        assertEquals( item.getTID(), 67108863);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

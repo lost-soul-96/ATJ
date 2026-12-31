@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.CBDSVer1_0;
 
@@ -93,374 +93,374 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for FOM_SOURCE
+        // Test for FomSource
 // test for minimum value
-        item.setFOM_SOURCE(0);
-        assertEquals( item.getFOM_SOURCE(), 0 );
+        item.setFomSource(0);
+        assertEquals( item.getFomSource(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setFOM_SOURCE(15);
-        assertEquals( item.getFOM_SOURCE(), 15 );
+        item.setFomSource(15);
+        assertEquals( item.getFomSource(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for FOM_SOURCE
+// End test for FomSource
 
-// Test for STATUS_WIND
+// Test for StatusWind
 // test for minimum value
-        item.setSTATUS_WIND(0);
-        assertEquals( item.getSTATUS_WIND(), 0 );
+        item.setStatusWind(0);
+        assertEquals( item.getStatusWind(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_WIND(1);
-        assertEquals( item.getSTATUS_WIND(), 1 );
+        item.setStatusWind(1);
+        assertEquals( item.getStatusWind(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_WIND
+// End test for StatusWind
 
-// Test for WIND_SPEED
+// Test for WindSpeed
 // test for minimum value
-        item.setWIND_SPEED(0);
-        assertEquals( item.getWIND_SPEED(), 0 );
+        item.setWindSpeed(0);
+        assertEquals( item.getWindSpeed(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setWIND_SPEED(511);
-        assertEquals( item.getWIND_SPEED(), 511 );
+        item.setWindSpeed(511);
+        assertEquals( item.getWindSpeed(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for WIND_SPEED
+// End test for WindSpeed
 
-// Test for WIND_DIRECTION
+// Test for WindDirection
 // test for minimum value
-        item.setWIND_DIRECTION(0);
-        assertEquals( item.getWIND_DIRECTION(), 0 );
+        item.setWindDirection(0);
+        assertEquals( item.getWindDirection(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setWIND_DIRECTION(511);
-        assertEquals( item.getWIND_DIRECTION(), 511 );
+        item.setWindDirection(511);
+        assertEquals( item.getWindDirection(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for WIND_DIRECTION
+// End test for WindDirection
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for minimum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(0);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
+        item.setStatusStaticAirTemperature(0);
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for minimum value
-        item.setSTATIC_AIR_TEMPERATURE(-512);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), -512 );
+        item.setStaticAirTemperature(-512);
+        assertEquals( item.getStaticAirTemperature(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
 // test for zero value
-        item.setSTATIC_AIR_TEMPERATURE(0);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
+        item.setStaticAirTemperature(0);
+        assertEquals( item.getStaticAirTemperature(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for minimum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(0);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
+        item.setStatusAverageStaticPressure(0);
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for minimum value
-        item.setAVERAGE_STATIC_PRESSURE(0);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
+        item.setAverageStaticPressure(0);
+        assertEquals( item.getAverageStaticPressure(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_TURBULENCE
+// Test for StatusTurbulence
 // test for minimum value
-        item.setSTATUS_TURBULENCE(0);
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        item.setStatusTurbulence(0);
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for minimum value
@@ -468,16 +468,16 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         assertEquals( item.getTURBULENCE(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -485,60 +485,60 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         assertEquals( item.getTURBULENCE(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for TURBULENCE
 
-// Test for STATUS_HUMIDITY
+// Test for StatusHumidity
 // test for minimum value
-        item.setSTATUS_HUMIDITY(0);
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        item.setStatusHumidity(0);
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setSTATUS_HUMIDITY(1);
-        assertEquals( item.getSTATUS_HUMIDITY(), 1 );
+        item.setStatusHumidity(1);
+        assertEquals( item.getStatusHumidity(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for STATUS_HUMIDITY
+// End test for StatusHumidity
 
 // Test for HUMIDITY
 // test for minimum value
@@ -546,34 +546,34 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         assertEquals( item.getHUMIDITY(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setHUMIDITY(63);
         assertEquals( item.getHUMIDITY(), 63 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -585,34 +585,34 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         assertEquals( item.getBDS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
 // test for maximum value
         item.setBDS(255);
         assertEquals( item.getBDS(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getFOM_SOURCE(), 0 );
-        assertEquals( item.getSTATUS_WIND(), 0 );
-        assertEquals( item.getWIND_SPEED(), 0 );
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+        assertEquals( item.getFomSource(), 0 );
+        assertEquals( item.getStatusWind(), 0 );
+        assertEquals( item.getWindSpeed(), 0 );
+        assertEquals( item.getWindDirection(), 0 );
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+        assertEquals( item.getStaticAirTemperature(), 0 );
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+        assertEquals( item.getAverageStaticPressure(), 0 );
+        assertEquals( item.getStatusTurbulence(), 0 );
         assertEquals( item.getTURBULENCE(), 0 );
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+        assertEquals( item.getStatusHumidity(), 0 );
         assertEquals( item.getHUMIDITY(), 0 );
 
         item.clear();
@@ -635,113 +635,113 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for FOM_SOURCE
+        // Test for FomSource
 // test for maximum value
-        item.setFOM_SOURCE(15);
-        assertEquals( item.getFOM_SOURCE(), 15 );
+        item.setFomSource(15);
+        assertEquals( item.getFomSource(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for FOM_SOURCE
+// End test for FomSource
 
-// Test for STATUS_WIND
+// Test for StatusWind
 // test for maximum value
-        item.setSTATUS_WIND(1);
-        assertEquals( item.getSTATUS_WIND(), 1 );
+        item.setStatusWind(1);
+        assertEquals( item.getStatusWind(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_WIND
+// End test for StatusWind
 
-// Test for WIND_SPEED
+// Test for WindSpeed
 // test for maximum value
-        item.setWIND_SPEED(511);
-        assertEquals( item.getWIND_SPEED(), 511 );
+        item.setWindSpeed(511);
+        assertEquals( item.getWindSpeed(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for WIND_SPEED
+// End test for WindSpeed
 
-// Test for WIND_DIRECTION
+// Test for WindDirection
 // test for maximum value
-        item.setWIND_DIRECTION(511);
-        assertEquals( item.getWIND_DIRECTION(), 511 );
+        item.setWindDirection(511);
+        assertEquals( item.getWindDirection(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for WIND_DIRECTION
+// End test for WindDirection
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_TURBULENCE
+// Test for StatusTurbulence
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for maximum value
@@ -755,17 +755,17 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for TURBULENCE
 
-// Test for STATUS_HUMIDITY
+// Test for StatusHumidity
 // test for maximum value
-        item.setSTATUS_HUMIDITY(1);
-        assertEquals( item.getSTATUS_HUMIDITY(), 1 );
+        item.setStatusHumidity(1);
+        assertEquals( item.getStatusHumidity(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for STATUS_HUMIDITY
+// End test for StatusHumidity
 
 // Test for HUMIDITY
 // test for maximum value
@@ -809,104 +809,104 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for FOM_SOURCE
+// Test for FomSource
 // test for maximum value
-        item.setFOM_SOURCE(15);
-        assertEquals( item.getFOM_SOURCE(), 15 );
+        item.setFomSource(15);
+        assertEquals( item.getFomSource(), 15 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "f0 00 00 00 00 00 00 00" );
         item.clear();
-// End test for FOM_SOURCE
+// End test for FomSource
 
-// Test for STATUS_WIND
+// Test for StatusWind
 // test for maximum value
-        item.setSTATUS_WIND(1);
-        assertEquals( item.getSTATUS_WIND(), 1 );
+        item.setStatusWind(1);
+        assertEquals( item.getStatusWind(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "08 00 00 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_WIND
+// End test for StatusWind
 
-// Test for WIND_SPEED
+// Test for WindSpeed
 // test for maximum value
-        item.setWIND_SPEED(511);
-        assertEquals( item.getWIND_SPEED(), 511 );
+        item.setWindSpeed(511);
+        assertEquals( item.getWindSpeed(), 511 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "07 fc 00 00 00 00 00 00" );
         item.clear();
-// End test for WIND_SPEED
+// End test for WindSpeed
 
-// Test for WIND_DIRECTION
+// Test for WindDirection
 // test for maximum value
-        item.setWIND_DIRECTION(511);
-        assertEquals( item.getWIND_DIRECTION(), 511 );
+        item.setWindDirection(511);
+        assertEquals( item.getWindDirection(), 511 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 03 fe 00 00 00 00 00" );
         item.clear();
-// End test for WIND_DIRECTION
+// End test for WindDirection
 
-// Test for STATUS_STATIC_AIR_TEMPERATURE
+// Test for StatusStaticAirTemperature
 // test for maximum value
-        item.setSTATUS_STATIC_AIR_TEMPERATURE(1);
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1 );
+        item.setStatusStaticAirTemperature(1);
+        assertEquals( item.getStatusStaticAirTemperature(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 01 00 00 00 00 00" );
         item.clear();
-// End test for STATUS_STATIC_AIR_TEMPERATURE
+// End test for StatusStaticAirTemperature
 
-// Test for STATIC_AIR_TEMPERATURE
+// Test for StaticAirTemperature
 // test for maximum value
-        item.setSTATIC_AIR_TEMPERATURE(511);
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511 );
+        item.setStaticAirTemperature(511);
+        assertEquals( item.getStaticAirTemperature(), 511 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 7f c0 00 00 00" );
         item.clear();
-// End test for STATIC_AIR_TEMPERATURE
+// End test for StaticAirTemperature
 
-// Test for STATUS_AVERAGE_STATIC_PRESSURE
+// Test for StatusAverageStaticPressure
 // test for maximum value
-        item.setSTATUS_AVERAGE_STATIC_PRESSURE(1);
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1 );
+        item.setStatusAverageStaticPressure(1);
+        assertEquals( item.getStatusAverageStaticPressure(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 20 00 00 00" );
         item.clear();
-// End test for STATUS_AVERAGE_STATIC_PRESSURE
+// End test for StatusAverageStaticPressure
 
-// Test for AVERAGE_STATIC_PRESSURE
+// Test for AverageStaticPressure
 // test for maximum value
-        item.setAVERAGE_STATIC_PRESSURE(2047);
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047 );
+        item.setAverageStaticPressure(2047);
+        assertEquals( item.getAverageStaticPressure(), 2047 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 1f fc 00 00" );
         item.clear();
-// End test for AVERAGE_STATIC_PRESSURE
+// End test for AverageStaticPressure
 
-// Test for STATUS_TURBULENCE
+// Test for StatusTurbulence
 // test for maximum value
-        item.setSTATUS_TURBULENCE(1);
-        assertEquals( item.getSTATUS_TURBULENCE(), 1 );
+        item.setStatusTurbulence(1);
+        assertEquals( item.getStatusTurbulence(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 02 00 00" );
         item.clear();
-// End test for STATUS_TURBULENCE
+// End test for StatusTurbulence
 
 // Test for TURBULENCE
 // test for maximum value
@@ -919,16 +919,16 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item.clear();
 // End test for TURBULENCE
 
-// Test for STATUS_HUMIDITY
+// Test for StatusHumidity
 // test for maximum value
-        item.setSTATUS_HUMIDITY(1);
-        assertEquals( item.getSTATUS_HUMIDITY(), 1 );
+        item.setStatusHumidity(1);
+        assertEquals( item.getStatusHumidity(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 40 00" );
         item.clear();
-// End test for STATUS_HUMIDITY
+// End test for StatusHumidity
 
 // Test for HUMIDITY
 // test for maximum value
@@ -991,28 +991,28 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of FOM_SOURCE
-        assertEquals( item.getFOM_SOURCE(), 0 );
-// verify the content of STATUS_WIND
-        assertEquals( item.getSTATUS_WIND(), 0 );
-// verify the content of WIND_SPEED
-        assertEquals( item.getWIND_SPEED(), 0 );
-// verify the content of WIND_DIRECTION
-        assertEquals( item.getWIND_DIRECTION(), 0 );
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 0 );
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 0 );
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 0 );
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 0 );
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item.getSTATUS_TURBULENCE(), 0 );
+// verify the content of FomSource
+        assertEquals( item.getFomSource(), 0 );
+// verify the content of StatusWind
+        assertEquals( item.getStatusWind(), 0 );
+// verify the content of WindSpeed
+        assertEquals( item.getWindSpeed(), 0 );
+// verify the content of WindDirection
+        assertEquals( item.getWindDirection(), 0 );
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 0 );
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 0 );
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 0 );
 // verify the content of TURBULENCE
         assertEquals( item.getTURBULENCE(), 0 );
-// verify the content of STATUS_HUMIDITY
-        assertEquals( item.getSTATUS_HUMIDITY(), 0 );
+// verify the content of StatusHumidity
+        assertEquals( item.getStatusHumidity(), 0 );
 // verify the content of HUMIDITY
         assertEquals( item.getHUMIDITY(), 0 );
 // verify the content of BDS
@@ -1033,28 +1033,28 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of FOM_SOURCE
-        assertEquals( item.getFOM_SOURCE(), 15);
-// verify the content of STATUS_WIND
-        assertEquals( item.getSTATUS_WIND(), 1);
-// verify the content of WIND_SPEED
-        assertEquals( item.getWIND_SPEED(), 511);
-// verify the content of WIND_DIRECTION
-        assertEquals( item.getWIND_DIRECTION(), 511);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item.getSTATIC_AIR_TEMPERATURE(), 511);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item.getAVERAGE_STATIC_PRESSURE(), 2047);
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item.getSTATUS_TURBULENCE(), 1);
+// verify the content of FomSource
+        assertEquals( item.getFomSource(), 15);
+// verify the content of StatusWind
+        assertEquals( item.getStatusWind(), 1);
+// verify the content of WindSpeed
+        assertEquals( item.getWindSpeed(), 511);
+// verify the content of WindDirection
+        assertEquals( item.getWindDirection(), 511);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 511);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 2047);
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item.getTURBULENCE(), 3);
-// verify the content of STATUS_HUMIDITY
-        assertEquals( item.getSTATUS_HUMIDITY(), 1);
+// verify the content of StatusHumidity
+        assertEquals( item.getStatusHumidity(), 1);
 // verify the content of HUMIDITY
         assertEquals( item.getHUMIDITY(), 63);
 // verify the content of BDS
@@ -1086,17 +1086,17 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setFOM_SOURCE(15 );
-        item_src.setSTATUS_WIND(1 );
-        item_src.setWIND_SPEED(510 );
-        item_src.setWIND_DIRECTION(509 );
-        item_src.setSTATUS_STATIC_AIR_TEMPERATURE(1 );
-        item_src.setSTATIC_AIR_TEMPERATURE(508 );
-        item_src.setSTATUS_AVERAGE_STATIC_PRESSURE(1 );
-        item_src.setAVERAGE_STATIC_PRESSURE(2043 );
-        item_src.setSTATUS_TURBULENCE(1 );
+        item_src.setFomSource(15 );
+        item_src.setStatusWind(1 );
+        item_src.setWindSpeed(510 );
+        item_src.setWindDirection(509 );
+        item_src.setStatusStaticAirTemperature(1 );
+        item_src.setStaticAirTemperature(508 );
+        item_src.setStatusAverageStaticPressure(1 );
+        item_src.setAverageStaticPressure(2043 );
+        item_src.setStatusTurbulence(1 );
         item_src.setTURBULENCE(3 );
-        item_src.setSTATUS_HUMIDITY(1 );
+        item_src.setStatusHumidity(1 );
         item_src.setHUMIDITY(58 );
         item_src.setBDS(249 );
 
@@ -1114,28 +1114,28 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of FOM_SOURCE
-        assertEquals( item_dst.getFOM_SOURCE(), 15);
-// verify the content of STATUS_WIND
-        assertEquals( item_dst.getSTATUS_WIND(), 1);
-// verify the content of WIND_SPEED
-        assertEquals( item_dst.getWIND_SPEED(), 510);
-// verify the content of WIND_DIRECTION
-        assertEquals( item_dst.getWIND_DIRECTION(), 509);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATIC_AIR_TEMPERATURE(), 508);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getAVERAGE_STATIC_PRESSURE(), 2043);
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item_dst.getSTATUS_TURBULENCE(), 1);
+        // verify the content of FomSource
+        assertEquals( item_dst.getFomSource(), 15);
+// verify the content of StatusWind
+        assertEquals( item_dst.getStatusWind(), 1);
+// verify the content of WindSpeed
+        assertEquals( item_dst.getWindSpeed(), 510);
+// verify the content of WindDirection
+        assertEquals( item_dst.getWindDirection(), 509);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item_dst.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item_dst.getStaticAirTemperature(), 508);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item_dst.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item_dst.getAverageStaticPressure(), 2043);
+// verify the content of StatusTurbulence
+        assertEquals( item_dst.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item_dst.getTURBULENCE(), 3);
-// verify the content of STATUS_HUMIDITY
-        assertEquals( item_dst.getSTATUS_HUMIDITY(), 1);
+// verify the content of StatusHumidity
+        assertEquals( item_dst.getStatusHumidity(), 1);
 // verify the content of HUMIDITY
         assertEquals( item_dst.getHUMIDITY(), 58);
 // verify the content of BDS
@@ -1179,17 +1179,17 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setFOM_SOURCE(15 );
-        item_src.setSTATUS_WIND(1 );
-        item_src.setWIND_SPEED(500 );
-        item_src.setWIND_DIRECTION(499 );
-        item_src.setSTATUS_STATIC_AIR_TEMPERATURE(1 );
-        item_src.setSTATIC_AIR_TEMPERATURE(498 );
-        item_src.setSTATUS_AVERAGE_STATIC_PRESSURE(1 );
-        item_src.setAVERAGE_STATIC_PRESSURE(2033 );
-        item_src.setSTATUS_TURBULENCE(1 );
+        item_src.setFomSource(15 );
+        item_src.setStatusWind(1 );
+        item_src.setWindSpeed(500 );
+        item_src.setWindDirection(499 );
+        item_src.setStatusStaticAirTemperature(1 );
+        item_src.setStaticAirTemperature(498 );
+        item_src.setStatusAverageStaticPressure(1 );
+        item_src.setAverageStaticPressure(2033 );
+        item_src.setStatusTurbulence(1 );
         item_src.setTURBULENCE(3 );
-        item_src.setSTATUS_HUMIDITY(1 );
+        item_src.setStatusHumidity(1 );
         item_src.setHUMIDITY(48 );
         item_src.setBDS(239 );
 
@@ -1200,28 +1200,28 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
         // Copy
         CBDS_44_MeteorologicalRoutineAirReport item_dst = new CBDS_44_MeteorologicalRoutineAirReport(item_src);
 
-        // verify the content of FOM_SOURCE
-        assertEquals( item_dst.getFOM_SOURCE(), 15);
-// verify the content of STATUS_WIND
-        assertEquals( item_dst.getSTATUS_WIND(), 1);
-// verify the content of WIND_SPEED
-        assertEquals( item_dst.getWIND_SPEED(), 500);
-// verify the content of WIND_DIRECTION
-        assertEquals( item_dst.getWIND_DIRECTION(), 499);
-// verify the content of STATUS_STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATUS_STATIC_AIR_TEMPERATURE(), 1);
-// verify the content of STATIC_AIR_TEMPERATURE
-        assertEquals( item_dst.getSTATIC_AIR_TEMPERATURE(), 498);
-// verify the content of STATUS_AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getSTATUS_AVERAGE_STATIC_PRESSURE(), 1);
-// verify the content of AVERAGE_STATIC_PRESSURE
-        assertEquals( item_dst.getAVERAGE_STATIC_PRESSURE(), 2033);
-// verify the content of STATUS_TURBULENCE
-        assertEquals( item_dst.getSTATUS_TURBULENCE(), 1);
+        // verify the content of FomSource
+        assertEquals( item_dst.getFomSource(), 15);
+// verify the content of StatusWind
+        assertEquals( item_dst.getStatusWind(), 1);
+// verify the content of WindSpeed
+        assertEquals( item_dst.getWindSpeed(), 500);
+// verify the content of WindDirection
+        assertEquals( item_dst.getWindDirection(), 499);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item_dst.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item_dst.getStaticAirTemperature(), 498);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item_dst.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item_dst.getAverageStaticPressure(), 2033);
+// verify the content of StatusTurbulence
+        assertEquals( item_dst.getStatusTurbulence(), 1);
 // verify the content of TURBULENCE
         assertEquals( item_dst.getTURBULENCE(), 3);
-// verify the content of STATUS_HUMIDITY
-        assertEquals( item_dst.getSTATUS_HUMIDITY(), 1);
+// verify the content of StatusHumidity
+        assertEquals( item_dst.getStatusHumidity(), 1);
 // verify the content of HUMIDITY
         assertEquals( item_dst.getHUMIDITY(), 48);
 // verify the content of BDS
@@ -1249,6 +1249,94 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
     public void mandatoryTest() {
         // TEST 7
         assertFalse(CBDS_44_MeteorologicalRoutineAirReport.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final CBDS_44_MeteorologicalRoutineAirReport item = new CBDS_44_MeteorologicalRoutineAirReport();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of FomSource
+        assertEquals( item.getFomSource(), 0 );
+// verify the content of StatusWind
+        assertEquals( item.getStatusWind(), 0 );
+// verify the content of WindSpeed
+        assertEquals( item.getWindSpeed(), 0 );
+// verify the content of WindDirection
+        assertEquals( item.getWindDirection(), 0 );
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 0 );
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 0 );
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 0 );
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 0 );
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 0 );
+// verify the content of TURBULENCE
+        assertEquals( item.getTURBULENCE(), 0 );
+// verify the content of StatusHumidity
+        assertEquals( item.getStatusHumidity(), 0 );
+// verify the content of HUMIDITY
+        assertEquals( item.getHUMIDITY(), 0 );
+// verify the content of BDS
+        assertEquals( item.getBDS(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff 7f ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of FomSource
+        assertEquals( item.getFomSource(), 15);
+// verify the content of StatusWind
+        assertEquals( item.getStatusWind(), 1);
+// verify the content of WindSpeed
+        assertEquals( item.getWindSpeed(), 511);
+// verify the content of WindDirection
+        assertEquals( item.getWindDirection(), 511);
+// verify the content of StatusStaticAirTemperature
+        assertEquals( item.getStatusStaticAirTemperature(), 1);
+// verify the content of StaticAirTemperature
+        assertEquals( item.getStaticAirTemperature(), 511);
+// verify the content of StatusAverageStaticPressure
+        assertEquals( item.getStatusAverageStaticPressure(), 1);
+// verify the content of AverageStaticPressure
+        assertEquals( item.getAverageStaticPressure(), 2047);
+// verify the content of StatusTurbulence
+        assertEquals( item.getStatusTurbulence(), 1);
+// verify the content of TURBULENCE
+        assertEquals( item.getTURBULENCE(), 3);
+// verify the content of StatusHumidity
+        assertEquals( item.getStatusHumidity(), 1);
+// verify the content of HUMIDITY
+        assertEquals( item.getHUMIDITY(), 63);
+// verify the content of BDS
+        assertEquals( item.getBDS(), 255);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

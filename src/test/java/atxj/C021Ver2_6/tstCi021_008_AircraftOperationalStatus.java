@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_6;
 
@@ -102,8 +102,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
         item.setRA(1);
@@ -113,8 +113,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
@@ -129,8 +129,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
         item.setTC(3);
@@ -140,8 +140,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
@@ -156,8 +156,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
         item.setTS(1);
@@ -167,8 +167,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
@@ -183,8 +183,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
         item.setARV(1);
@@ -194,66 +194,66 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
 // End test for ARV
 
-// Test for CDTI_A
+// Test for CdtiA
 // test for minimum value
-        item.setCDTI_A(0);
-        assertEquals( item.getCDTI_A(), 0 );
+        item.setCdtiA(0);
+        assertEquals( item.getCdtiA(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
-        item.setCDTI_A(1);
-        assertEquals( item.getCDTI_A(), 1 );
+        item.setCdtiA(1);
+        assertEquals( item.getCdtiA(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
-// End test for CDTI_A
+// End test for CdtiA
 
-// Test for Not_TCAS
+// Test for NotTcas
 // test for minimum value
-        item.setNot_TCAS(0);
-        assertEquals( item.getNot_TCAS(), 0 );
+        item.setNotTcas(0);
+        assertEquals( item.getNotTcas(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
         assertEquals( item.getSA(), 0 );
 // test for maximum value
-        item.setNot_TCAS(1);
-        assertEquals( item.getNot_TCAS(), 1 );
+        item.setNotTcas(1);
+        assertEquals( item.getNotTcas(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
         assertEquals( item.getSA(), 0 );
 
         item.clear();
-// End test for Not_TCAS
+// End test for NotTcas
 
 // Test for SA
 // test for minimum value
@@ -265,8 +265,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
 // test for maximum value
         item.setSA(1);
         assertEquals( item.getSA(), 1 );
@@ -276,8 +276,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTC(), 0 );
         assertEquals( item.getTS(), 0 );
         assertEquals( item.getARV(), 0 );
-        assertEquals( item.getCDTI_A(), 0 );
-        assertEquals( item.getNot_TCAS(), 0 );
+        assertEquals( item.getCdtiA(), 0 );
+        assertEquals( item.getNotTcas(), 0 );
 
         item.clear();
 // End test for SA
@@ -347,29 +347,29 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for ARV
 
-// Test for CDTI_A
+// Test for CdtiA
 // test for maximum value
-        item.setCDTI_A(1);
-        assertEquals( item.getCDTI_A(), 1 );
+        item.setCdtiA(1);
+        assertEquals( item.getCdtiA(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for CDTI_A
+// End test for CdtiA
 
-// Test for Not_TCAS
+// Test for NotTcas
 // test for maximum value
-        item.setNot_TCAS(1);
-        assertEquals( item.getNot_TCAS(), 1 );
+        item.setNotTcas(1);
+        assertEquals( item.getNotTcas(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for Not_TCAS
+// End test for NotTcas
 
 // Test for SA
 // test for maximum value
@@ -445,27 +445,27 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         item.clear();
 // End test for ARV
 
-// Test for CDTI_A
+// Test for CdtiA
 // test for maximum value
-        item.setCDTI_A(1);
-        assertEquals( item.getCDTI_A(), 1 );
+        item.setCdtiA(1);
+        assertEquals( item.getCdtiA(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "04" );
         item.clear();
-// End test for CDTI_A
+// End test for CdtiA
 
-// Test for Not_TCAS
+// Test for NotTcas
 // test for maximum value
-        item.setNot_TCAS(1);
-        assertEquals( item.getNot_TCAS(), 1 );
+        item.setNotTcas(1);
+        assertEquals( item.getNotTcas(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "02" );
         item.clear();
-// End test for Not_TCAS
+// End test for NotTcas
 
 // Test for SA
 // test for maximum value
@@ -525,10 +525,10 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTS(), 0 );
 // verify the content of ARV
         assertEquals( item.getARV(), 0 );
-// verify the content of CDTI_A
-        assertEquals( item.getCDTI_A(), 0 );
-// verify the content of Not_TCAS
-        assertEquals( item.getNot_TCAS(), 0 );
+// verify the content of CdtiA
+        assertEquals( item.getCdtiA(), 0 );
+// verify the content of NotTcas
+        assertEquals( item.getNotTcas(), 0 );
 // verify the content of SA
         assertEquals( item.getSA(), 0 );
 // verify that UAP has been set
@@ -555,10 +555,10 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item.getTS(), 1);
 // verify the content of ARV
         assertEquals( item.getARV(), 1);
-// verify the content of CDTI_A
-        assertEquals( item.getCDTI_A(), 1);
-// verify the content of Not_TCAS
-        assertEquals( item.getNot_TCAS(), 1);
+// verify the content of CdtiA
+        assertEquals( item.getCdtiA(), 1);
+// verify the content of NotTcas
+        assertEquals( item.getNotTcas(), 1);
 // verify the content of SA
         assertEquals( item.getSA(), 1);
 // verify that UAP has been set
@@ -592,8 +592,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         item_src.setTC(3 );
         item_src.setTS(1 );
         item_src.setARV(1 );
-        item_src.setCDTI_A(1 );
-        item_src.setNot_TCAS(1 );
+        item_src.setCdtiA(1 );
+        item_src.setNotTcas(1 );
         item_src.setSA(1 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -618,10 +618,10 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item_dst.getTS(), 1);
 // verify the content of ARV
         assertEquals( item_dst.getARV(), 1);
-// verify the content of CDTI_A
-        assertEquals( item_dst.getCDTI_A(), 1);
-// verify the content of Not_TCAS
-        assertEquals( item_dst.getNot_TCAS(), 1);
+// verify the content of CdtiA
+        assertEquals( item_dst.getCdtiA(), 1);
+// verify the content of NotTcas
+        assertEquals( item_dst.getNotTcas(), 1);
 // verify the content of SA
         assertEquals( item_dst.getSA(), 1);
 
@@ -667,8 +667,8 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         item_src.setTC(3 );
         item_src.setTS(1 );
         item_src.setARV(1 );
-        item_src.setCDTI_A(1 );
-        item_src.setNot_TCAS(1 );
+        item_src.setCdtiA(1 );
+        item_src.setNotTcas(1 );
         item_src.setSA(1 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -686,10 +686,10 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
         assertEquals( item_dst.getTS(), 1);
 // verify the content of ARV
         assertEquals( item_dst.getARV(), 1);
-// verify the content of CDTI_A
-        assertEquals( item_dst.getCDTI_A(), 1);
-// verify the content of Not_TCAS
-        assertEquals( item_dst.getNot_TCAS(), 1);
+// verify the content of CdtiA
+        assertEquals( item_dst.getCdtiA(), 1);
+// verify the content of NotTcas
+        assertEquals( item_dst.getNotTcas(), 1);
 // verify the content of SA
         assertEquals( item_dst.getSA(), 1);
 
@@ -715,6 +715,70 @@ public class tstCi021_008_AircraftOperationalStatus implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_008_AircraftOperationalStatus.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_008_AircraftOperationalStatus item = new Ci021_008_AircraftOperationalStatus();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of RA
+        assertEquals( item.getRA(), 0 );
+// verify the content of TC
+        assertEquals( item.getTC(), 0 );
+// verify the content of TS
+        assertEquals( item.getTS(), 0 );
+// verify the content of ARV
+        assertEquals( item.getARV(), 0 );
+// verify the content of CdtiA
+        assertEquals( item.getCdtiA(), 0 );
+// verify the content of NotTcas
+        assertEquals( item.getNotTcas(), 0 );
+// verify the content of SA
+        assertEquals( item.getSA(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of RA
+        assertEquals( item.getRA(), 1);
+// verify the content of TC
+        assertEquals( item.getTC(), 3);
+// verify the content of TS
+        assertEquals( item.getTS(), 1);
+// verify the content of ARV
+        assertEquals( item.getARV(), 1);
+// verify the content of CdtiA
+        assertEquals( item.getCdtiA(), 1);
+// verify the content of NotTcas
+        assertEquals( item.getNotTcas(), 1);
+// verify the content of SA
+        assertEquals( item.getSA(), 1);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

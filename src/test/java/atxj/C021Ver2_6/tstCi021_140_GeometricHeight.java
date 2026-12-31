@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_6;
 
@@ -93,26 +93,26 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for geometric_height
+        // Test for GeometricHeight
 // test for minimum value
-        item.setgeometric_height(-32768);
-        assertEquals( item.getgeometric_height(), -32768 );
+        item.setGeometricHeight(-32768);
+        assertEquals( item.getGeometricHeight(), -32768 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 // test for maximum value
-        item.setgeometric_height(32767);
-        assertEquals( item.getgeometric_height(), 32767 );
+        item.setGeometricHeight(32767);
+        assertEquals( item.getGeometricHeight(), 32767 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
 // test for zero value
-        item.setgeometric_height(0);
-        assertEquals( item.getgeometric_height(), 0 );
+        item.setGeometricHeight(0);
+        assertEquals( item.getGeometricHeight(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
         item.clear();
-// End test for geometric_height
+// End test for GeometricHeight
 
     }
 
@@ -131,17 +131,17 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for geometric_height
+        // Test for GeometricHeight
 // test for maximum value
-        item.setgeometric_height(32767);
-        assertEquals( item.getgeometric_height(), 32767 );
+        item.setGeometricHeight(32767);
+        assertEquals( item.getGeometricHeight(), 32767 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for geometric_height
+// End test for GeometricHeight
 
     }
 
@@ -161,22 +161,22 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for geometric_height
+// Test for GeometricHeight
 // test for maximum value
-        item.setgeometric_height(32767);
-        assertEquals( item.getgeometric_height(), 32767 );
+        item.setGeometricHeight(32767);
+        assertEquals( item.getGeometricHeight(), 32767 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "7f ff" );
         item.clear();
-// End test for geometric_height
+// End test for GeometricHeight
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setgeometric_height(32767);
-        assertEquals( item.getgeometric_height(), 32767 );
+        item.setGeometricHeight(32767);
+        assertEquals( item.getGeometricHeight(), 32767 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -211,8 +211,8 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of geometric_height
-        assertEquals( item.getgeometric_height(), 0 );
+// verify the content of GeometricHeight
+        assertEquals( item.getGeometricHeight(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -229,8 +229,8 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of geometric_height
-        assertEquals( item.getgeometric_height(), 32767);
+// verify the content of GeometricHeight
+        assertEquals( item.getGeometricHeight(), 32767);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -258,7 +258,7 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setgeometric_height(32766 );
+        item_src.setGeometricHeight(32766 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -274,8 +274,8 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of geometric_height
-        assertEquals( item_dst.getgeometric_height(), 32766);
+        // verify the content of GeometricHeight
+        assertEquals( item_dst.getGeometricHeight(), 32766);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -315,7 +315,7 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setgeometric_height(32756 );
+        item_src.setGeometricHeight(32756 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -324,8 +324,8 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
         // Copy
         Ci021_140_GeometricHeight item_dst = new Ci021_140_GeometricHeight(item_src);
 
-        // verify the content of geometric_height
-        assertEquals( item_dst.getgeometric_height(), 32756);
+        // verify the content of GeometricHeight
+        assertEquals( item_dst.getGeometricHeight(), 32756);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();
@@ -349,6 +349,46 @@ public class tstCi021_140_GeometricHeight implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_140_GeometricHeight.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_140_GeometricHeight item = new Ci021_140_GeometricHeight();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of GeometricHeight
+        assertEquals( item.getGeometricHeight(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "7f ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of GeometricHeight
+        assertEquals( item.getGeometricHeight(), 32767);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

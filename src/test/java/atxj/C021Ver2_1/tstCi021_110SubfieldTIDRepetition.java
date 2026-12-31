@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_1;
 
@@ -1186,6 +1186,90 @@ public class tstCi021_110SubfieldTIDRepetition implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_110SubfieldTIDRepetition.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_110SubfieldTIDRepetition item = new Ci021_110SubfieldTIDRepetition();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of TCA
+        assertEquals( item.getTCA(), 0 );
+// verify the content of NC
+        assertEquals( item.getNC(), 0 );
+// verify the content of TcpN
+        assertEquals( item.getTcpN(), 0 );
+// verify the content of Alt
+        assertEquals( item.getAlt(), 0 );
+// verify the content of Lat
+        assertEquals( item.getLat(), 0 );
+// verify the content of Lon
+        assertEquals( item.getLon(), 0 );
+// verify the content of PType
+        assertEquals( item.getPType(), 0 );
+// verify the content of TD
+        assertEquals( item.getTD(), 0 );
+// verify the content of TRA
+        assertEquals( item.getTRA(), 0 );
+// verify the content of TOA
+        assertEquals( item.getTOA(), 0 );
+// verify the content of TOV
+        assertEquals( item.getTOV(), 0 );
+// verify the content of TTR
+        assertEquals( item.getTTR(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff 7f ff 7f ff ff 7f ff ff ff ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of TCA
+        assertEquals( item.getTCA(), 1);
+// verify the content of NC
+        assertEquals( item.getNC(), 1);
+// verify the content of TcpN
+        assertEquals( item.getTcpN(), 63);
+// verify the content of Alt
+        assertEquals( item.getAlt(), 32767);
+// verify the content of Lat
+        assertEquals( item.getLat(), 8388607);
+// verify the content of Lon
+        assertEquals( item.getLon(), 8388607);
+// verify the content of PType
+        assertEquals( item.getPType(), 15);
+// verify the content of TD
+        assertEquals( item.getTD(), 3);
+// verify the content of TRA
+        assertEquals( item.getTRA(), 1);
+// verify the content of TOA
+        assertEquals( item.getTOA(), 1);
+// verify the content of TOV
+        assertEquals( item.getTOV(), 16777215);
+// verify the content of TTR
+        assertEquals( item.getTTR(), 65535);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

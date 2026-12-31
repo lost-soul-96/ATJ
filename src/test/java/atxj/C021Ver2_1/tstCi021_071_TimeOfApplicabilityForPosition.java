@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021Ver2_1;
 
@@ -93,20 +93,20 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for time_applicability_position
+        // Test for TimeApplicabilityPosition
 // test for minimum value
-        item.settime_applicability_position(0);
-        assertEquals( item.gettime_applicability_position(), 0 );
+        item.setTimeApplicabilityPosition(0);
+        assertEquals( item.getTimeApplicabilityPosition(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 // test for maximum value
-        item.settime_applicability_position(16777215);
-        assertEquals( item.gettime_applicability_position(), 16777215 );
+        item.setTimeApplicabilityPosition(16777215);
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
 
         item.clear();
-// End test for time_applicability_position
+// End test for TimeApplicabilityPosition
 
     }
 
@@ -125,17 +125,17 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for time_applicability_position
+        // Test for TimeApplicabilityPosition
 // test for maximum value
-        item.settime_applicability_position(16777215);
-        assertEquals( item.gettime_applicability_position(), 16777215 );
+        item.setTimeApplicabilityPosition(16777215);
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for time_applicability_position
+// End test for TimeApplicabilityPosition
 
     }
 
@@ -155,22 +155,22 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for time_applicability_position
+// Test for TimeApplicabilityPosition
 // test for maximum value
-        item.settime_applicability_position(16777215);
-        assertEquals( item.gettime_applicability_position(), 16777215 );
+        item.setTimeApplicabilityPosition(16777215);
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "ff ff ff" );
         item.clear();
-// End test for time_applicability_position
+// End test for TimeApplicabilityPosition
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.settime_applicability_position(16777215);
-        assertEquals( item.gettime_applicability_position(), 16777215 );
+        item.setTimeApplicabilityPosition(16777215);
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -205,8 +205,8 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of time_applicability_position
-        assertEquals( item.gettime_applicability_position(), 0 );
+// verify the content of TimeApplicabilityPosition
+        assertEquals( item.getTimeApplicabilityPosition(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -223,8 +223,8 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of time_applicability_position
-        assertEquals( item.gettime_applicability_position(), 16777215);
+// verify the content of TimeApplicabilityPosition
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -252,7 +252,7 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.settime_applicability_position(16777214 );
+        item_src.setTimeApplicabilityPosition(16777214 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -268,8 +268,8 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of time_applicability_position
-        assertEquals( item_dst.gettime_applicability_position(), 16777214);
+        // verify the content of TimeApplicabilityPosition
+        assertEquals( item_dst.getTimeApplicabilityPosition(), 16777214);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -309,7 +309,7 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.settime_applicability_position(16777204 );
+        item_src.setTimeApplicabilityPosition(16777204 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -318,8 +318,8 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
         // Copy
         Ci021_071_TimeOfApplicabilityForPosition item_dst = new Ci021_071_TimeOfApplicabilityForPosition(item_src);
 
-        // verify the content of time_applicability_position
-        assertEquals( item_dst.gettime_applicability_position(), 16777204);
+        // verify the content of TimeApplicabilityPosition
+        assertEquals( item_dst.getTimeApplicabilityPosition(), 16777204);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();
@@ -343,6 +343,46 @@ public class tstCi021_071_TimeOfApplicabilityForPosition implements UapBasedPare
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_071_TimeOfApplicabilityForPosition.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_071_TimeOfApplicabilityForPosition item = new Ci021_071_TimeOfApplicabilityForPosition();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of TimeApplicabilityPosition
+        assertEquals( item.getTimeApplicabilityPosition(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of TimeApplicabilityPosition
+        assertEquals( item.getTimeApplicabilityPosition(), 16777215);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

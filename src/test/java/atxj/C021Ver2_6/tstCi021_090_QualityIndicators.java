@@ -1,4 +1,4 @@
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.C021Ver2_6;
 
@@ -101,13 +101,13 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
 
         // cotrollo degli Fx
         // TEST 1
-// Test for NUCr_or_NACv
+// Test for NucrOrNacv
 // test for maximum value
-        item.setNUCr_or_NACv(7);
-        assertEquals( item.getNUCr_or_NACv(), 7 );
+        item.setNucrOrNacv(7);
+        assertEquals( item.getNucrOrNacv(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -124,15 +124,15 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.isFX4Set(), false);
 
         item.clear();
-// End test for NUCr_or_NACv
+// End test for NucrOrNacv
 
-// Test for NUCp_or_NIC
+// Test for NucpOrNic
 // test for maximum value
-        item.setNUCp_or_NIC(15);
-        assertEquals( item.getNUCp_or_NIC(), 15 );
+        item.setNucpOrNic(15);
+        assertEquals( item.getNucpOrNic(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -149,7 +149,7 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.isFX4Set(), false);
 
         item.clear();
-// End test for NUCp_or_NIC
+// End test for NucpOrNic
 
 // Test for NICbaro
 // test for maximum value
@@ -157,8 +157,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getNICbaro(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
         assertEquals( item.getSpare1(), 0 );
@@ -182,8 +182,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getSIL(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getNACp(), 0 );
         assertEquals( item.getSpare1(), 0 );
@@ -207,8 +207,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getNACp(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getSpare1(), 0 );
@@ -232,8 +232,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getSpare1(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -257,8 +257,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getSILS(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -282,8 +282,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getSDA(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -307,8 +307,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getGVA(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -332,8 +332,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getPIC(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -357,8 +357,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertEquals( item.getSpare2(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+        assertEquals( item.getNucrOrNacv(), 0 );
+        assertEquals( item.getNucpOrNic(), 0 );
         assertEquals( item.getNICbaro(), 0 );
         assertEquals( item.getSIL(), 0 );
         assertEquals( item.getNACp(), 0 );
@@ -394,29 +394,29 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 
         // TEST 2
-// Test for NUCr_or_NACv
+// Test for NucrOrNacv
 // test for maximum value
-        item.setNUCr_or_NACv(7);
-        assertEquals( item.getNUCr_or_NACv(), 7 );
+        item.setNucrOrNacv(7);
+        assertEquals( item.getNucrOrNacv(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for NUCr_or_NACv
+// End test for NucrOrNacv
 
-// Test for NUCp_or_NIC
+// Test for NucpOrNic
 // test for maximum value
-        item.setNUCp_or_NIC(15);
-        assertEquals( item.getNUCp_or_NIC(), 15 );
+        item.setNucpOrNic(15);
+        assertEquals( item.getNucpOrNic(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for NUCp_or_NIC
+// End test for NucpOrNic
 
 // Test for NICbaro
 // test for maximum value
@@ -545,27 +545,27 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for NUCr_or_NACv
+// Test for NucrOrNacv
 // test for maximum value
-        item.setNUCr_or_NACv(7);
-        assertEquals( item.getNUCr_or_NACv(), 7 );
+        item.setNucrOrNacv(7);
+        assertEquals( item.getNucrOrNacv(), 7 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "e0" );
         item.clear();
-// End test for NUCr_or_NACv
+// End test for NucrOrNacv
 
-// Test for NUCp_or_NIC
+// Test for NucpOrNic
 // test for maximum value
-        item.setNUCp_or_NIC(15);
-        assertEquals( item.getNUCp_or_NIC(), 15 );
+        item.setNucpOrNic(15);
+        assertEquals( item.getNucpOrNic(), 15 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "1e" );
         item.clear();
-// End test for NUCp_or_NIC
+// End test for NucpOrNic
 
 // Test for NICbaro
 // test for maximum value
@@ -669,8 +669,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setNUCr_or_NACv(7);
-        assertEquals( item.getNUCr_or_NACv(), 7 );
+        item.setNucrOrNacv(7);
+        assertEquals( item.getNucrOrNacv(), 7 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -703,10 +703,10 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of NUCr_or_NACv
-        assertEquals( item.getNUCr_or_NACv(), 0 );
-// verify the content of NUCp_or_NIC
-        assertEquals( item.getNUCp_or_NIC(), 0 );
+// verify the content of NucrOrNacv
+        assertEquals( item.getNucrOrNacv(), 0 );
+// verify the content of NucpOrNic
+        assertEquals( item.getNucpOrNic(), 0 );
 // verify the content of NICbaro
         assertEquals( item.getNICbaro(), 0 );
 // verify the content of SIL
@@ -741,10 +741,10 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of NUCr_or_NACv
-        assertEquals( item.getNUCr_or_NACv(), 7);
-// verify the content of NUCp_or_NIC
-        assertEquals( item.getNUCp_or_NIC(), 15);
+// verify the content of NucrOrNacv
+        assertEquals( item.getNucrOrNacv(), 7);
+// verify the content of NucpOrNic
+        assertEquals( item.getNucpOrNic(), 15);
 // verify the content of NICbaro
         assertEquals( item.getNICbaro(), 1);
 // verify the content of SIL
@@ -790,8 +790,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         item_src.setUAPFRN( this, 17 );
 
         // set the item
-        item_src.setNUCr_or_NACv(7 );
-        item_src.setNUCp_or_NIC(15 );
+        item_src.setNucrOrNacv(7 );
+        item_src.setNucpOrNic(15 );
         item_src.setNICbaro(1 );
         item_src.setSIL(3 );
         item_src.setNACp(15 );
@@ -816,10 +816,10 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of NUCr_or_NACv
-        assertEquals( item_dst.getNUCr_or_NACv(), 7);
-// verify the content of NUCp_or_NIC
-        assertEquals( item_dst.getNUCp_or_NIC(), 15);
+        // verify the content of NucrOrNacv
+        assertEquals( item_dst.getNucrOrNacv(), 7);
+// verify the content of NucpOrNic
+        assertEquals( item_dst.getNucpOrNic(), 15);
 // verify the content of NICbaro
         assertEquals( item_dst.getNICbaro(), 1);
 // verify the content of SIL
@@ -878,8 +878,8 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN( this, 10 );
         // set the item
-        item_src.setNUCr_or_NACv(7 );
-        item_src.setNUCp_or_NIC(15 );
+        item_src.setNucrOrNacv(7 );
+        item_src.setNucpOrNic(15 );
         item_src.setNICbaro(1 );
         item_src.setSIL(3 );
         item_src.setNACp(15 );
@@ -897,10 +897,10 @@ public class tstCi021_090_QualityIndicators implements UapBasedParent {
         // Copy
         Ci021_090_QualityIndicators item_dst = new Ci021_090_QualityIndicators(item_src);
 
-        // verify the content of NUCr_or_NACv
-        assertEquals( item_dst.getNUCr_or_NACv(), 7);
-// verify the content of NUCp_or_NIC
-        assertEquals( item_dst.getNUCp_or_NIC(), 15);
+        // verify the content of NucrOrNacv
+        assertEquals( item_dst.getNucrOrNacv(), 7);
+// verify the content of NucpOrNic
+        assertEquals( item_dst.getNucpOrNic(), 15);
 // verify the content of NICbaro
         assertEquals( item_dst.getNICbaro(), 1);
 // verify the content of SIL

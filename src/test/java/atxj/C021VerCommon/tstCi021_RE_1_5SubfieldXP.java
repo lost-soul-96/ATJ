@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021VerCommon;
 
@@ -715,6 +715,70 @@ public class tstCi021_RE_1_5SubfieldXP implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_RE_1_5SubfieldXP.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_RE_1_5SubfieldXP item = new Ci021_RE_1_5SubfieldXP();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of Spare5
+        assertEquals( item.getSpare5(), 0 );
+// verify the content of XP
+        assertEquals( item.getXP(), 0 );
+// verify the content of X5
+        assertEquals( item.getX5(), 0 );
+// verify the content of XC
+        assertEquals( item.getXC(), 0 );
+// verify the content of X3
+        assertEquals( item.getX3(), 0 );
+// verify the content of X2
+        assertEquals( item.getX2(), 0 );
+// verify the content of X1
+        assertEquals( item.getX1(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of Spare5
+        assertEquals( item.getSpare5(), 3);
+// verify the content of XP
+        assertEquals( item.getXP(), 1);
+// verify the content of X5
+        assertEquals( item.getX5(), 1);
+// verify the content of XC
+        assertEquals( item.getXC(), 1);
+// verify the content of X3
+        assertEquals( item.getX3(), 1);
+// verify the content of X2
+        assertEquals( item.getX2(), 1);
+// verify the content of X1
+        assertEquals( item.getX1(), 1);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

@@ -207,13 +207,13 @@ public class Ci021_071_TimeOfApplicabilityForPosition implements UapBasedChild<C
     /**
      * @brief setter for Time of Applicability for Position
      *
-     * @param time_applicability_position :Time of Applicability for Position
+     * @param TimeApplicabilityPosition :Time of Applicability for Position
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public void settime_applicability_position( int time_applicability_position ) {
-        bit.checkUnsignedBitValue( time_applicability_position, 24 );
-        bit.setUnsigned( m_asterix_data, time_applicability_position, 24, 1 );
+    public void setTimeApplicabilityPosition( int TimeApplicabilityPosition ) {
+        bit.checkUnsignedBitValue( TimeApplicabilityPosition, 24 );
+        bit.setUnsigned( m_asterix_data, TimeApplicabilityPosition, 24, 1 );
 
         setFull();
     }
@@ -223,11 +223,11 @@ public class Ci021_071_TimeOfApplicabilityForPosition implements UapBasedChild<C
     /**
      * @brief getter for Time of Applicability for Position
      *
-     * @return time_applicability_position :Time of Applicability for Position
+     * @return TimeApplicabilityPosition :Time of Applicability for Position
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public int gettime_applicability_position() {
+    public int getTimeApplicabilityPosition() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 

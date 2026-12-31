@@ -207,12 +207,12 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief setter for Roll Angle Status
      *
-     * @param RA_STATUS :Roll Angle Status
+     * @param RaStatus :Roll Angle Status
      *         Legal value in [0..1]
      */
-    public void setRA_STATUS( int RA_STATUS ) {
-        bit.checkUnsignedBitValue( RA_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, RA_STATUS, 64, 64 );
+    public void setRaStatus( int RaStatus ) {
+        bit.checkUnsignedBitValue( RaStatus, 1 );
+        bit.setUnsigned( m_asterix_data, RaStatus, 64, 64 );
 
         setFull();
     }
@@ -238,12 +238,12 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief setter for True Track Angle Status
      *
-     * @param TTA_STATUS :True Track Angle Status
+     * @param TtaStatus :True Track Angle Status
      *         Legal value in [0..1]
      */
-    public void setTTA_STATUS( int TTA_STATUS ) {
-        bit.checkUnsignedBitValue( TTA_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, TTA_STATUS, 53, 53 );
+    public void setTtaStatus( int TtaStatus ) {
+        bit.checkUnsignedBitValue( TtaStatus, 1 );
+        bit.setUnsigned( m_asterix_data, TtaStatus, 53, 53 );
 
         setFull();
     }
@@ -269,12 +269,12 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief setter for Ground Speed Status
      *
-     * @param GS_STATUS :Ground Speed Status
+     * @param GsStatus :Ground Speed Status
      *         Legal value in [0..1]
      */
-    public void setGS_STATUS( int GS_STATUS ) {
-        bit.checkUnsignedBitValue( GS_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, GS_STATUS, 41, 41 );
+    public void setGsStatus( int GsStatus ) {
+        bit.checkUnsignedBitValue( GsStatus, 1 );
+        bit.setUnsigned( m_asterix_data, GsStatus, 41, 41 );
 
         setFull();
     }
@@ -300,12 +300,12 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief setter for Track Angle Rate Status
      *
-     * @param TAR_STATUS :Track Angle Rate Status
+     * @param TarStatus :Track Angle Rate Status
      *         Legal value in [0..1]
      */
-    public void setTAR_STATUS( int TAR_STATUS ) {
-        bit.checkUnsignedBitValue( TAR_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, TAR_STATUS, 30, 30 );
+    public void setTarStatus( int TarStatus ) {
+        bit.checkUnsignedBitValue( TarStatus, 1 );
+        bit.setUnsigned( m_asterix_data, TarStatus, 30, 30 );
 
         setFull();
     }
@@ -331,12 +331,12 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief setter for True Airspeed Status
      *
-     * @param TAS_STATUS :True Airspeed Status
+     * @param TasStatus :True Airspeed Status
      *         Legal value in [0..1]
      */
-    public void setTAS_STATUS( int TAS_STATUS ) {
-        bit.checkUnsignedBitValue( TAS_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, TAS_STATUS, 19, 19 );
+    public void setTasStatus( int TasStatus ) {
+        bit.checkUnsignedBitValue( TasStatus, 1 );
+        bit.setUnsigned( m_asterix_data, TasStatus, 19, 19 );
 
         setFull();
     }
@@ -377,10 +377,10 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief getter for Roll Angle Status
      *
-     * @return RA_STATUS :Roll Angle Status
+     * @return RaStatus :Roll Angle Status
      *         Legal value in [0..1]
      */
-    public int getRA_STATUS() {
+    public int getRaStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 64, 64 );
     }
 
@@ -402,10 +402,10 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief getter for True Track Angle Status
      *
-     * @return TTA_STATUS :True Track Angle Status
+     * @return TtaStatus :True Track Angle Status
      *         Legal value in [0..1]
      */
-    public int getTTA_STATUS() {
+    public int getTtaStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 53, 53 );
     }
 
@@ -427,10 +427,10 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief getter for Ground Speed Status
      *
-     * @return GS_STATUS :Ground Speed Status
+     * @return GsStatus :Ground Speed Status
      *         Legal value in [0..1]
      */
-    public int getGS_STATUS() {
+    public int getGsStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 41, 41 );
     }
 
@@ -452,10 +452,10 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief getter for Track Angle Rate Status
      *
-     * @return TAR_STATUS :Track Angle Rate Status
+     * @return TarStatus :Track Angle Rate Status
      *         Legal value in [0..1]
      */
-    public int getTAR_STATUS() {
+    public int getTarStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 30, 30 );
     }
 
@@ -477,10 +477,10 @@ public class CBDS_50_TrackAndTurnReport implements UapBasedChild<CBDS_50_TrackAn
     /**
      * @brief getter for True Airspeed Status
      *
-     * @return TAS_STATUS :True Airspeed Status
+     * @return TasStatus :True Airspeed Status
      *         Legal value in [0..1]
      */
-    public int getTAS_STATUS() {
+    public int getTasStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 19, 19 );
     }
 

@@ -32,13 +32,13 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         *      Bits 8-8
         * UAT: UAT capability
         *      Bits 7-7
-        * RCE_EP: Reduced Capability Equipment - Populated Bit
+        * RceEp: Reduced Capability Equipment - Populated Bit
         *      Bits 6-6
-        * RCE_VALUE: Reduced Capability Equipment - Value
+        * RceValue: Reduced Capability Equipment - Value
         *      Bits 5-4
-        * RRL_EP: Reply Rate Limiting - Populated Bit
+        * RrlEp: Reply Rate Limiting - Populated Bit
         *      Bits 3-3
-        * RRL_VALUE: Reply Rate Limiting - Populated Bit
+        * RrlValue: Reply Rate Limiting - Populated Bit
         *      Bits 2-2
         * FX1: Extension indicator
         *      Bits 1-1
@@ -46,13 +46,13 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         new variableFixedItem(1),
         /**
          * Data structure Fixed #8
-         * PS3_EP: Priority Status for Version 3 ADS-B - Populated Bit
+         * Ps3Ep: Priority Status for Version 3 ADS-B - Populated Bit
          *      Bits 8-8
-         * PS3_VALUE: Priority Status for Version 3 ADS-B - Value
+         * Ps3Value: Priority Status for Version 3 ADS-B - Value
          *      Bits 7-5
-         * TPW_EP: Transmit Power - Populated Bit
+         * TpwEp: Transmit Power - Populated Bit
          *      Bits 4-4
-         * TWP_VALUE: Reduced Capability Equipment - Value
+         * TwpValue: Reduced Capability Equipment - Value
          *      Bits 3-2
          * FX2: Extension indicator
          *      Bits 1-1
@@ -60,17 +60,17 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         new variableFixedItem(1),
         /**
          * Data structure Fixed #9
-         * TSI_EP: Transponder Side Indication - Populated Bit
+         * TsiEp: Transponder Side Indication - Populated Bit
          *      Bits 8-8
-         * TSI_VALUE: Transponder Side Indication - Value
+         * TsiValue: Transponder Side Indication - Value
          *      Bits 7-6
-         * MUO_EP: Manned/Unmanned Operation - Populated Bit
+         * MuoEp: Manned/Unmanned Operation - Populated Bit
          *      Bits 5-5
-         * MUO_VALUE: Manned/Unmanned Operation - Value
+         * MuoValue: Manned/Unmanned Operation - Value
          *      Bits 4-4
-         * RWC_EP: Remain Well Clear Corrective Alert - Populated Bit
+         * RwcEp: Remain Well Clear Corrective Alert - Populated Bit
          *      Bits 3-3
-         * RWC_VALUE: Remain Well Clear Corrective Alert - Value
+         * RwcValue: Remain Well Clear Corrective Alert - Value
          *      Bits 2-2
          * FX3: Extension indicator
          *      Bits 1-1
@@ -78,13 +78,13 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         new variableFixedItem(1),
         /**
          * Data structure Fixed #10
-         * DAA_EP: Detect and Avoid Capabilities - Populated Bit
+         * DaaEp: Detect and Avoid Capabilities - Populated Bit
          *      Bits 8-8
-         * DAA_VALUE: Detect and Avoid Capabilities - Value
+         * DaaValue: Detect and Avoid Capabilities - Value
          *      Bits 7-6
-         * DF17CA_EP: Transponder Capability - Populated Bit
+         * Df17caEp: Transponder Capability - Populated Bit
          *      Bits 5-5
-         * DF17CA_VALUE: Transponder Capability - Value
+         * Df17caValue: Transponder Capability - Value
          *      Bits 4-2
          * FX4: Extension indicator
          *      Bits 1-1
@@ -92,13 +92,13 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         new variableFixedItem(1),
         /**
          * Data structure Fixed #11
-         * SVH_EP: Sense Vertical & Horizontal - Populated Bit
+         * SvhEp: Sense Vertical & Horizontal - Populated Bit
          *      Bits 8-8
-         * SVH_VALUE: Detect and Avoid Capabilities - Value
+         * SvhValue: Detect and Avoid Capabilities - Value
          *      Bits 7-6
-         * CATC_EP: CAS Type & Capability - Populated Bit
+         * CatcEp: CAS Type & Capability - Populated Bit
          *      Bits 5-5
-         * CATC_VALUE: CAS Type & Capability - Value
+         * CatcValue: CAS Type & Capability - Value
          *      Bits 4-2
          * FX5: Extension indicator
          *      Bits 1-1
@@ -106,9 +106,9 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
         new variableFixedItem(1),
         /**
          * Data structure Fixed #12
-         * TAO_EP: Transponder Antenna Offset - Populated Bit
+         * TaoEp: Transponder Antenna Offset - Populated Bit
          *      Bits 8-8
-         * TAO_VALUE: Transponder Antenna Offset - Value
+         * TaoValue: Transponder Antenna Offset - Value
          *      Bits 7-3
          * Spare1: Spare bits set to zero
          *      Bits 2-2
@@ -361,14 +361,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Reduced Capability Equipment - Populated Bit
      *
-     * @param RCE_EP :Reduced Capability Equipment - Populated Bit
+     * @param RceEp :Reduced Capability Equipment - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setRCE_EP( int RCE_EP ) {
-        bit.checkUnsignedBitValue( RCE_EP, 1 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, RCE_EP, 6, 6 );
+    public void setRceEp( int RceEp ) {
+        bit.checkUnsignedBitValue( RceEp, 1 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, RceEp, 6, 6 );
         setFX( 0 );
     }
 
@@ -377,16 +377,16 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Reduced Capability Equipment - Value
      *
-     * @param RCE_VALUE :Reduced Capability Equipment - Value
+     * @param RceValue :Reduced Capability Equipment - Value
      *     0   Not RCE
      *     1   Traffic Awareness Beacon System
      *     2   Reserved for future use
      *     3   Other RCE
      *         Legal value in [0..3]
      */
-    public void setRCE_VALUE( int RCE_VALUE ) {
-        bit.checkUnsignedBitValue( RCE_VALUE, 2 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, RCE_VALUE, 5, 4 );
+    public void setRceValue( int RceValue ) {
+        bit.checkUnsignedBitValue( RceValue, 2 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, RceValue, 5, 4 );
         setFX( 0 );
     }
 
@@ -395,14 +395,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Reply Rate Limiting - Populated Bit
      *
-     * @param RRL_EP :Reply Rate Limiting - Populated Bit
+     * @param RrlEp :Reply Rate Limiting - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setRRL_EP( int RRL_EP ) {
-        bit.checkUnsignedBitValue( RRL_EP, 1 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, RRL_EP, 3, 3 );
+    public void setRrlEp( int RrlEp ) {
+        bit.checkUnsignedBitValue( RrlEp, 1 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, RrlEp, 3, 3 );
         setFX( 0 );
     }
 
@@ -411,14 +411,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Reply Rate Limiting - Populated Bit
      *
-     * @param RRL_VALUE :Reply Rate Limiting - Populated Bit
+     * @param RrlValue :Reply Rate Limiting - Populated Bit
      *     0   Reply Rate Limiting is not active
      *     1   Reply Rate Limiting is active
      *         Legal value in [0..1]
      */
-    public void setRRL_VALUE( int RRL_VALUE ) {
-        bit.checkUnsignedBitValue( RRL_VALUE, 1 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, RRL_VALUE, 2, 2 );
+    public void setRrlValue( int RrlValue ) {
+        bit.checkUnsignedBitValue( RrlValue, 1 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, RrlValue, 2, 2 );
         setFX( 0 );
     }
 
@@ -427,14 +427,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Priority Status for Version 3 ADS-B - Populated Bit
      *
-     * @param PS3_EP :Priority Status for Version 3 ADS-B - Populated Bit
+     * @param Ps3Ep :Priority Status for Version 3 ADS-B - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setPS3_EP( int PS3_EP ) {
-        bit.checkUnsignedBitValue( PS3_EP, 1 );
-        bit.setUnsigned( m_setter[1].m_asterix_data, PS3_EP, 8, 8 );
+    public void setPs3Ep( int Ps3Ep ) {
+        bit.checkUnsignedBitValue( Ps3Ep, 1 );
+        bit.setUnsigned( m_setter[1].m_asterix_data, Ps3Ep, 8, 8 );
         setFX( 1 );
     }
 
@@ -443,7 +443,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Priority Status for Version 3 ADS-B - Value
      *
-     * @param PS3_VALUE :Priority Status for Version 3 ADS-B - Value
+     * @param Ps3Value :Priority Status for Version 3 ADS-B - Value
      *     0   No emergency/not reported
      *     1   General emergency
      *     2   UAS/RPAS - Lost Link
@@ -454,9 +454,9 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     7   Aircraft in Distress Manual Activation
      *         Legal value in [0..7]
      */
-    public void setPS3_VALUE( int PS3_VALUE ) {
-        bit.checkUnsignedBitValue( PS3_VALUE, 3 );
-        bit.setUnsigned( m_setter[1].m_asterix_data, PS3_VALUE, 7, 5 );
+    public void setPs3Value( int Ps3Value ) {
+        bit.checkUnsignedBitValue( Ps3Value, 3 );
+        bit.setUnsigned( m_setter[1].m_asterix_data, Ps3Value, 7, 5 );
         setFX( 1 );
     }
 
@@ -465,14 +465,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transmit Power - Populated Bit
      *
-     * @param TPW_EP :Transmit Power - Populated Bit
+     * @param TpwEp :Transmit Power - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setTPW_EP( int TPW_EP ) {
-        bit.checkUnsignedBitValue( TPW_EP, 1 );
-        bit.setUnsigned( m_setter[1].m_asterix_data, TPW_EP, 4, 4 );
+    public void setTpwEp( int TpwEp ) {
+        bit.checkUnsignedBitValue( TpwEp, 1 );
+        bit.setUnsigned( m_setter[1].m_asterix_data, TpwEp, 4, 4 );
         setFX( 1 );
     }
 
@@ -481,16 +481,16 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Reduced Capability Equipment - Value
      *
-     * @param TWP_VALUE :Reduced Capability Equipment - Value
+     * @param TwpValue :Reduced Capability Equipment - Value
      *     0   Unavailable, Unknown, or less than 70 W
      *     1   70 W
      *     2   125 W
      *     3   200 W
      *         Legal value in [0..3]
      */
-    public void setTWP_VALUE( int TWP_VALUE ) {
-        bit.checkUnsignedBitValue( TWP_VALUE, 2 );
-        bit.setUnsigned( m_setter[1].m_asterix_data, TWP_VALUE, 3, 2 );
+    public void setTwpValue( int TwpValue ) {
+        bit.checkUnsignedBitValue( TwpValue, 2 );
+        bit.setUnsigned( m_setter[1].m_asterix_data, TwpValue, 3, 2 );
         setFX( 1 );
     }
 
@@ -499,14 +499,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Side Indication - Populated Bit
      *
-     * @param TSI_EP :Transponder Side Indication - Populated Bit
+     * @param TsiEp :Transponder Side Indication - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setTSI_EP( int TSI_EP ) {
-        bit.checkUnsignedBitValue( TSI_EP, 1 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, TSI_EP, 8, 8 );
+    public void setTsiEp( int TsiEp ) {
+        bit.checkUnsignedBitValue( TsiEp, 1 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, TsiEp, 8, 8 );
         setFX( 2 );
     }
 
@@ -515,16 +515,16 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Side Indication - Value
      *
-     * @param TSI_VALUE :Transponder Side Indication - Value
+     * @param TsiValue :Transponder Side Indication - Value
      *     0   Unknown
      *     1   Transponder #1 (left/pilot side or single)
      *     2   Transponder #2 (right/co-pilot side)
      *     3   Transponder #3 (auxiliary or Back-up)
      *         Legal value in [0..3]
      */
-    public void setTSI_VALUE( int TSI_VALUE ) {
-        bit.checkUnsignedBitValue( TSI_VALUE, 2 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, TSI_VALUE, 7, 6 );
+    public void setTsiValue( int TsiValue ) {
+        bit.checkUnsignedBitValue( TsiValue, 2 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, TsiValue, 7, 6 );
         setFX( 2 );
     }
 
@@ -533,14 +533,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Manned/Unmanned Operation - Populated Bit
      *
-     * @param MUO_EP :Manned/Unmanned Operation - Populated Bit
+     * @param MuoEp :Manned/Unmanned Operation - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setMUO_EP( int MUO_EP ) {
-        bit.checkUnsignedBitValue( MUO_EP, 1 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, MUO_EP, 5, 5 );
+    public void setMuoEp( int MuoEp ) {
+        bit.checkUnsignedBitValue( MuoEp, 1 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, MuoEp, 5, 5 );
         setFX( 2 );
     }
 
@@ -549,14 +549,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Manned/Unmanned Operation - Value
      *
-     * @param MUO_VALUE :Manned/Unmanned Operation - Value
+     * @param MuoValue :Manned/Unmanned Operation - Value
      *     0   Manned Operation
      *     1   Unmanned Operation
      *         Legal value in [0..1]
      */
-    public void setMUO_VALUE( int MUO_VALUE ) {
-        bit.checkUnsignedBitValue( MUO_VALUE, 1 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, MUO_VALUE, 4, 4 );
+    public void setMuoValue( int MuoValue ) {
+        bit.checkUnsignedBitValue( MuoValue, 1 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, MuoValue, 4, 4 );
         setFX( 2 );
     }
 
@@ -565,14 +565,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Remain Well Clear Corrective Alert - Populated Bit
      *
-     * @param RWC_EP :Remain Well Clear Corrective Alert - Populated Bit
+     * @param RwcEp :Remain Well Clear Corrective Alert - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setRWC_EP( int RWC_EP ) {
-        bit.checkUnsignedBitValue( RWC_EP, 1 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, RWC_EP, 3, 3 );
+    public void setRwcEp( int RwcEp ) {
+        bit.checkUnsignedBitValue( RwcEp, 1 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, RwcEp, 3, 3 );
         setFX( 2 );
     }
 
@@ -581,14 +581,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Remain Well Clear Corrective Alert - Value
      *
-     * @param RWC_VALUE :Remain Well Clear Corrective Alert - Value
+     * @param RwcValue :Remain Well Clear Corrective Alert - Value
      *     0   RWC Corrective Alert not active
      *     1   RWC Corrective Alert active
      *         Legal value in [0..1]
      */
-    public void setRWC_VALUE( int RWC_VALUE ) {
-        bit.checkUnsignedBitValue( RWC_VALUE, 1 );
-        bit.setUnsigned( m_setter[2].m_asterix_data, RWC_VALUE, 2, 2 );
+    public void setRwcValue( int RwcValue ) {
+        bit.checkUnsignedBitValue( RwcValue, 1 );
+        bit.setUnsigned( m_setter[2].m_asterix_data, RwcValue, 2, 2 );
         setFX( 2 );
     }
 
@@ -597,14 +597,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Detect and Avoid Capabilities - Populated Bit
      *
-     * @param DAA_EP :Detect and Avoid Capabilities - Populated Bit
+     * @param DaaEp :Detect and Avoid Capabilities - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setDAA_EP( int DAA_EP ) {
-        bit.checkUnsignedBitValue( DAA_EP, 1 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, DAA_EP, 8, 8 );
+    public void setDaaEp( int DaaEp ) {
+        bit.checkUnsignedBitValue( DaaEp, 1 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, DaaEp, 8, 8 );
         setFX( 3 );
     }
 
@@ -613,16 +613,16 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Detect and Avoid Capabilities - Value
      *
-     * @param DAA_VALUE :Detect and Avoid Capabilities - Value
+     * @param DaaValue :Detect and Avoid Capabilities - Value
      *     0   No RWC Capability
      *     1   RWC/RA/OCM Capability
      *     2   RWC/OCM Capability
      *     3   Invalid ASTERIX Value
      *         Legal value in [0..3]
      */
-    public void setDAA_VALUE( int DAA_VALUE ) {
-        bit.checkUnsignedBitValue( DAA_VALUE, 2 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, DAA_VALUE, 7, 6 );
+    public void setDaaValue( int DaaValue ) {
+        bit.checkUnsignedBitValue( DaaValue, 2 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, DaaValue, 7, 6 );
         setFX( 3 );
     }
 
@@ -631,14 +631,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Capability - Populated Bit
      *
-     * @param DF17CA_EP :Transponder Capability - Populated Bit
+     * @param Df17caEp :Transponder Capability - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setDF17CA_EP( int DF17CA_EP ) {
-        bit.checkUnsignedBitValue( DF17CA_EP, 1 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, DF17CA_EP, 5, 5 );
+    public void setDf17caEp( int Df17caEp ) {
+        bit.checkUnsignedBitValue( Df17caEp, 1 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, Df17caEp, 5, 5 );
         setFX( 3 );
     }
 
@@ -647,12 +647,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Capability - Value
      *
-     * @param DF17CA_VALUE :Transponder Capability - Value
+     * @param Df17caValue :Transponder Capability - Value
      *         Legal value in [0..7]
      */
-    public void setDF17CA_VALUE( int DF17CA_VALUE ) {
-        bit.checkUnsignedBitValue( DF17CA_VALUE, 3 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, DF17CA_VALUE, 4, 2 );
+    public void setDf17caValue( int Df17caValue ) {
+        bit.checkUnsignedBitValue( Df17caValue, 3 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, Df17caValue, 4, 2 );
         setFX( 3 );
     }
 
@@ -661,14 +661,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Sense Vertical & Horizontal - Populated Bit
      *
-     * @param SVH_EP :Sense Vertical & Horizontal - Populated Bit
+     * @param SvhEp :Sense Vertical & Horizontal - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setSVH_EP( int SVH_EP ) {
-        bit.checkUnsignedBitValue( SVH_EP, 1 );
-        bit.setUnsigned( m_setter[4].m_asterix_data, SVH_EP, 8, 8 );
+    public void setSvhEp( int SvhEp ) {
+        bit.checkUnsignedBitValue( SvhEp, 1 );
+        bit.setUnsigned( m_setter[4].m_asterix_data, SvhEp, 8, 8 );
         setFX( 4 );
     }
 
@@ -677,16 +677,16 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Detect and Avoid Capabilities - Value
      *
-     * @param SVH_VALUE :Detect and Avoid Capabilities - Value
+     * @param SvhValue :Detect and Avoid Capabilities - Value
      *     0   Vertical Only
      *     1   Horizontal Only
      *     2   Blended
      *     3   Vertical Only or Horizontal Only per intruder
      *         Legal value in [0..3]
      */
-    public void setSVH_VALUE( int SVH_VALUE ) {
-        bit.checkUnsignedBitValue( SVH_VALUE, 2 );
-        bit.setUnsigned( m_setter[4].m_asterix_data, SVH_VALUE, 7, 6 );
+    public void setSvhValue( int SvhValue ) {
+        bit.checkUnsignedBitValue( SvhValue, 2 );
+        bit.setUnsigned( m_setter[4].m_asterix_data, SvhValue, 7, 6 );
         setFX( 4 );
     }
 
@@ -695,14 +695,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for CAS Type & Capability - Populated Bit
      *
-     * @param CATC_EP :CAS Type & Capability - Populated Bit
+     * @param CatcEp :CAS Type & Capability - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setCATC_EP( int CATC_EP ) {
-        bit.checkUnsignedBitValue( CATC_EP, 1 );
-        bit.setUnsigned( m_setter[4].m_asterix_data, CATC_EP, 5, 5 );
+    public void setCatcEp( int CatcEp ) {
+        bit.checkUnsignedBitValue( CatcEp, 1 );
+        bit.setUnsigned( m_setter[4].m_asterix_data, CatcEp, 5, 5 );
         setFX( 4 );
     }
 
@@ -711,7 +711,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for CAS Type & Capability - Value
      *
-     * @param CATC_VALUE :CAS Type & Capability - Value
+     * @param CatcValue :CAS Type & Capability - Value
      *     0   Active CAS (TCAS II) or no CAS
      *     1   Active CAS (not TCAS II)
      *     2   Active CAS (not TCAS II) with OCM transmit capability
@@ -722,9 +722,9 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     7   Reserved for future use
      *         Legal value in [0..7]
      */
-    public void setCATC_VALUE( int CATC_VALUE ) {
-        bit.checkUnsignedBitValue( CATC_VALUE, 3 );
-        bit.setUnsigned( m_setter[4].m_asterix_data, CATC_VALUE, 4, 2 );
+    public void setCatcValue( int CatcValue ) {
+        bit.checkUnsignedBitValue( CatcValue, 3 );
+        bit.setUnsigned( m_setter[4].m_asterix_data, CatcValue, 4, 2 );
         setFX( 4 );
     }
 
@@ -733,14 +733,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Antenna Offset - Populated Bit
      *
-     * @param TAO_EP :Transponder Antenna Offset - Populated Bit
+     * @param TaoEp :Transponder Antenna Offset - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setTAO_EP( int TAO_EP ) {
-        bit.checkUnsignedBitValue( TAO_EP, 1 );
-        bit.setUnsigned( m_setter[5].m_asterix_data, TAO_EP, 8, 8 );
+    public void setTaoEp( int TaoEp ) {
+        bit.checkUnsignedBitValue( TaoEp, 1 );
+        bit.setUnsigned( m_setter[5].m_asterix_data, TaoEp, 8, 8 );
         setFX( 5 );
     }
 
@@ -749,7 +749,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief setter for Transponder Antenna Offset - Value
      *
-     * @param TAO_VALUE :Transponder Antenna Offset - Value
+     * @param TaoValue :Transponder Antenna Offset - Value
      *     0   No Data
      *     1   0 = TAO = 1
      *     2   1 < TAO = 2
@@ -759,9 +759,9 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     31   TAO > 58
      *         Legal value in [0..31]
      */
-    public void setTAO_VALUE( int TAO_VALUE ) {
-        bit.checkUnsignedBitValue( TAO_VALUE, 5 );
-        bit.setUnsigned( m_setter[5].m_asterix_data, TAO_VALUE, 7, 3 );
+    public void setTaoValue( int TaoValue ) {
+        bit.checkUnsignedBitValue( TaoValue, 5 );
+        bit.setUnsigned( m_setter[5].m_asterix_data, TaoValue, 7, 3 );
         setFX( 5 );
     }
 
@@ -812,12 +812,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Reduced Capability Equipment - Populated Bit
      *
-     * @return RCE_EP :Reduced Capability Equipment - Populated Bit
+     * @return RceEp :Reduced Capability Equipment - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getRCE_EP() {
+    public int getRceEp() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 6, 6 );
     }
 
@@ -826,14 +826,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Reduced Capability Equipment - Value
      *
-     * @return RCE_VALUE :Reduced Capability Equipment - Value
+     * @return RceValue :Reduced Capability Equipment - Value
      *     0   Not RCE
      *     1   Traffic Awareness Beacon System
      *     2   Reserved for future use
      *     3   Other RCE
      *         Legal value in [0..3]
      */
-    public int getRCE_VALUE() {
+    public int getRceValue() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 5, 4 );
     }
 
@@ -842,12 +842,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Reply Rate Limiting - Populated Bit
      *
-     * @return RRL_EP :Reply Rate Limiting - Populated Bit
+     * @return RrlEp :Reply Rate Limiting - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getRRL_EP() {
+    public int getRrlEp() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 3, 3 );
     }
 
@@ -856,12 +856,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Reply Rate Limiting - Populated Bit
      *
-     * @return RRL_VALUE :Reply Rate Limiting - Populated Bit
+     * @return RrlValue :Reply Rate Limiting - Populated Bit
      *     0   Reply Rate Limiting is not active
      *     1   Reply Rate Limiting is active
      *         Legal value in [0..1]
      */
-    public int getRRL_VALUE() {
+    public int getRrlValue() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 2, 2 );
     }
 
@@ -884,12 +884,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Priority Status for Version 3 ADS-B - Populated Bit
      *
-     * @return PS3_EP :Priority Status for Version 3 ADS-B - Populated Bit
+     * @return Ps3Ep :Priority Status for Version 3 ADS-B - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getPS3_EP() {
+    public int getPs3Ep() {
         return ( int )bit.getUnsigned( m_setter[1].m_asterix_data, 8, 8 );
     }
 
@@ -898,7 +898,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Priority Status for Version 3 ADS-B - Value
      *
-     * @return PS3_VALUE :Priority Status for Version 3 ADS-B - Value
+     * @return Ps3Value :Priority Status for Version 3 ADS-B - Value
      *     0   No emergency/not reported
      *     1   General emergency
      *     2   UAS/RPAS - Lost Link
@@ -909,7 +909,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     7   Aircraft in Distress Manual Activation
      *         Legal value in [0..7]
      */
-    public int getPS3_VALUE() {
+    public int getPs3Value() {
         return ( int )bit.getUnsigned( m_setter[1].m_asterix_data, 7, 5 );
     }
 
@@ -918,12 +918,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transmit Power - Populated Bit
      *
-     * @return TPW_EP :Transmit Power - Populated Bit
+     * @return TpwEp :Transmit Power - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getTPW_EP() {
+    public int getTpwEp() {
         return ( int )bit.getUnsigned( m_setter[1].m_asterix_data, 4, 4 );
     }
 
@@ -932,14 +932,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Reduced Capability Equipment - Value
      *
-     * @return TWP_VALUE :Reduced Capability Equipment - Value
+     * @return TwpValue :Reduced Capability Equipment - Value
      *     0   Unavailable, Unknown, or less than 70 W
      *     1   70 W
      *     2   125 W
      *     3   200 W
      *         Legal value in [0..3]
      */
-    public int getTWP_VALUE() {
+    public int getTwpValue() {
         return ( int )bit.getUnsigned( m_setter[1].m_asterix_data, 3, 2 );
     }
 
@@ -962,12 +962,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Side Indication - Populated Bit
      *
-     * @return TSI_EP :Transponder Side Indication - Populated Bit
+     * @return TsiEp :Transponder Side Indication - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getTSI_EP() {
+    public int getTsiEp() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 8, 8 );
     }
 
@@ -976,14 +976,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Side Indication - Value
      *
-     * @return TSI_VALUE :Transponder Side Indication - Value
+     * @return TsiValue :Transponder Side Indication - Value
      *     0   Unknown
      *     1   Transponder #1 (left/pilot side or single)
      *     2   Transponder #2 (right/co-pilot side)
      *     3   Transponder #3 (auxiliary or Back-up)
      *         Legal value in [0..3]
      */
-    public int getTSI_VALUE() {
+    public int getTsiValue() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 7, 6 );
     }
 
@@ -992,12 +992,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Manned/Unmanned Operation - Populated Bit
      *
-     * @return MUO_EP :Manned/Unmanned Operation - Populated Bit
+     * @return MuoEp :Manned/Unmanned Operation - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getMUO_EP() {
+    public int getMuoEp() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 5, 5 );
     }
 
@@ -1006,12 +1006,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Manned/Unmanned Operation - Value
      *
-     * @return MUO_VALUE :Manned/Unmanned Operation - Value
+     * @return MuoValue :Manned/Unmanned Operation - Value
      *     0   Manned Operation
      *     1   Unmanned Operation
      *         Legal value in [0..1]
      */
-    public int getMUO_VALUE() {
+    public int getMuoValue() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 4, 4 );
     }
 
@@ -1020,12 +1020,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Remain Well Clear Corrective Alert - Populated Bit
      *
-     * @return RWC_EP :Remain Well Clear Corrective Alert - Populated Bit
+     * @return RwcEp :Remain Well Clear Corrective Alert - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getRWC_EP() {
+    public int getRwcEp() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 3, 3 );
     }
 
@@ -1034,12 +1034,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Remain Well Clear Corrective Alert - Value
      *
-     * @return RWC_VALUE :Remain Well Clear Corrective Alert - Value
+     * @return RwcValue :Remain Well Clear Corrective Alert - Value
      *     0   RWC Corrective Alert not active
      *     1   RWC Corrective Alert active
      *         Legal value in [0..1]
      */
-    public int getRWC_VALUE() {
+    public int getRwcValue() {
         return ( int )bit.getUnsigned( m_setter[2].m_asterix_data, 2, 2 );
     }
 
@@ -1062,12 +1062,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Detect and Avoid Capabilities - Populated Bit
      *
-     * @return DAA_EP :Detect and Avoid Capabilities - Populated Bit
+     * @return DaaEp :Detect and Avoid Capabilities - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getDAA_EP() {
+    public int getDaaEp() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 8, 8 );
     }
 
@@ -1076,14 +1076,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Detect and Avoid Capabilities - Value
      *
-     * @return DAA_VALUE :Detect and Avoid Capabilities - Value
+     * @return DaaValue :Detect and Avoid Capabilities - Value
      *     0   No RWC Capability
      *     1   RWC/RA/OCM Capability
      *     2   RWC/OCM Capability
      *     3   Invalid ASTERIX Value
      *         Legal value in [0..3]
      */
-    public int getDAA_VALUE() {
+    public int getDaaValue() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 7, 6 );
     }
 
@@ -1092,12 +1092,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Capability - Populated Bit
      *
-     * @return DF17CA_EP :Transponder Capability - Populated Bit
+     * @return Df17caEp :Transponder Capability - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getDF17CA_EP() {
+    public int getDf17caEp() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 5, 5 );
     }
 
@@ -1106,10 +1106,10 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Capability - Value
      *
-     * @return DF17CA_VALUE :Transponder Capability - Value
+     * @return Df17caValue :Transponder Capability - Value
      *         Legal value in [0..7]
      */
-    public int getDF17CA_VALUE() {
+    public int getDf17caValue() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 4, 2 );
     }
 
@@ -1132,12 +1132,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Sense Vertical & Horizontal - Populated Bit
      *
-     * @return SVH_EP :Sense Vertical & Horizontal - Populated Bit
+     * @return SvhEp :Sense Vertical & Horizontal - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getSVH_EP() {
+    public int getSvhEp() {
         return ( int )bit.getUnsigned( m_setter[4].m_asterix_data, 8, 8 );
     }
 
@@ -1146,14 +1146,14 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Detect and Avoid Capabilities - Value
      *
-     * @return SVH_VALUE :Detect and Avoid Capabilities - Value
+     * @return SvhValue :Detect and Avoid Capabilities - Value
      *     0   Vertical Only
      *     1   Horizontal Only
      *     2   Blended
      *     3   Vertical Only or Horizontal Only per intruder
      *         Legal value in [0..3]
      */
-    public int getSVH_VALUE() {
+    public int getSvhValue() {
         return ( int )bit.getUnsigned( m_setter[4].m_asterix_data, 7, 6 );
     }
 
@@ -1162,12 +1162,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for CAS Type & Capability - Populated Bit
      *
-     * @return CATC_EP :CAS Type & Capability - Populated Bit
+     * @return CatcEp :CAS Type & Capability - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getCATC_EP() {
+    public int getCatcEp() {
         return ( int )bit.getUnsigned( m_setter[4].m_asterix_data, 5, 5 );
     }
 
@@ -1176,7 +1176,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for CAS Type & Capability - Value
      *
-     * @return CATC_VALUE :CAS Type & Capability - Value
+     * @return CatcValue :CAS Type & Capability - Value
      *     0   Active CAS (TCAS II) or no CAS
      *     1   Active CAS (not TCAS II)
      *     2   Active CAS (not TCAS II) with OCM transmit capability
@@ -1187,7 +1187,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     7   Reserved for future use
      *         Legal value in [0..7]
      */
-    public int getCATC_VALUE() {
+    public int getCatcValue() {
         return ( int )bit.getUnsigned( m_setter[4].m_asterix_data, 4, 2 );
     }
 
@@ -1210,12 +1210,12 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Antenna Offset - Populated Bit
      *
-     * @return TAO_EP :Transponder Antenna Offset - Populated Bit
+     * @return TaoEp :Transponder Antenna Offset - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getTAO_EP() {
+    public int getTaoEp() {
         return ( int )bit.getUnsigned( m_setter[5].m_asterix_data, 8, 8 );
     }
 
@@ -1224,7 +1224,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
     /**
      * @brief getter for Transponder Antenna Offset - Value
      *
-     * @return TAO_VALUE :Transponder Antenna Offset - Value
+     * @return TaoValue :Transponder Antenna Offset - Value
      *     0   No Data
      *     1   0 = TAO = 1
      *     2   1 < TAO = 2
@@ -1234,7 +1234,7 @@ public class Ci021_RE_1_5SubfieldSTA implements UapBasedChild<Ci021_RE_1_5Subfie
      *     31   TAO > 58
      *         Legal value in [0..31]
      */
-    public int getTAO_VALUE() {
+    public int getTaoValue() {
         return ( int )bit.getUnsigned( m_setter[5].m_asterix_data, 7, 3 );
     }
 

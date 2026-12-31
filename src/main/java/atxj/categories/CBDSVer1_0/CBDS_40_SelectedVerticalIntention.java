@@ -207,12 +207,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for MCP Altitude Status
      *
-     * @param MCP_ALT_STATUS :MCP Altitude Status
+     * @param McpAltStatus :MCP Altitude Status
      *         Legal value in [0..1]
      */
-    public void setMCP_ALT_STATUS( int MCP_ALT_STATUS ) {
-        bit.checkUnsignedBitValue( MCP_ALT_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, MCP_ALT_STATUS, 64, 64 );
+    public void setMcpAltStatus( int McpAltStatus ) {
+        bit.checkUnsignedBitValue( McpAltStatus, 1 );
+        bit.setUnsigned( m_asterix_data, McpAltStatus, 64, 64 );
 
         setFull();
     }
@@ -222,13 +222,13 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for MCP/FCU Selected Altitude
      *
-     * @param MCP_ALT :MCP/FCU Selected Altitude
+     * @param McpAlt :MCP/FCU Selected Altitude
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public void setMCP_ALT( int MCP_ALT ) {
-        bit.checkUnsignedBitValue( MCP_ALT, 12 );
-        bit.setUnsigned( m_asterix_data, MCP_ALT, 63, 52 );
+    public void setMcpAlt( int McpAlt ) {
+        bit.checkUnsignedBitValue( McpAlt, 12 );
+        bit.setUnsigned( m_asterix_data, McpAlt, 63, 52 );
 
         setFull();
     }
@@ -238,12 +238,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for FMS Altitude Status
      *
-     * @param FMS_ALT_STATUS :FMS Altitude Status
+     * @param FmsAltStatus :FMS Altitude Status
      *         Legal value in [0..1]
      */
-    public void setFMS_ALT_STATUS( int FMS_ALT_STATUS ) {
-        bit.checkUnsignedBitValue( FMS_ALT_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, FMS_ALT_STATUS, 51, 51 );
+    public void setFmsAltStatus( int FmsAltStatus ) {
+        bit.checkUnsignedBitValue( FmsAltStatus, 1 );
+        bit.setUnsigned( m_asterix_data, FmsAltStatus, 51, 51 );
 
         setFull();
     }
@@ -253,13 +253,13 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for FMS Selected Altitude
      *
-     * @param FMS_ALT :FMS Selected Altitude
+     * @param FmsAlt :FMS Selected Altitude
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public void setFMS_ALT( int FMS_ALT ) {
-        bit.checkUnsignedBitValue( FMS_ALT, 12 );
-        bit.setUnsigned( m_asterix_data, FMS_ALT, 50, 39 );
+    public void setFmsAlt( int FmsAlt ) {
+        bit.checkUnsignedBitValue( FmsAlt, 12 );
+        bit.setUnsigned( m_asterix_data, FmsAlt, 50, 39 );
 
         setFull();
     }
@@ -269,12 +269,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for Barometric Pressure Status
      *
-     * @param BP_STATUS :Barometric Pressure Status
+     * @param BpStatus :Barometric Pressure Status
      *         Legal value in [0..1]
      */
-    public void setBP_STATUS( int BP_STATUS ) {
-        bit.checkUnsignedBitValue( BP_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, BP_STATUS, 38, 38 );
+    public void setBpStatus( int BpStatus ) {
+        bit.checkUnsignedBitValue( BpStatus, 1 );
+        bit.setUnsigned( m_asterix_data, BpStatus, 38, 38 );
 
         setFull();
     }
@@ -315,12 +315,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for Status of MCP/FCU Mode Bits
      *
-     * @param MODE_STATUS :Status of MCP/FCU Mode Bits
+     * @param ModeStatus :Status of MCP/FCU Mode Bits
      *         Legal value in [0..1]
      */
-    public void setMODE_STATUS( int MODE_STATUS ) {
-        bit.checkUnsignedBitValue( MODE_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, MODE_STATUS, 17, 17 );
+    public void setModeStatus( int ModeStatus ) {
+        bit.checkUnsignedBitValue( ModeStatus, 1 );
+        bit.setUnsigned( m_asterix_data, ModeStatus, 17, 17 );
 
         setFull();
     }
@@ -347,14 +347,14 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for ALT HOLD Mode
      *
-     * @param ALT_HOLD :ALT HOLD Mode
+     * @param AltHold :ALT HOLD Mode
      *     0   Not active
      *     1   Active
      *         Legal value in [0..1]
      */
-    public void setALT_HOLD( int ALT_HOLD ) {
-        bit.checkUnsignedBitValue( ALT_HOLD, 1 );
-        bit.setUnsigned( m_asterix_data, ALT_HOLD, 15, 15 );
+    public void setAltHold( int AltHold ) {
+        bit.checkUnsignedBitValue( AltHold, 1 );
+        bit.setUnsigned( m_asterix_data, AltHold, 15, 15 );
 
         setFull();
     }
@@ -396,14 +396,14 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for Status of Target ALT source bits
      *
-     * @param TARGET_ALT_STATUS :Status of Target ALT source bits
+     * @param TargetAltStatus :Status of Target ALT source bits
      *     0   No source information provided
      *     1   Source information deliberately provided
      *         Legal value in [0..1]
      */
-    public void setTARGET_ALT_STATUS( int TARGET_ALT_STATUS ) {
-        bit.checkUnsignedBitValue( TARGET_ALT_STATUS, 1 );
-        bit.setUnsigned( m_asterix_data, TARGET_ALT_STATUS, 11, 11 );
+    public void setTargetAltStatus( int TargetAltStatus ) {
+        bit.checkUnsignedBitValue( TargetAltStatus, 1 );
+        bit.setUnsigned( m_asterix_data, TargetAltStatus, 11, 11 );
 
         setFull();
     }
@@ -413,16 +413,16 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief setter for Target ALT source
      *
-     * @param TARGET_ALT_SOURCE :Target ALT source
+     * @param TargetAltSource :Target ALT source
      *     0   Unknown
      *     1   Aircraft Altitude
      *     2   FCU/MCP selected altitude
      *     3   FMS selected altitude
      *         Legal value in [0..3]
      */
-    public void setTARGET_ALT_SOURCE( int TARGET_ALT_SOURCE ) {
-        bit.checkUnsignedBitValue( TARGET_ALT_SOURCE, 2 );
-        bit.setUnsigned( m_asterix_data, TARGET_ALT_SOURCE, 10, 9 );
+    public void setTargetAltSource( int TargetAltSource ) {
+        bit.checkUnsignedBitValue( TargetAltSource, 2 );
+        bit.setUnsigned( m_asterix_data, TargetAltSource, 10, 9 );
 
         setFull();
     }
@@ -447,10 +447,10 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for MCP Altitude Status
      *
-     * @return MCP_ALT_STATUS :MCP Altitude Status
+     * @return McpAltStatus :MCP Altitude Status
      *         Legal value in [0..1]
      */
-    public int getMCP_ALT_STATUS() {
+    public int getMcpAltStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 64, 64 );
     }
 
@@ -459,11 +459,11 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for MCP/FCU Selected Altitude
      *
-     * @return MCP_ALT :MCP/FCU Selected Altitude
+     * @return McpAlt :MCP/FCU Selected Altitude
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public int getMCP_ALT() {
+    public int getMcpAlt() {
         return ( int )bit.getUnsigned( m_asterix_data, 63, 52 );
     }
 
@@ -472,10 +472,10 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for FMS Altitude Status
      *
-     * @return FMS_ALT_STATUS :FMS Altitude Status
+     * @return FmsAltStatus :FMS Altitude Status
      *         Legal value in [0..1]
      */
-    public int getFMS_ALT_STATUS() {
+    public int getFmsAltStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 51, 51 );
     }
 
@@ -484,11 +484,11 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for FMS Selected Altitude
      *
-     * @return FMS_ALT :FMS Selected Altitude
+     * @return FmsAlt :FMS Selected Altitude
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public int getFMS_ALT() {
+    public int getFmsAlt() {
         return ( int )bit.getUnsigned( m_asterix_data, 50, 39 );
     }
 
@@ -497,10 +497,10 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for Barometric Pressure Status
      *
-     * @return BP_STATUS :Barometric Pressure Status
+     * @return BpStatus :Barometric Pressure Status
      *         Legal value in [0..1]
      */
-    public int getBP_STATUS() {
+    public int getBpStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 38, 38 );
     }
 
@@ -534,10 +534,10 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for Status of MCP/FCU Mode Bits
      *
-     * @return MODE_STATUS :Status of MCP/FCU Mode Bits
+     * @return ModeStatus :Status of MCP/FCU Mode Bits
      *         Legal value in [0..1]
      */
-    public int getMODE_STATUS() {
+    public int getModeStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 17, 17 );
     }
 
@@ -560,12 +560,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for ALT HOLD Mode
      *
-     * @return ALT_HOLD :ALT HOLD Mode
+     * @return AltHold :ALT HOLD Mode
      *     0   Not active
      *     1   Active
      *         Legal value in [0..1]
      */
-    public int getALT_HOLD() {
+    public int getAltHold() {
         return ( int )bit.getUnsigned( m_asterix_data, 15, 15 );
     }
 
@@ -600,12 +600,12 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for Status of Target ALT source bits
      *
-     * @return TARGET_ALT_STATUS :Status of Target ALT source bits
+     * @return TargetAltStatus :Status of Target ALT source bits
      *     0   No source information provided
      *     1   Source information deliberately provided
      *         Legal value in [0..1]
      */
-    public int getTARGET_ALT_STATUS() {
+    public int getTargetAltStatus() {
         return ( int )bit.getUnsigned( m_asterix_data, 11, 11 );
     }
 
@@ -614,14 +614,14 @@ public class CBDS_40_SelectedVerticalIntention implements UapBasedChild<CBDS_40_
     /**
      * @brief getter for Target ALT source
      *
-     * @return TARGET_ALT_SOURCE :Target ALT source
+     * @return TargetAltSource :Target ALT source
      *     0   Unknown
      *     1   Aircraft Altitude
      *     2   FCU/MCP selected altitude
      *     3   FMS selected altitude
      *         Legal value in [0..3]
      */
-    public int getTARGET_ALT_SOURCE() {
+    public int getTargetAltSource() {
         return ( int )bit.getUnsigned( m_asterix_data, 10, 9 );
     }
 

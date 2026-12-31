@@ -33,9 +33,9 @@ public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBased
         *      Bits 8-7
         * POA: Position Offset Applied
         *      Bits 6-6
-        * CDTI_S: Cockpit Display of Traffic Information Surface
+        * CdtiS: Cockpit Display of Traffic Information Surface
         *      Bits 5-5
-        * B2_low: Class B2 Transmit Power Less Than 70 Watts
+        * B2Low: Class B2 Transmit Power Less Than 70 Watts
         *      Bits 4-4
         * RAS: Receiving ATC Services
         *      Bits 3-3
@@ -298,14 +298,14 @@ public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBased
     /**
      * @brief setter for Cockpit Display of Traffic Information Surface
      *
-     * @param CDTI_S :Cockpit Display of Traffic Information Surface
+     * @param CdtiS :Cockpit Display of Traffic Information Surface
      *     0   CDTI not operational
      *     1   CDTI operational
      *         Legal value in [0..1]
      */
-    public void setCDTI_S( int CDTI_S ) {
-        bit.checkUnsignedBitValue( CDTI_S, 1 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, CDTI_S, 5, 5 );
+    public void setCdtiS( int CdtiS ) {
+        bit.checkUnsignedBitValue( CdtiS, 1 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, CdtiS, 5, 5 );
         setFX( 0 );
     }
 
@@ -314,14 +314,14 @@ public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBased
     /**
      * @brief setter for Class B2 Transmit Power Less Than 70 Watts
      *
-     * @param B2_low :Class B2 Transmit Power Less Than 70 Watts
+     * @param B2Low :Class B2 Transmit Power Less Than 70 Watts
      *     0   >= 70 Watts
      *     1   < 70 Watts
      *         Legal value in [0..1]
      */
-    public void setB2_low( int B2_low ) {
-        bit.checkUnsignedBitValue( B2_low, 1 );
-        bit.setUnsigned( m_setter[0].m_asterix_data, B2_low, 4, 4 );
+    public void setB2Low( int B2Low ) {
+        bit.checkUnsignedBitValue( B2Low, 1 );
+        bit.setUnsigned( m_setter[0].m_asterix_data, B2Low, 4, 4 );
         setFX( 0 );
     }
 
@@ -416,12 +416,12 @@ public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBased
     /**
      * @brief getter for Cockpit Display of Traffic Information Surface
      *
-     * @return CDTI_S :Cockpit Display of Traffic Information Surface
+     * @return CdtiS :Cockpit Display of Traffic Information Surface
      *     0   CDTI not operational
      *     1   CDTI operational
      *         Legal value in [0..1]
      */
-    public int getCDTI_S() {
+    public int getCdtiS() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 5, 5 );
     }
 
@@ -430,12 +430,12 @@ public class Ci021_271_SurfaceCapabilitiesAndCharacteristics implements UapBased
     /**
      * @brief getter for Class B2 Transmit Power Less Than 70 Watts
      *
-     * @return B2_low :Class B2 Transmit Power Less Than 70 Watts
+     * @return B2Low :Class B2 Transmit Power Less Than 70 Watts
      *     0   >= 70 Watts
      *     1   < 70 Watts
      *         Legal value in [0..1]
      */
-    public int getB2_low() {
+    public int getB2Low() {
         return ( int )bit.getUnsigned( m_setter[0].m_asterix_data, 4, 4 );
     }
 

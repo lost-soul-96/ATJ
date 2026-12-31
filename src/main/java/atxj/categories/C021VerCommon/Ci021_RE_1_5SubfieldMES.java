@@ -1,7 +1,8 @@
 
 package atxj.categories.C021VerCommon;
 
-import java.util.Arrays;
+// TYPE: Compound
+
 import java.util.List;
 import java.util.Vector;
 
@@ -18,8 +19,6 @@ import atxj.common.DataItemAndUapIndex;
  * Note:
 
  */
-
-// TYPE: Compound
 
 public class Ci021_RE_1_5SubfieldMES implements UapBasedChild<Ci021_RE_1_5SubfieldMES>, UapBasedParent {
 

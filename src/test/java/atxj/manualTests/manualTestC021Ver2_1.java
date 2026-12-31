@@ -169,13 +169,26 @@ public class manualTestC021Ver2_1 {
 
         ///////////////////////////////////////////////////////////
         @Test
-        @DisplayName("set/get methods")
-        public void setGetTest() {
+        @DisplayName("copy constructor method")
+        public void constructorTest() {
                 final C021Ver2_1 item = new C021Ver2_1();
+                byte[] input_data = removeCatAndLength(m_cat021_data_block);
+                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(input_data);
+                int expectedLength = input_data.length;
+                assertEquals(expectedLength, item.unserialize(input_stream));
+
+                final C021Ver2_1 item_dst = new C021Ver2_1(item);
+
+                // Write the item to the output stream
+                AtxjArrayOutputStream output_stream = new AtxjArrayOutputStream(expectedLength);
+                assertEquals(expectedLength, item_dst.serialize(output_stream));
+
+                // Check that the output stream is equal to the original input stream
+                assertArrayEquals(input_data, output_stream.toByteArray());
 
                 item.clear();
+                item_dst.clear();
                 // End test for SA
-
         }
 
         ///////////////////////////////////////////////////////////
@@ -191,6 +204,36 @@ public class manualTestC021Ver2_1 {
         @DisplayName("serialize methods")
         public void serializeTest() {
                 final C021Ver2_1 item = new C021Ver2_1();
+                byte[] input_data = removeCatAndLength(m_cat021_data_block);
+
+                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(input_data);
+                int expectedLength = input_data.length;
+
+                // Read the item from the input stream
+                assertEquals(expectedLength, item.unserialize(input_stream));
+
+                // Write the item to the output stream
+                AtxjArrayOutputStream output_stream = new AtxjArrayOutputStream(expectedLength);
+                assertEquals(expectedLength, item.serialize(output_stream));
+
+                // Check that the output stream is equal to the original input stream
+                assertArrayEquals(input_data, output_stream.toByteArray());
+
+                // serialize errors: destination stream too short
+                for (int removedBytes = 1; removedBytes < expectedLength; removedBytes++) {
+                        AtxjArrayOutputStream shorten_output_stream = new AtxjArrayOutputStream(
+                                        input_data.length - removedBytes);
+                        // always returns error (-1)
+                        assertEquals(-1, item.serialize(shorten_output_stream));
+                }
+
+                // unserialize errors: input stream too short
+                for (int removedBytes = 1; removedBytes < expectedLength; removedBytes++) {
+                        byte[] shorten_input_data = Arrays.copyOfRange(input_data, 0, input_data.length - removedBytes);
+                        AtxjArrayInputStream shorten_input_stream = new AtxjArrayInputStream(shorten_input_data);
+                        // always returns error (-1)
+                        assertEquals(-1, item.unserialize(shorten_input_stream));
+                }
 
         }
 
@@ -199,10 +242,9 @@ public class manualTestC021Ver2_1 {
         @DisplayName("unserialize methods")
         public void unserializeTest() {
                 final C021Ver2_1 item = new C021Ver2_1();
-
-                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(removeCatAndLength(m_cat021_data_block));
-
-                int expectedLength = removeCatAndLength(m_cat021_data_block).length;
+                byte[] input_data = removeCatAndLength(m_cat021_data_block);
+                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(input_data);
+                int expectedLength = input_data.length;
                 assertEquals(expectedLength, item.unserialize(input_stream));
 
                 // i010
@@ -249,25 +291,25 @@ public class manualTestC021Ver2_1 {
                 assertEquals(item.i080.getTAddr(), 0x3d6a4b);
 
                 // i073
-                assertEquals(item.i073.gettime_reception_position(), 0x4bfc66);
+                assertEquals(item.i073.getTimeReceptionPosition(), 0x4bfc66);
 
                 // i074
                 assertEquals(item.i074.getFSI(), 0);
-                assertEquals(item.i074.gettime_reception_position_highprecision(), 0x330e89ff);
+                assertEquals(item.i074.getTimeReceptionPositionHighprecision(), 0x330e89ff);
 
                 // i075
-                assertEquals(item.i075.gettime_reception_velocity(), 0x4bfc4a);
+                assertEquals(item.i075.getTimeReceptionVelocity(), 0x4bfc4a);
 
                 // i076
                 assertEquals(item.i076.getFSI(), 0);
-                assertEquals(item.i076.gettime_reception_velocity_highprecision(), 0x250a36ff);
+                assertEquals(item.i076.getTimeReceptionVelocityHighprecision(), 0x250a36ff);
 
                 // i140
-                assertEquals(item.i140.getgeometric_height(), 0x0320);
+                assertEquals(item.i140.getGeometricHeight(), 0x0320);
 
                 // i090
-                assertEquals(item.i090.getNUCr_or_NACv(), 2);
-                assertEquals(item.i090.getNUCp_or_NIC(), 8);
+                assertEquals(item.i090.getNucrOrNacv(), 2);
+                assertEquals(item.i090.getNucpOrNic(), 8);
                 assertEquals(item.i090.isFX1Set(), true);
                 assertEquals(item.i090.getNICbaro(), 1);
                 assertEquals(item.i090.getSIL(), 3);
@@ -313,7 +355,7 @@ public class manualTestC021Ver2_1 {
                 assertEquals(item.i160.getTA(), 0xd0e);
 
                 // i077
-                assertEquals(item.i077.gettime_report_transmission(), 0x4bfc72);
+                assertEquals(item.i077.getTimeReportTransmission(), 0x4bfc72);
 
                 // i170
                 assertArrayEquals(item.i170.getTI(), utils.hexString2ByteArray("14 94 f8 de 08 20"));
@@ -334,8 +376,8 @@ public class manualTestC021Ver2_1 {
                 assertEquals(item.i008.getTC(), 0);
                 assertEquals(item.i008.getTS(), 1);
                 assertEquals(item.i008.getARV(), 1);
-                assertEquals(item.i008.getCDTI_A(), 0);
-                assertEquals(item.i008.getnot_TCAS(), 1);
+                assertEquals(item.i008.getCdtiA(), 0);
+                assertEquals(item.i008.getNotTcas(), 1);
                 assertEquals(item.i008.getSA(), 0);
 
                 // i132
@@ -376,10 +418,10 @@ public class manualTestC021Ver2_1 {
 
                 assertEquals(item.RE.STA.getES(), 0x0);
                 assertEquals(item.RE.STA.getUAT(), 0x0);
-                assertEquals(item.RE.STA.getRCE_EP(), 0x0);
-                assertEquals(item.RE.STA.getRCE_VALUE(), 0x0);
-                assertEquals(item.RE.STA.getRRL_EP(), 0x0);
-                assertEquals(item.RE.STA.getRRL_VALUE(), 0x0);
+                assertEquals(item.RE.STA.getRceEp(), 0x0);
+                assertEquals(item.RE.STA.getRceValue(), 0x0);
+                assertEquals(item.RE.STA.getRrlEp(), 0x0);
+                assertEquals(item.RE.STA.getRrlValue(), 0x0);
                 assertEquals(item.RE.STA.isFX1Set(), false);
 
                 // clean up
@@ -392,16 +434,48 @@ public class manualTestC021Ver2_1 {
         @DisplayName("assignment methods")
         public void assignmentTest() {
                 final C021Ver2_1 item = new C021Ver2_1();
+                byte[] input_data = removeCatAndLength(m_cat021_data_block);
+                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(input_data);
+                int expectedLength = input_data.length;
+                assertEquals(expectedLength, item.unserialize(input_stream));
 
-                // self assignement
+                // new item
+                final C021Ver2_1 item_dst = new C021Ver2_1();
 
+                // copy item into item_dst
+                item_dst.set(item);
+
+                // Write the item to the output stream
+                AtxjArrayOutputStream output_stream = new AtxjArrayOutputStream(expectedLength);
+                assertEquals(expectedLength, item_dst.serialize(output_stream));
+
+                // Check that the output stream is equal to the original input stream
+                assertArrayEquals(input_data, output_stream.toByteArray());
+
+                item.clear();
+                item_dst.clear();
         }
 
         ///////////////////////////////////////////////////////////
         @Test
-        @DisplayName("copy methods")
-        public void copyTest() {
-
+        @DisplayName("self assignment method")
+        public void selfCopyTest() {
                 final C021Ver2_1 item = new C021Ver2_1();
+                byte[] input_data = removeCatAndLength(m_cat021_data_block);
+                AtxjArrayInputStream input_stream = new AtxjArrayInputStream(input_data);
+                int expectedLength = input_data.length;
+                assertEquals(expectedLength, item.unserialize(input_stream));
+
+                // self assignment
+                item.set(item);
+
+                // Write the item to the output stream
+                AtxjArrayOutputStream output_stream = new AtxjArrayOutputStream(expectedLength);
+                assertEquals(expectedLength, item.serialize(output_stream));
+
+                // Check that the output stream is equal to the original input stream
+                assertArrayEquals(input_data, output_stream.toByteArray());
+
+                item.clear();
         }
 }

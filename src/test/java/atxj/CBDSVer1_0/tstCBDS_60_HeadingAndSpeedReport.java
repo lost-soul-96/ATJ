@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.CBDSVer1_0;
 
@@ -93,40 +93,40 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for HDG_STATUS
+        // Test for HdgStatus
 // test for minimum value
-        item.setHDG_STATUS(0);
-        assertEquals( item.getHDG_STATUS(), 0 );
+        item.setHdgStatus(0);
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setHDG_STATUS(1);
-        assertEquals( item.getHDG_STATUS(), 1 );
+        item.setHdgStatus(1);
+        assertEquals( item.getHdgStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for HDG_STATUS
+// End test for HdgStatus
 
 // Test for HDG
 // test for minimum value
@@ -134,14 +134,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getHDG(), -1024 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -149,14 +149,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getHDG(), 1023 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
@@ -165,54 +165,54 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getHDG(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for HDG
 
-// Test for IAS_STAT
+// Test for IasStat
 // test for minimum value
-        item.setIAS_STAT(0);
-        assertEquals( item.getIAS_STAT(), 0 );
+        item.setIasStat(0);
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setIAS_STAT(1);
-        assertEquals( item.getIAS_STAT(), 1 );
+        item.setIasStat(1);
+        assertEquals( item.getIasStat(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for IAS_STAT
+// End test for IasStat
 
 // Test for IAS
 // test for minimum value
@@ -220,14 +220,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getIAS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getIasStat(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -235,54 +235,54 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getIAS(), 1023 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getIasStat(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for IAS
 
-// Test for MACH_STATUS
+// Test for MachStatus
 // test for minimum value
-        item.setMACH_STATUS(0);
-        assertEquals( item.getMACH_STATUS(), 0 );
+        item.setMachStatus(0);
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setMACH_STATUS(1);
-        assertEquals( item.getMACH_STATUS(), 1 );
+        item.setMachStatus(1);
+        assertEquals( item.getMachStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for MACH_STATUS
+// End test for MachStatus
 
 // Test for MACH
 // test for minimum value
@@ -290,14 +290,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getMACH(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -305,54 +305,54 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getMACH(), 1023 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for MACH
 
-// Test for BAR_STATUS
+// Test for BarStatus
 // test for minimum value
-        item.setBAR_STATUS(0);
-        assertEquals( item.getBAR_STATUS(), 0 );
+        item.setBarStatus(0);
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setBAR_STATUS(1);
-        assertEquals( item.getBAR_STATUS(), 1 );
+        item.setBarStatus(1);
+        assertEquals( item.getBarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for BAR_STATUS
+// End test for BarStatus
 
 // Test for BAR
 // test for minimum value
@@ -360,14 +360,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getBAR(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -375,14 +375,14 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getBAR(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
@@ -391,54 +391,54 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getBAR(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for BAR
 
-// Test for IVV_STATUS
+// Test for IvvStatus
 // test for minimum value
-        item.setIVV_STATUS(0);
-        assertEquals( item.getIVV_STATUS(), 0 );
+        item.setIvvStatus(0);
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setIVV_STATUS(1);
-        assertEquals( item.getIVV_STATUS(), 1 );
+        item.setIvvStatus(1);
+        assertEquals( item.getIvvStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for IVV_STATUS
+// End test for IvvStatus
 
 // Test for IVV
 // test for minimum value
@@ -446,30 +446,30 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getIVV(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setIVV(511);
         assertEquals( item.getIVV(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 
 // test for zero value
@@ -477,15 +477,15 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getIVV(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -497,30 +497,30 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertEquals( item.getBDS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
 // test for maximum value
         item.setBDS(255);
         assertEquals( item.getBDS(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getHDG_STATUS(), 0 );
+        assertEquals( item.getHdgStatus(), 0 );
         assertEquals( item.getHDG(), 0 );
-        assertEquals( item.getIAS_STAT(), 0 );
+        assertEquals( item.getIasStat(), 0 );
         assertEquals( item.getIAS(), 0 );
-        assertEquals( item.getMACH_STATUS(), 0 );
+        assertEquals( item.getMachStatus(), 0 );
         assertEquals( item.getMACH(), 0 );
-        assertEquals( item.getBAR_STATUS(), 0 );
+        assertEquals( item.getBarStatus(), 0 );
         assertEquals( item.getBAR(), 0 );
-        assertEquals( item.getIVV_STATUS(), 0 );
+        assertEquals( item.getIvvStatus(), 0 );
         assertEquals( item.getIVV(), 0 );
 
         item.clear();
@@ -543,17 +543,17 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for HDG_STATUS
+        // Test for HdgStatus
 // test for maximum value
-        item.setHDG_STATUS(1);
-        assertEquals( item.getHDG_STATUS(), 1 );
+        item.setHdgStatus(1);
+        assertEquals( item.getHdgStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for HDG_STATUS
+// End test for HdgStatus
 
 // Test for HDG
 // test for maximum value
@@ -567,17 +567,17 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for HDG
 
-// Test for IAS_STAT
+// Test for IasStat
 // test for maximum value
-        item.setIAS_STAT(1);
-        assertEquals( item.getIAS_STAT(), 1 );
+        item.setIasStat(1);
+        assertEquals( item.getIasStat(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for IAS_STAT
+// End test for IasStat
 
 // Test for IAS
 // test for maximum value
@@ -591,17 +591,17 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for IAS
 
-// Test for MACH_STATUS
+// Test for MachStatus
 // test for maximum value
-        item.setMACH_STATUS(1);
-        assertEquals( item.getMACH_STATUS(), 1 );
+        item.setMachStatus(1);
+        assertEquals( item.getMachStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MACH_STATUS
+// End test for MachStatus
 
 // Test for MACH
 // test for maximum value
@@ -615,17 +615,17 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for MACH
 
-// Test for BAR_STATUS
+// Test for BarStatus
 // test for maximum value
-        item.setBAR_STATUS(1);
-        assertEquals( item.getBAR_STATUS(), 1 );
+        item.setBarStatus(1);
+        assertEquals( item.getBarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for BAR_STATUS
+// End test for BarStatus
 
 // Test for BAR
 // test for maximum value
@@ -639,17 +639,17 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for BAR
 
-// Test for IVV_STATUS
+// Test for IvvStatus
 // test for maximum value
-        item.setIVV_STATUS(1);
-        assertEquals( item.getIVV_STATUS(), 1 );
+        item.setIvvStatus(1);
+        assertEquals( item.getIvvStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for IVV_STATUS
+// End test for IvvStatus
 
 // Test for IVV
 // test for maximum value
@@ -693,16 +693,16 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for HDG_STATUS
+// Test for HdgStatus
 // test for maximum value
-        item.setHDG_STATUS(1);
-        assertEquals( item.getHDG_STATUS(), 1 );
+        item.setHdgStatus(1);
+        assertEquals( item.getHdgStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00" );
         item.clear();
-// End test for HDG_STATUS
+// End test for HdgStatus
 
 // Test for HDG
 // test for maximum value
@@ -715,16 +715,16 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.clear();
 // End test for HDG
 
-// Test for IAS_STAT
+// Test for IasStat
 // test for maximum value
-        item.setIAS_STAT(1);
-        assertEquals( item.getIAS_STAT(), 1 );
+        item.setIasStat(1);
+        assertEquals( item.getIasStat(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 08 00 00 00 00 00 00" );
         item.clear();
-// End test for IAS_STAT
+// End test for IasStat
 
 // Test for IAS
 // test for maximum value
@@ -737,16 +737,16 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.clear();
 // End test for IAS
 
-// Test for MACH_STATUS
+// Test for MachStatus
 // test for maximum value
-        item.setMACH_STATUS(1);
-        assertEquals( item.getMACH_STATUS(), 1 );
+        item.setMachStatus(1);
+        assertEquals( item.getMachStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 01 00 00 00 00 00" );
         item.clear();
-// End test for MACH_STATUS
+// End test for MachStatus
 
 // Test for MACH
 // test for maximum value
@@ -759,16 +759,16 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.clear();
 // End test for MACH
 
-// Test for BAR_STATUS
+// Test for BarStatus
 // test for maximum value
-        item.setBAR_STATUS(1);
-        assertEquals( item.getBAR_STATUS(), 1 );
+        item.setBarStatus(1);
+        assertEquals( item.getBarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 20 00 00 00" );
         item.clear();
-// End test for BAR_STATUS
+// End test for BarStatus
 
 // Test for BAR
 // test for maximum value
@@ -781,16 +781,16 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.clear();
 // End test for BAR
 
-// Test for IVV_STATUS
+// Test for IvvStatus
 // test for maximum value
-        item.setIVV_STATUS(1);
-        assertEquals( item.getIVV_STATUS(), 1 );
+        item.setIvvStatus(1);
+        assertEquals( item.getIvvStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 04 00 00" );
         item.clear();
-// End test for IVV_STATUS
+// End test for IvvStatus
 
 // Test for IVV
 // test for maximum value
@@ -853,24 +853,24 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of HDG_STATUS
-        assertEquals( item.getHDG_STATUS(), 0 );
+// verify the content of HdgStatus
+        assertEquals( item.getHdgStatus(), 0 );
 // verify the content of HDG
         assertEquals( item.getHDG(), 0 );
-// verify the content of IAS_STAT
-        assertEquals( item.getIAS_STAT(), 0 );
+// verify the content of IasStat
+        assertEquals( item.getIasStat(), 0 );
 // verify the content of IAS
         assertEquals( item.getIAS(), 0 );
-// verify the content of MACH_STATUS
-        assertEquals( item.getMACH_STATUS(), 0 );
+// verify the content of MachStatus
+        assertEquals( item.getMachStatus(), 0 );
 // verify the content of MACH
         assertEquals( item.getMACH(), 0 );
-// verify the content of BAR_STATUS
-        assertEquals( item.getBAR_STATUS(), 0 );
+// verify the content of BarStatus
+        assertEquals( item.getBarStatus(), 0 );
 // verify the content of BAR
         assertEquals( item.getBAR(), 0 );
-// verify the content of IVV_STATUS
-        assertEquals( item.getIVV_STATUS(), 0 );
+// verify the content of IvvStatus
+        assertEquals( item.getIvvStatus(), 0 );
 // verify the content of IVV
         assertEquals( item.getIVV(), 0 );
 // verify the content of BDS
@@ -891,24 +891,24 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of HDG_STATUS
-        assertEquals( item.getHDG_STATUS(), 1);
+// verify the content of HdgStatus
+        assertEquals( item.getHdgStatus(), 1);
 // verify the content of HDG
         assertEquals( item.getHDG(), 1023);
-// verify the content of IAS_STAT
-        assertEquals( item.getIAS_STAT(), 1);
+// verify the content of IasStat
+        assertEquals( item.getIasStat(), 1);
 // verify the content of IAS
         assertEquals( item.getIAS(), 1023);
-// verify the content of MACH_STATUS
-        assertEquals( item.getMACH_STATUS(), 1);
+// verify the content of MachStatus
+        assertEquals( item.getMachStatus(), 1);
 // verify the content of MACH
         assertEquals( item.getMACH(), 1023);
-// verify the content of BAR_STATUS
-        assertEquals( item.getBAR_STATUS(), 1);
+// verify the content of BarStatus
+        assertEquals( item.getBarStatus(), 1);
 // verify the content of BAR
         assertEquals( item.getBAR(), 511);
-// verify the content of IVV_STATUS
-        assertEquals( item.getIVV_STATUS(), 1);
+// verify the content of IvvStatus
+        assertEquals( item.getIvvStatus(), 1);
 // verify the content of IVV
         assertEquals( item.getIVV(), 511);
 // verify the content of BDS
@@ -940,15 +940,15 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setHDG_STATUS(1 );
+        item_src.setHdgStatus(1 );
         item_src.setHDG(1022 );
-        item_src.setIAS_STAT(1 );
+        item_src.setIasStat(1 );
         item_src.setIAS(1021 );
-        item_src.setMACH_STATUS(1 );
+        item_src.setMachStatus(1 );
         item_src.setMACH(1020 );
-        item_src.setBAR_STATUS(1 );
+        item_src.setBarStatus(1 );
         item_src.setBAR(507 );
-        item_src.setIVV_STATUS(1 );
+        item_src.setIvvStatus(1 );
         item_src.setIVV(506 );
         item_src.setBDS(249 );
 
@@ -966,24 +966,24 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of HDG_STATUS
-        assertEquals( item_dst.getHDG_STATUS(), 1);
+        // verify the content of HdgStatus
+        assertEquals( item_dst.getHdgStatus(), 1);
 // verify the content of HDG
         assertEquals( item_dst.getHDG(), 1022);
-// verify the content of IAS_STAT
-        assertEquals( item_dst.getIAS_STAT(), 1);
+// verify the content of IasStat
+        assertEquals( item_dst.getIasStat(), 1);
 // verify the content of IAS
         assertEquals( item_dst.getIAS(), 1021);
-// verify the content of MACH_STATUS
-        assertEquals( item_dst.getMACH_STATUS(), 1);
+// verify the content of MachStatus
+        assertEquals( item_dst.getMachStatus(), 1);
 // verify the content of MACH
         assertEquals( item_dst.getMACH(), 1020);
-// verify the content of BAR_STATUS
-        assertEquals( item_dst.getBAR_STATUS(), 1);
+// verify the content of BarStatus
+        assertEquals( item_dst.getBarStatus(), 1);
 // verify the content of BAR
         assertEquals( item_dst.getBAR(), 507);
-// verify the content of IVV_STATUS
-        assertEquals( item_dst.getIVV_STATUS(), 1);
+// verify the content of IvvStatus
+        assertEquals( item_dst.getIvvStatus(), 1);
 // verify the content of IVV
         assertEquals( item_dst.getIVV(), 506);
 // verify the content of BDS
@@ -1027,15 +1027,15 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setHDG_STATUS(1 );
+        item_src.setHdgStatus(1 );
         item_src.setHDG(1012 );
-        item_src.setIAS_STAT(1 );
+        item_src.setIasStat(1 );
         item_src.setIAS(1011 );
-        item_src.setMACH_STATUS(1 );
+        item_src.setMachStatus(1 );
         item_src.setMACH(1010 );
-        item_src.setBAR_STATUS(1 );
+        item_src.setBarStatus(1 );
         item_src.setBAR(497 );
-        item_src.setIVV_STATUS(1 );
+        item_src.setIvvStatus(1 );
         item_src.setIVV(496 );
         item_src.setBDS(239 );
 
@@ -1046,24 +1046,24 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
         // Copy
         CBDS_60_HeadingAndSpeedReport item_dst = new CBDS_60_HeadingAndSpeedReport(item_src);
 
-        // verify the content of HDG_STATUS
-        assertEquals( item_dst.getHDG_STATUS(), 1);
+        // verify the content of HdgStatus
+        assertEquals( item_dst.getHdgStatus(), 1);
 // verify the content of HDG
         assertEquals( item_dst.getHDG(), 1012);
-// verify the content of IAS_STAT
-        assertEquals( item_dst.getIAS_STAT(), 1);
+// verify the content of IasStat
+        assertEquals( item_dst.getIasStat(), 1);
 // verify the content of IAS
         assertEquals( item_dst.getIAS(), 1011);
-// verify the content of MACH_STATUS
-        assertEquals( item_dst.getMACH_STATUS(), 1);
+// verify the content of MachStatus
+        assertEquals( item_dst.getMachStatus(), 1);
 // verify the content of MACH
         assertEquals( item_dst.getMACH(), 1010);
-// verify the content of BAR_STATUS
-        assertEquals( item_dst.getBAR_STATUS(), 1);
+// verify the content of BarStatus
+        assertEquals( item_dst.getBarStatus(), 1);
 // verify the content of BAR
         assertEquals( item_dst.getBAR(), 497);
-// verify the content of IVV_STATUS
-        assertEquals( item_dst.getIVV_STATUS(), 1);
+// verify the content of IvvStatus
+        assertEquals( item_dst.getIvvStatus(), 1);
 // verify the content of IVV
         assertEquals( item_dst.getIVV(), 496);
 // verify the content of BDS
@@ -1091,6 +1091,86 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(CBDS_60_HeadingAndSpeedReport.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final CBDS_60_HeadingAndSpeedReport item = new CBDS_60_HeadingAndSpeedReport();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of HdgStatus
+        assertEquals( item.getHdgStatus(), 0 );
+// verify the content of HDG
+        assertEquals( item.getHDG(), 0 );
+// verify the content of IasStat
+        assertEquals( item.getIasStat(), 0 );
+// verify the content of IAS
+        assertEquals( item.getIAS(), 0 );
+// verify the content of MachStatus
+        assertEquals( item.getMachStatus(), 0 );
+// verify the content of MACH
+        assertEquals( item.getMACH(), 0 );
+// verify the content of BarStatus
+        assertEquals( item.getBarStatus(), 0 );
+// verify the content of BAR
+        assertEquals( item.getBAR(), 0 );
+// verify the content of IvvStatus
+        assertEquals( item.getIvvStatus(), 0 );
+// verify the content of IVV
+        assertEquals( item.getIVV(), 0 );
+// verify the content of BDS
+        assertEquals( item.getBDS(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "bf ff ff ff ef fd ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of HdgStatus
+        assertEquals( item.getHdgStatus(), 1);
+// verify the content of HDG
+        assertEquals( item.getHDG(), 1023);
+// verify the content of IasStat
+        assertEquals( item.getIasStat(), 1);
+// verify the content of IAS
+        assertEquals( item.getIAS(), 1023);
+// verify the content of MachStatus
+        assertEquals( item.getMachStatus(), 1);
+// verify the content of MACH
+        assertEquals( item.getMACH(), 1023);
+// verify the content of BarStatus
+        assertEquals( item.getBarStatus(), 1);
+// verify the content of BAR
+        assertEquals( item.getBAR(), 511);
+// verify the content of IvvStatus
+        assertEquals( item.getIvvStatus(), 1);
+// verify the content of IVV
+        assertEquals( item.getIVV(), 511);
+// verify the content of BDS
+        assertEquals( item.getBDS(), 255);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

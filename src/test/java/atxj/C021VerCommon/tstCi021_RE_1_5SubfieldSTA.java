@@ -1,4 +1,4 @@
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.C021VerCommon;
 
@@ -108,30 +108,30 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -151,30 +151,30 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -187,37 +187,37 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         item.clear();
 // End test for UAT
 
-// Test for RCE_EP
+// Test for RceEp
 // test for maximum value
-        item.setRCE_EP(1);
-        assertEquals( item.getRCE_EP(), 1 );
+        item.setRceEp(1);
+        assertEquals( item.getRceEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -228,39 +228,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RCE_EP
+// End test for RceEp
 
-// Test for RCE_VALUE
+// Test for RceValue
 // test for maximum value
-        item.setRCE_VALUE(3);
-        assertEquals( item.getRCE_VALUE(), 3 );
+        item.setRceValue(3);
+        assertEquals( item.getRceValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -271,39 +271,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RCE_VALUE
+// End test for RceValue
 
-// Test for RRL_EP
+// Test for RrlEp
 // test for maximum value
-        item.setRRL_EP(1);
-        assertEquals( item.getRRL_EP(), 1 );
+        item.setRrlEp(1);
+        assertEquals( item.getRrlEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -314,39 +314,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RRL_EP
+// End test for RrlEp
 
-// Test for RRL_VALUE
+// Test for RrlValue
 // test for maximum value
-        item.setRRL_VALUE(1);
-        assertEquals( item.getRRL_VALUE(), 1 );
+        item.setRrlValue(1);
+        assertEquals( item.getRrlValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
@@ -357,39 +357,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RRL_VALUE
+// End test for RrlValue
 
-// Test for PS3_EP
+// Test for Ps3Ep
 // test for maximum value
-        item.setPS3_EP(1);
-        assertEquals( item.getPS3_EP(), 1 );
+        item.setPs3Ep(1);
+        assertEquals( item.getPs3Ep(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -400,39 +400,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for PS3_EP
+// End test for Ps3Ep
 
-// Test for PS3_VALUE
+// Test for Ps3Value
 // test for maximum value
-        item.setPS3_VALUE(7);
-        assertEquals( item.getPS3_VALUE(), 7 );
+        item.setPs3Value(7);
+        assertEquals( item.getPs3Value(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -443,39 +443,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for PS3_VALUE
+// End test for Ps3Value
 
-// Test for TPW_EP
+// Test for TpwEp
 // test for maximum value
-        item.setTPW_EP(1);
-        assertEquals( item.getTPW_EP(), 1 );
+        item.setTpwEp(1);
+        assertEquals( item.getTpwEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -486,39 +486,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TPW_EP
+// End test for TpwEp
 
-// Test for TWP_VALUE
+// Test for TwpValue
 // test for maximum value
-        item.setTWP_VALUE(3);
-        assertEquals( item.getTWP_VALUE(), 3 );
+        item.setTwpValue(3);
+        assertEquals( item.getTwpValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -529,39 +529,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TWP_VALUE
+// End test for TwpValue
 
-// Test for TSI_EP
+// Test for TsiEp
 // test for maximum value
-        item.setTSI_EP(1);
-        assertEquals( item.getTSI_EP(), 1 );
+        item.setTsiEp(1);
+        assertEquals( item.getTsiEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -572,39 +572,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TSI_EP
+// End test for TsiEp
 
-// Test for TSI_VALUE
+// Test for TsiValue
 // test for maximum value
-        item.setTSI_VALUE(3);
-        assertEquals( item.getTSI_VALUE(), 3 );
+        item.setTsiValue(3);
+        assertEquals( item.getTsiValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -615,39 +615,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TSI_VALUE
+// End test for TsiValue
 
-// Test for MUO_EP
+// Test for MuoEp
 // test for maximum value
-        item.setMUO_EP(1);
-        assertEquals( item.getMUO_EP(), 1 );
+        item.setMuoEp(1);
+        assertEquals( item.getMuoEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -658,39 +658,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for MUO_EP
+// End test for MuoEp
 
-// Test for MUO_VALUE
+// Test for MuoValue
 // test for maximum value
-        item.setMUO_VALUE(1);
-        assertEquals( item.getMUO_VALUE(), 1 );
+        item.setMuoValue(1);
+        assertEquals( item.getMuoValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -701,39 +701,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for MUO_VALUE
+// End test for MuoValue
 
-// Test for RWC_EP
+// Test for RwcEp
 // test for maximum value
-        item.setRWC_EP(1);
-        assertEquals( item.getRWC_EP(), 1 );
+        item.setRwcEp(1);
+        assertEquals( item.getRwcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -744,39 +744,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RWC_EP
+// End test for RwcEp
 
-// Test for RWC_VALUE
+// Test for RwcValue
 // test for maximum value
-        item.setRWC_VALUE(1);
-        assertEquals( item.getRWC_VALUE(), 1 );
+        item.setRwcValue(1);
+        assertEquals( item.getRwcValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -787,39 +787,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for RWC_VALUE
+// End test for RwcValue
 
-// Test for DAA_EP
+// Test for DaaEp
 // test for maximum value
-        item.setDAA_EP(1);
-        assertEquals( item.getDAA_EP(), 1 );
+        item.setDaaEp(1);
+        assertEquals( item.getDaaEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -830,39 +830,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for DAA_EP
+// End test for DaaEp
 
-// Test for DAA_VALUE
+// Test for DaaValue
 // test for maximum value
-        item.setDAA_VALUE(3);
-        assertEquals( item.getDAA_VALUE(), 3 );
+        item.setDaaValue(3);
+        assertEquals( item.getDaaValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -873,39 +873,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for DAA_VALUE
+// End test for DaaValue
 
-// Test for DF17CA_EP
+// Test for Df17caEp
 // test for maximum value
-        item.setDF17CA_EP(1);
-        assertEquals( item.getDF17CA_EP(), 1 );
+        item.setDf17caEp(1);
+        assertEquals( item.getDf17caEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -916,39 +916,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for DF17CA_EP
+// End test for Df17caEp
 
-// Test for DF17CA_VALUE
+// Test for Df17caValue
 // test for maximum value
-        item.setDF17CA_VALUE(7);
-        assertEquals( item.getDF17CA_VALUE(), 7 );
+        item.setDf17caValue(7);
+        assertEquals( item.getDf17caValue(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -959,39 +959,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for DF17CA_VALUE
+// End test for Df17caValue
 
-// Test for SVH_EP
+// Test for SvhEp
 // test for maximum value
-        item.setSVH_EP(1);
-        assertEquals( item.getSVH_EP(), 1 );
+        item.setSvhEp(1);
+        assertEquals( item.getSvhEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1002,39 +1002,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for SVH_EP
+// End test for SvhEp
 
-// Test for SVH_VALUE
+// Test for SvhValue
 // test for maximum value
-        item.setSVH_VALUE(3);
-        assertEquals( item.getSVH_VALUE(), 3 );
+        item.setSvhValue(3);
+        assertEquals( item.getSvhValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1045,39 +1045,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for SVH_VALUE
+// End test for SvhValue
 
-// Test for CATC_EP
+// Test for CatcEp
 // test for maximum value
-        item.setCATC_EP(1);
-        assertEquals( item.getCATC_EP(), 1 );
+        item.setCatcEp(1);
+        assertEquals( item.getCatcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1088,39 +1088,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for CATC_EP
+// End test for CatcEp
 
-// Test for CATC_VALUE
+// Test for CatcValue
 // test for maximum value
-        item.setCATC_VALUE(7);
-        assertEquals( item.getCATC_VALUE(), 7 );
+        item.setCatcValue(7);
+        assertEquals( item.getCatcValue(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1131,39 +1131,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for CATC_VALUE
+// End test for CatcValue
 
-// Test for TAO_EP
+// Test for TaoEp
 // test for maximum value
-        item.setTAO_EP(1);
-        assertEquals( item.getTAO_EP(), 1 );
+        item.setTaoEp(1);
+        assertEquals( item.getTaoEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1174,39 +1174,39 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TAO_EP
+// End test for TaoEp
 
-// Test for TAO_VALUE
+// Test for TaoValue
 // test for maximum value
-        item.setTAO_VALUE(31);
-        assertEquals( item.getTAO_VALUE(), 31 );
+        item.setTaoValue(31);
+        assertEquals( item.getTaoValue(), 31 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
         assertEquals( item.getSpare1(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
@@ -1217,7 +1217,7 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.isFX6Set(), false);
 
         item.clear();
-// End test for TAO_VALUE
+// End test for TaoValue
 
 // Test for Spare1
 // test for maximum value
@@ -1227,30 +1227,30 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
 // check that other fields are empty
         assertEquals( item.getES(), 0 );
         assertEquals( item.getUAT(), 0 );
-        assertEquals( item.getRCE_EP(), 0 );
-        assertEquals( item.getRCE_VALUE(), 0 );
-        assertEquals( item.getRRL_EP(), 0 );
-        assertEquals( item.getRRL_VALUE(), 0 );
-        assertEquals( item.getPS3_EP(), 0 );
-        assertEquals( item.getPS3_VALUE(), 0 );
-        assertEquals( item.getTPW_EP(), 0 );
-        assertEquals( item.getTWP_VALUE(), 0 );
-        assertEquals( item.getTSI_EP(), 0 );
-        assertEquals( item.getTSI_VALUE(), 0 );
-        assertEquals( item.getMUO_EP(), 0 );
-        assertEquals( item.getMUO_VALUE(), 0 );
-        assertEquals( item.getRWC_EP(), 0 );
-        assertEquals( item.getRWC_VALUE(), 0 );
-        assertEquals( item.getDAA_EP(), 0 );
-        assertEquals( item.getDAA_VALUE(), 0 );
-        assertEquals( item.getDF17CA_EP(), 0 );
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-        assertEquals( item.getSVH_EP(), 0 );
-        assertEquals( item.getSVH_VALUE(), 0 );
-        assertEquals( item.getCATC_EP(), 0 );
-        assertEquals( item.getCATC_VALUE(), 0 );
-        assertEquals( item.getTAO_EP(), 0 );
-        assertEquals( item.getTAO_VALUE(), 0 );
+        assertEquals( item.getRceEp(), 0 );
+        assertEquals( item.getRceValue(), 0 );
+        assertEquals( item.getRrlEp(), 0 );
+        assertEquals( item.getRrlValue(), 0 );
+        assertEquals( item.getPs3Ep(), 0 );
+        assertEquals( item.getPs3Value(), 0 );
+        assertEquals( item.getTpwEp(), 0 );
+        assertEquals( item.getTwpValue(), 0 );
+        assertEquals( item.getTsiEp(), 0 );
+        assertEquals( item.getTsiValue(), 0 );
+        assertEquals( item.getMuoEp(), 0 );
+        assertEquals( item.getMuoValue(), 0 );
+        assertEquals( item.getRwcEp(), 0 );
+        assertEquals( item.getRwcValue(), 0 );
+        assertEquals( item.getDaaEp(), 0 );
+        assertEquals( item.getDaaValue(), 0 );
+        assertEquals( item.getDf17caEp(), 0 );
+        assertEquals( item.getDf17caValue(), 0 );
+        assertEquals( item.getSvhEp(), 0 );
+        assertEquals( item.getSvhValue(), 0 );
+        assertEquals( item.getCatcEp(), 0 );
+        assertEquals( item.getCatcValue(), 0 );
+        assertEquals( item.getTaoEp(), 0 );
+        assertEquals( item.getTaoValue(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
         assertEquals( item.isFX2Set(), true);
@@ -1304,293 +1304,293 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for UAT
 
-// Test for RCE_EP
+// Test for RceEp
 // test for maximum value
-        item.setRCE_EP(1);
-        assertEquals( item.getRCE_EP(), 1 );
+        item.setRceEp(1);
+        assertEquals( item.getRceEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RCE_EP
+// End test for RceEp
 
-// Test for RCE_VALUE
+// Test for RceValue
 // test for maximum value
-        item.setRCE_VALUE(3);
-        assertEquals( item.getRCE_VALUE(), 3 );
+        item.setRceValue(3);
+        assertEquals( item.getRceValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RCE_VALUE
+// End test for RceValue
 
-// Test for RRL_EP
+// Test for RrlEp
 // test for maximum value
-        item.setRRL_EP(1);
-        assertEquals( item.getRRL_EP(), 1 );
+        item.setRrlEp(1);
+        assertEquals( item.getRrlEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RRL_EP
+// End test for RrlEp
 
-// Test for RRL_VALUE
+// Test for RrlValue
 // test for maximum value
-        item.setRRL_VALUE(1);
-        assertEquals( item.getRRL_VALUE(), 1 );
+        item.setRrlValue(1);
+        assertEquals( item.getRrlValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RRL_VALUE
+// End test for RrlValue
 
-// Test for PS3_EP
+// Test for Ps3Ep
 // test for maximum value
-        item.setPS3_EP(1);
-        assertEquals( item.getPS3_EP(), 1 );
+        item.setPs3Ep(1);
+        assertEquals( item.getPs3Ep(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for PS3_EP
+// End test for Ps3Ep
 
-// Test for PS3_VALUE
+// Test for Ps3Value
 // test for maximum value
-        item.setPS3_VALUE(7);
-        assertEquals( item.getPS3_VALUE(), 7 );
+        item.setPs3Value(7);
+        assertEquals( item.getPs3Value(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for PS3_VALUE
+// End test for Ps3Value
 
-// Test for TPW_EP
+// Test for TpwEp
 // test for maximum value
-        item.setTPW_EP(1);
-        assertEquals( item.getTPW_EP(), 1 );
+        item.setTpwEp(1);
+        assertEquals( item.getTpwEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TPW_EP
+// End test for TpwEp
 
-// Test for TWP_VALUE
+// Test for TwpValue
 // test for maximum value
-        item.setTWP_VALUE(3);
-        assertEquals( item.getTWP_VALUE(), 3 );
+        item.setTwpValue(3);
+        assertEquals( item.getTwpValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TWP_VALUE
+// End test for TwpValue
 
-// Test for TSI_EP
+// Test for TsiEp
 // test for maximum value
-        item.setTSI_EP(1);
-        assertEquals( item.getTSI_EP(), 1 );
+        item.setTsiEp(1);
+        assertEquals( item.getTsiEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TSI_EP
+// End test for TsiEp
 
-// Test for TSI_VALUE
+// Test for TsiValue
 // test for maximum value
-        item.setTSI_VALUE(3);
-        assertEquals( item.getTSI_VALUE(), 3 );
+        item.setTsiValue(3);
+        assertEquals( item.getTsiValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TSI_VALUE
+// End test for TsiValue
 
-// Test for MUO_EP
+// Test for MuoEp
 // test for maximum value
-        item.setMUO_EP(1);
-        assertEquals( item.getMUO_EP(), 1 );
+        item.setMuoEp(1);
+        assertEquals( item.getMuoEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MUO_EP
+// End test for MuoEp
 
-// Test for MUO_VALUE
+// Test for MuoValue
 // test for maximum value
-        item.setMUO_VALUE(1);
-        assertEquals( item.getMUO_VALUE(), 1 );
+        item.setMuoValue(1);
+        assertEquals( item.getMuoValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MUO_VALUE
+// End test for MuoValue
 
-// Test for RWC_EP
+// Test for RwcEp
 // test for maximum value
-        item.setRWC_EP(1);
-        assertEquals( item.getRWC_EP(), 1 );
+        item.setRwcEp(1);
+        assertEquals( item.getRwcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RWC_EP
+// End test for RwcEp
 
-// Test for RWC_VALUE
+// Test for RwcValue
 // test for maximum value
-        item.setRWC_VALUE(1);
-        assertEquals( item.getRWC_VALUE(), 1 );
+        item.setRwcValue(1);
+        assertEquals( item.getRwcValue(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RWC_VALUE
+// End test for RwcValue
 
-// Test for DAA_EP
+// Test for DaaEp
 // test for maximum value
-        item.setDAA_EP(1);
-        assertEquals( item.getDAA_EP(), 1 );
+        item.setDaaEp(1);
+        assertEquals( item.getDaaEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DAA_EP
+// End test for DaaEp
 
-// Test for DAA_VALUE
+// Test for DaaValue
 // test for maximum value
-        item.setDAA_VALUE(3);
-        assertEquals( item.getDAA_VALUE(), 3 );
+        item.setDaaValue(3);
+        assertEquals( item.getDaaValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DAA_VALUE
+// End test for DaaValue
 
-// Test for DF17CA_EP
+// Test for Df17caEp
 // test for maximum value
-        item.setDF17CA_EP(1);
-        assertEquals( item.getDF17CA_EP(), 1 );
+        item.setDf17caEp(1);
+        assertEquals( item.getDf17caEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DF17CA_EP
+// End test for Df17caEp
 
-// Test for DF17CA_VALUE
+// Test for Df17caValue
 // test for maximum value
-        item.setDF17CA_VALUE(7);
-        assertEquals( item.getDF17CA_VALUE(), 7 );
+        item.setDf17caValue(7);
+        assertEquals( item.getDf17caValue(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DF17CA_VALUE
+// End test for Df17caValue
 
-// Test for SVH_EP
+// Test for SvhEp
 // test for maximum value
-        item.setSVH_EP(1);
-        assertEquals( item.getSVH_EP(), 1 );
+        item.setSvhEp(1);
+        assertEquals( item.getSvhEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for SVH_EP
+// End test for SvhEp
 
-// Test for SVH_VALUE
+// Test for SvhValue
 // test for maximum value
-        item.setSVH_VALUE(3);
-        assertEquals( item.getSVH_VALUE(), 3 );
+        item.setSvhValue(3);
+        assertEquals( item.getSvhValue(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for SVH_VALUE
+// End test for SvhValue
 
-// Test for CATC_EP
+// Test for CatcEp
 // test for maximum value
-        item.setCATC_EP(1);
-        assertEquals( item.getCATC_EP(), 1 );
+        item.setCatcEp(1);
+        assertEquals( item.getCatcEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for CATC_EP
+// End test for CatcEp
 
-// Test for CATC_VALUE
+// Test for CatcValue
 // test for maximum value
-        item.setCATC_VALUE(7);
-        assertEquals( item.getCATC_VALUE(), 7 );
+        item.setCatcValue(7);
+        assertEquals( item.getCatcValue(), 7 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for CATC_VALUE
+// End test for CatcValue
 
-// Test for TAO_EP
+// Test for TaoEp
 // test for maximum value
-        item.setTAO_EP(1);
-        assertEquals( item.getTAO_EP(), 1 );
+        item.setTaoEp(1);
+        assertEquals( item.getTaoEp(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TAO_EP
+// End test for TaoEp
 
-// Test for TAO_VALUE
+// Test for TaoValue
 // test for maximum value
-        item.setTAO_VALUE(31);
-        assertEquals( item.getTAO_VALUE(), 31 );
+        item.setTaoValue(31);
+        assertEquals( item.getTaoValue(), 31 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TAO_VALUE
+// End test for TaoValue
 
 // Test for Spare1
 // test for maximum value
@@ -1645,269 +1645,269 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         item.clear();
 // End test for UAT
 
-// Test for RCE_EP
+// Test for RceEp
 // test for maximum value
-        item.setRCE_EP(1);
-        assertEquals( item.getRCE_EP(), 1 );
+        item.setRceEp(1);
+        assertEquals( item.getRceEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "20" );
         item.clear();
-// End test for RCE_EP
+// End test for RceEp
 
-// Test for RCE_VALUE
+// Test for RceValue
 // test for maximum value
-        item.setRCE_VALUE(3);
-        assertEquals( item.getRCE_VALUE(), 3 );
+        item.setRceValue(3);
+        assertEquals( item.getRceValue(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "18" );
         item.clear();
-// End test for RCE_VALUE
+// End test for RceValue
 
-// Test for RRL_EP
+// Test for RrlEp
 // test for maximum value
-        item.setRRL_EP(1);
-        assertEquals( item.getRRL_EP(), 1 );
+        item.setRrlEp(1);
+        assertEquals( item.getRrlEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "04" );
         item.clear();
-// End test for RRL_EP
+// End test for RrlEp
 
-// Test for RRL_VALUE
+// Test for RrlValue
 // test for maximum value
-        item.setRRL_VALUE(1);
-        assertEquals( item.getRRL_VALUE(), 1 );
+        item.setRrlValue(1);
+        assertEquals( item.getRrlValue(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "02" );
         item.clear();
-// End test for RRL_VALUE
+// End test for RrlValue
 
-// Test for PS3_EP
+// Test for Ps3Ep
 // test for maximum value
-        item.setPS3_EP(1);
-        assertEquals( item.getPS3_EP(), 1 );
+        item.setPs3Ep(1);
+        assertEquals( item.getPs3Ep(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 80" );
         item.clear();
-// End test for PS3_EP
+// End test for Ps3Ep
 
-// Test for PS3_VALUE
+// Test for Ps3Value
 // test for maximum value
-        item.setPS3_VALUE(7);
-        assertEquals( item.getPS3_VALUE(), 7 );
+        item.setPs3Value(7);
+        assertEquals( item.getPs3Value(), 7 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 70" );
         item.clear();
-// End test for PS3_VALUE
+// End test for Ps3Value
 
-// Test for TPW_EP
+// Test for TpwEp
 // test for maximum value
-        item.setTPW_EP(1);
-        assertEquals( item.getTPW_EP(), 1 );
+        item.setTpwEp(1);
+        assertEquals( item.getTpwEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 08" );
         item.clear();
-// End test for TPW_EP
+// End test for TpwEp
 
-// Test for TWP_VALUE
+// Test for TwpValue
 // test for maximum value
-        item.setTWP_VALUE(3);
-        assertEquals( item.getTWP_VALUE(), 3 );
+        item.setTwpValue(3);
+        assertEquals( item.getTwpValue(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 06" );
         item.clear();
-// End test for TWP_VALUE
+// End test for TwpValue
 
-// Test for TSI_EP
+// Test for TsiEp
 // test for maximum value
-        item.setTSI_EP(1);
-        assertEquals( item.getTSI_EP(), 1 );
+        item.setTsiEp(1);
+        assertEquals( item.getTsiEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 80" );
         item.clear();
-// End test for TSI_EP
+// End test for TsiEp
 
-// Test for TSI_VALUE
+// Test for TsiValue
 // test for maximum value
-        item.setTSI_VALUE(3);
-        assertEquals( item.getTSI_VALUE(), 3 );
+        item.setTsiValue(3);
+        assertEquals( item.getTsiValue(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 60" );
         item.clear();
-// End test for TSI_VALUE
+// End test for TsiValue
 
-// Test for MUO_EP
+// Test for MuoEp
 // test for maximum value
-        item.setMUO_EP(1);
-        assertEquals( item.getMUO_EP(), 1 );
+        item.setMuoEp(1);
+        assertEquals( item.getMuoEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 10" );
         item.clear();
-// End test for MUO_EP
+// End test for MuoEp
 
-// Test for MUO_VALUE
+// Test for MuoValue
 // test for maximum value
-        item.setMUO_VALUE(1);
-        assertEquals( item.getMUO_VALUE(), 1 );
+        item.setMuoValue(1);
+        assertEquals( item.getMuoValue(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 08" );
         item.clear();
-// End test for MUO_VALUE
+// End test for MuoValue
 
-// Test for RWC_EP
+// Test for RwcEp
 // test for maximum value
-        item.setRWC_EP(1);
-        assertEquals( item.getRWC_EP(), 1 );
+        item.setRwcEp(1);
+        assertEquals( item.getRwcEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 04" );
         item.clear();
-// End test for RWC_EP
+// End test for RwcEp
 
-// Test for RWC_VALUE
+// Test for RwcValue
 // test for maximum value
-        item.setRWC_VALUE(1);
-        assertEquals( item.getRWC_VALUE(), 1 );
+        item.setRwcValue(1);
+        assertEquals( item.getRwcValue(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 02" );
         item.clear();
-// End test for RWC_VALUE
+// End test for RwcValue
 
-// Test for DAA_EP
+// Test for DaaEp
 // test for maximum value
-        item.setDAA_EP(1);
-        assertEquals( item.getDAA_EP(), 1 );
+        item.setDaaEp(1);
+        assertEquals( item.getDaaEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 80" );
         item.clear();
-// End test for DAA_EP
+// End test for DaaEp
 
-// Test for DAA_VALUE
+// Test for DaaValue
 // test for maximum value
-        item.setDAA_VALUE(3);
-        assertEquals( item.getDAA_VALUE(), 3 );
+        item.setDaaValue(3);
+        assertEquals( item.getDaaValue(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 60" );
         item.clear();
-// End test for DAA_VALUE
+// End test for DaaValue
 
-// Test for DF17CA_EP
+// Test for Df17caEp
 // test for maximum value
-        item.setDF17CA_EP(1);
-        assertEquals( item.getDF17CA_EP(), 1 );
+        item.setDf17caEp(1);
+        assertEquals( item.getDf17caEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 10" );
         item.clear();
-// End test for DF17CA_EP
+// End test for Df17caEp
 
-// Test for DF17CA_VALUE
+// Test for Df17caValue
 // test for maximum value
-        item.setDF17CA_VALUE(7);
-        assertEquals( item.getDF17CA_VALUE(), 7 );
+        item.setDf17caValue(7);
+        assertEquals( item.getDf17caValue(), 7 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 0e" );
         item.clear();
-// End test for DF17CA_VALUE
+// End test for Df17caValue
 
-// Test for SVH_EP
+// Test for SvhEp
 // test for maximum value
-        item.setSVH_EP(1);
-        assertEquals( item.getSVH_EP(), 1 );
+        item.setSvhEp(1);
+        assertEquals( item.getSvhEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 80" );
         item.clear();
-// End test for SVH_EP
+// End test for SvhEp
 
-// Test for SVH_VALUE
+// Test for SvhValue
 // test for maximum value
-        item.setSVH_VALUE(3);
-        assertEquals( item.getSVH_VALUE(), 3 );
+        item.setSvhValue(3);
+        assertEquals( item.getSvhValue(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 60" );
         item.clear();
-// End test for SVH_VALUE
+// End test for SvhValue
 
-// Test for CATC_EP
+// Test for CatcEp
 // test for maximum value
-        item.setCATC_EP(1);
-        assertEquals( item.getCATC_EP(), 1 );
+        item.setCatcEp(1);
+        assertEquals( item.getCatcEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 10" );
         item.clear();
-// End test for CATC_EP
+// End test for CatcEp
 
-// Test for CATC_VALUE
+// Test for CatcValue
 // test for maximum value
-        item.setCATC_VALUE(7);
-        assertEquals( item.getCATC_VALUE(), 7 );
+        item.setCatcValue(7);
+        assertEquals( item.getCatcValue(), 7 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 0e" );
         item.clear();
-// End test for CATC_VALUE
+// End test for CatcValue
 
-// Test for TAO_EP
+// Test for TaoEp
 // test for maximum value
-        item.setTAO_EP(1);
-        assertEquals( item.getTAO_EP(), 1 );
+        item.setTaoEp(1);
+        assertEquals( item.getTaoEp(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 01 80" );
         item.clear();
-// End test for TAO_EP
+// End test for TaoEp
 
-// Test for TAO_VALUE
+// Test for TaoValue
 // test for maximum value
-        item.setTAO_VALUE(31);
-        assertEquals( item.getTAO_VALUE(), 31 );
+        item.setTaoValue(31);
+        assertEquals( item.getTaoValue(), 31 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 01 01 01 01 7c" );
         item.clear();
-// End test for TAO_VALUE
+// End test for TaoValue
 
 // Test for Spare1
 // test for maximum value
@@ -1961,54 +1961,54 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.getES(), 0 );
 // verify the content of UAT
         assertEquals( item.getUAT(), 0 );
-// verify the content of RCE_EP
-        assertEquals( item.getRCE_EP(), 0 );
-// verify the content of RCE_VALUE
-        assertEquals( item.getRCE_VALUE(), 0 );
-// verify the content of RRL_EP
-        assertEquals( item.getRRL_EP(), 0 );
-// verify the content of RRL_VALUE
-        assertEquals( item.getRRL_VALUE(), 0 );
-// verify the content of PS3_EP
-        assertEquals( item.getPS3_EP(), 0 );
-// verify the content of PS3_VALUE
-        assertEquals( item.getPS3_VALUE(), 0 );
-// verify the content of TPW_EP
-        assertEquals( item.getTPW_EP(), 0 );
-// verify the content of TWP_VALUE
-        assertEquals( item.getTWP_VALUE(), 0 );
-// verify the content of TSI_EP
-        assertEquals( item.getTSI_EP(), 0 );
-// verify the content of TSI_VALUE
-        assertEquals( item.getTSI_VALUE(), 0 );
-// verify the content of MUO_EP
-        assertEquals( item.getMUO_EP(), 0 );
-// verify the content of MUO_VALUE
-        assertEquals( item.getMUO_VALUE(), 0 );
-// verify the content of RWC_EP
-        assertEquals( item.getRWC_EP(), 0 );
-// verify the content of RWC_VALUE
-        assertEquals( item.getRWC_VALUE(), 0 );
-// verify the content of DAA_EP
-        assertEquals( item.getDAA_EP(), 0 );
-// verify the content of DAA_VALUE
-        assertEquals( item.getDAA_VALUE(), 0 );
-// verify the content of DF17CA_EP
-        assertEquals( item.getDF17CA_EP(), 0 );
-// verify the content of DF17CA_VALUE
-        assertEquals( item.getDF17CA_VALUE(), 0 );
-// verify the content of SVH_EP
-        assertEquals( item.getSVH_EP(), 0 );
-// verify the content of SVH_VALUE
-        assertEquals( item.getSVH_VALUE(), 0 );
-// verify the content of CATC_EP
-        assertEquals( item.getCATC_EP(), 0 );
-// verify the content of CATC_VALUE
-        assertEquals( item.getCATC_VALUE(), 0 );
-// verify the content of TAO_EP
-        assertEquals( item.getTAO_EP(), 0 );
-// verify the content of TAO_VALUE
-        assertEquals( item.getTAO_VALUE(), 0 );
+// verify the content of RceEp
+        assertEquals( item.getRceEp(), 0 );
+// verify the content of RceValue
+        assertEquals( item.getRceValue(), 0 );
+// verify the content of RrlEp
+        assertEquals( item.getRrlEp(), 0 );
+// verify the content of RrlValue
+        assertEquals( item.getRrlValue(), 0 );
+// verify the content of Ps3Ep
+        assertEquals( item.getPs3Ep(), 0 );
+// verify the content of Ps3Value
+        assertEquals( item.getPs3Value(), 0 );
+// verify the content of TpwEp
+        assertEquals( item.getTpwEp(), 0 );
+// verify the content of TwpValue
+        assertEquals( item.getTwpValue(), 0 );
+// verify the content of TsiEp
+        assertEquals( item.getTsiEp(), 0 );
+// verify the content of TsiValue
+        assertEquals( item.getTsiValue(), 0 );
+// verify the content of MuoEp
+        assertEquals( item.getMuoEp(), 0 );
+// verify the content of MuoValue
+        assertEquals( item.getMuoValue(), 0 );
+// verify the content of RwcEp
+        assertEquals( item.getRwcEp(), 0 );
+// verify the content of RwcValue
+        assertEquals( item.getRwcValue(), 0 );
+// verify the content of DaaEp
+        assertEquals( item.getDaaEp(), 0 );
+// verify the content of DaaValue
+        assertEquals( item.getDaaValue(), 0 );
+// verify the content of Df17caEp
+        assertEquals( item.getDf17caEp(), 0 );
+// verify the content of Df17caValue
+        assertEquals( item.getDf17caValue(), 0 );
+// verify the content of SvhEp
+        assertEquals( item.getSvhEp(), 0 );
+// verify the content of SvhValue
+        assertEquals( item.getSvhValue(), 0 );
+// verify the content of CatcEp
+        assertEquals( item.getCatcEp(), 0 );
+// verify the content of CatcValue
+        assertEquals( item.getCatcValue(), 0 );
+// verify the content of TaoEp
+        assertEquals( item.getTaoEp(), 0 );
+// verify the content of TaoValue
+        assertEquals( item.getTaoValue(), 0 );
 // verify the content of Spare1
         assertEquals( item.getSpare1(), 0 );
 // verify that UAP has been set
@@ -2031,54 +2031,54 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item.getES(), 1);
 // verify the content of UAT
         assertEquals( item.getUAT(), 1);
-// verify the content of RCE_EP
-        assertEquals( item.getRCE_EP(), 1);
-// verify the content of RCE_VALUE
-        assertEquals( item.getRCE_VALUE(), 3);
-// verify the content of RRL_EP
-        assertEquals( item.getRRL_EP(), 1);
-// verify the content of RRL_VALUE
-        assertEquals( item.getRRL_VALUE(), 1);
-// verify the content of PS3_EP
-        assertEquals( item.getPS3_EP(), 1);
-// verify the content of PS3_VALUE
-        assertEquals( item.getPS3_VALUE(), 7);
-// verify the content of TPW_EP
-        assertEquals( item.getTPW_EP(), 1);
-// verify the content of TWP_VALUE
-        assertEquals( item.getTWP_VALUE(), 3);
-// verify the content of TSI_EP
-        assertEquals( item.getTSI_EP(), 1);
-// verify the content of TSI_VALUE
-        assertEquals( item.getTSI_VALUE(), 3);
-// verify the content of MUO_EP
-        assertEquals( item.getMUO_EP(), 1);
-// verify the content of MUO_VALUE
-        assertEquals( item.getMUO_VALUE(), 1);
-// verify the content of RWC_EP
-        assertEquals( item.getRWC_EP(), 1);
-// verify the content of RWC_VALUE
-        assertEquals( item.getRWC_VALUE(), 1);
-// verify the content of DAA_EP
-        assertEquals( item.getDAA_EP(), 1);
-// verify the content of DAA_VALUE
-        assertEquals( item.getDAA_VALUE(), 3);
-// verify the content of DF17CA_EP
-        assertEquals( item.getDF17CA_EP(), 1);
-// verify the content of DF17CA_VALUE
-        assertEquals( item.getDF17CA_VALUE(), 7);
-// verify the content of SVH_EP
-        assertEquals( item.getSVH_EP(), 1);
-// verify the content of SVH_VALUE
-        assertEquals( item.getSVH_VALUE(), 3);
-// verify the content of CATC_EP
-        assertEquals( item.getCATC_EP(), 1);
-// verify the content of CATC_VALUE
-        assertEquals( item.getCATC_VALUE(), 7);
-// verify the content of TAO_EP
-        assertEquals( item.getTAO_EP(), 1);
-// verify the content of TAO_VALUE
-        assertEquals( item.getTAO_VALUE(), 31);
+// verify the content of RceEp
+        assertEquals( item.getRceEp(), 1);
+// verify the content of RceValue
+        assertEquals( item.getRceValue(), 3);
+// verify the content of RrlEp
+        assertEquals( item.getRrlEp(), 1);
+// verify the content of RrlValue
+        assertEquals( item.getRrlValue(), 1);
+// verify the content of Ps3Ep
+        assertEquals( item.getPs3Ep(), 1);
+// verify the content of Ps3Value
+        assertEquals( item.getPs3Value(), 7);
+// verify the content of TpwEp
+        assertEquals( item.getTpwEp(), 1);
+// verify the content of TwpValue
+        assertEquals( item.getTwpValue(), 3);
+// verify the content of TsiEp
+        assertEquals( item.getTsiEp(), 1);
+// verify the content of TsiValue
+        assertEquals( item.getTsiValue(), 3);
+// verify the content of MuoEp
+        assertEquals( item.getMuoEp(), 1);
+// verify the content of MuoValue
+        assertEquals( item.getMuoValue(), 1);
+// verify the content of RwcEp
+        assertEquals( item.getRwcEp(), 1);
+// verify the content of RwcValue
+        assertEquals( item.getRwcValue(), 1);
+// verify the content of DaaEp
+        assertEquals( item.getDaaEp(), 1);
+// verify the content of DaaValue
+        assertEquals( item.getDaaValue(), 3);
+// verify the content of Df17caEp
+        assertEquals( item.getDf17caEp(), 1);
+// verify the content of Df17caValue
+        assertEquals( item.getDf17caValue(), 7);
+// verify the content of SvhEp
+        assertEquals( item.getSvhEp(), 1);
+// verify the content of SvhValue
+        assertEquals( item.getSvhValue(), 3);
+// verify the content of CatcEp
+        assertEquals( item.getCatcEp(), 1);
+// verify the content of CatcValue
+        assertEquals( item.getCatcValue(), 7);
+// verify the content of TaoEp
+        assertEquals( item.getTaoEp(), 1);
+// verify the content of TaoValue
+        assertEquals( item.getTaoValue(), 31);
 // verify the content of Spare1
         assertEquals( item.getSpare1(), 1);
 // verify that UAP has been set
@@ -2110,30 +2110,30 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         // set the item
         item_src.setES(1 );
         item_src.setUAT(1 );
-        item_src.setRCE_EP(1 );
-        item_src.setRCE_VALUE(3 );
-        item_src.setRRL_EP(1 );
-        item_src.setRRL_VALUE(1 );
-        item_src.setPS3_EP(1 );
-        item_src.setPS3_VALUE(7 );
-        item_src.setTPW_EP(1 );
-        item_src.setTWP_VALUE(3 );
-        item_src.setTSI_EP(1 );
-        item_src.setTSI_VALUE(3 );
-        item_src.setMUO_EP(1 );
-        item_src.setMUO_VALUE(1 );
-        item_src.setRWC_EP(1 );
-        item_src.setRWC_VALUE(1 );
-        item_src.setDAA_EP(1 );
-        item_src.setDAA_VALUE(3 );
-        item_src.setDF17CA_EP(1 );
-        item_src.setDF17CA_VALUE(7 );
-        item_src.setSVH_EP(1 );
-        item_src.setSVH_VALUE(3 );
-        item_src.setCATC_EP(1 );
-        item_src.setCATC_VALUE(7 );
-        item_src.setTAO_EP(1 );
-        item_src.setTAO_VALUE(31 );
+        item_src.setRceEp(1 );
+        item_src.setRceValue(3 );
+        item_src.setRrlEp(1 );
+        item_src.setRrlValue(1 );
+        item_src.setPs3Ep(1 );
+        item_src.setPs3Value(7 );
+        item_src.setTpwEp(1 );
+        item_src.setTwpValue(3 );
+        item_src.setTsiEp(1 );
+        item_src.setTsiValue(3 );
+        item_src.setMuoEp(1 );
+        item_src.setMuoValue(1 );
+        item_src.setRwcEp(1 );
+        item_src.setRwcValue(1 );
+        item_src.setDaaEp(1 );
+        item_src.setDaaValue(3 );
+        item_src.setDf17caEp(1 );
+        item_src.setDf17caValue(7 );
+        item_src.setSvhEp(1 );
+        item_src.setSvhValue(3 );
+        item_src.setCatcEp(1 );
+        item_src.setCatcValue(7 );
+        item_src.setTaoEp(1 );
+        item_src.setTaoValue(31 );
         item_src.setSpare1(1 );
 
         assertEquals( item_src.isEmpty(), false );
@@ -2154,54 +2154,54 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item_dst.getES(), 1);
 // verify the content of UAT
         assertEquals( item_dst.getUAT(), 1);
-// verify the content of RCE_EP
-        assertEquals( item_dst.getRCE_EP(), 1);
-// verify the content of RCE_VALUE
-        assertEquals( item_dst.getRCE_VALUE(), 3);
-// verify the content of RRL_EP
-        assertEquals( item_dst.getRRL_EP(), 1);
-// verify the content of RRL_VALUE
-        assertEquals( item_dst.getRRL_VALUE(), 1);
-// verify the content of PS3_EP
-        assertEquals( item_dst.getPS3_EP(), 1);
-// verify the content of PS3_VALUE
-        assertEquals( item_dst.getPS3_VALUE(), 7);
-// verify the content of TPW_EP
-        assertEquals( item_dst.getTPW_EP(), 1);
-// verify the content of TWP_VALUE
-        assertEquals( item_dst.getTWP_VALUE(), 3);
-// verify the content of TSI_EP
-        assertEquals( item_dst.getTSI_EP(), 1);
-// verify the content of TSI_VALUE
-        assertEquals( item_dst.getTSI_VALUE(), 3);
-// verify the content of MUO_EP
-        assertEquals( item_dst.getMUO_EP(), 1);
-// verify the content of MUO_VALUE
-        assertEquals( item_dst.getMUO_VALUE(), 1);
-// verify the content of RWC_EP
-        assertEquals( item_dst.getRWC_EP(), 1);
-// verify the content of RWC_VALUE
-        assertEquals( item_dst.getRWC_VALUE(), 1);
-// verify the content of DAA_EP
-        assertEquals( item_dst.getDAA_EP(), 1);
-// verify the content of DAA_VALUE
-        assertEquals( item_dst.getDAA_VALUE(), 3);
-// verify the content of DF17CA_EP
-        assertEquals( item_dst.getDF17CA_EP(), 1);
-// verify the content of DF17CA_VALUE
-        assertEquals( item_dst.getDF17CA_VALUE(), 7);
-// verify the content of SVH_EP
-        assertEquals( item_dst.getSVH_EP(), 1);
-// verify the content of SVH_VALUE
-        assertEquals( item_dst.getSVH_VALUE(), 3);
-// verify the content of CATC_EP
-        assertEquals( item_dst.getCATC_EP(), 1);
-// verify the content of CATC_VALUE
-        assertEquals( item_dst.getCATC_VALUE(), 7);
-// verify the content of TAO_EP
-        assertEquals( item_dst.getTAO_EP(), 1);
-// verify the content of TAO_VALUE
-        assertEquals( item_dst.getTAO_VALUE(), 31);
+// verify the content of RceEp
+        assertEquals( item_dst.getRceEp(), 1);
+// verify the content of RceValue
+        assertEquals( item_dst.getRceValue(), 3);
+// verify the content of RrlEp
+        assertEquals( item_dst.getRrlEp(), 1);
+// verify the content of RrlValue
+        assertEquals( item_dst.getRrlValue(), 1);
+// verify the content of Ps3Ep
+        assertEquals( item_dst.getPs3Ep(), 1);
+// verify the content of Ps3Value
+        assertEquals( item_dst.getPs3Value(), 7);
+// verify the content of TpwEp
+        assertEquals( item_dst.getTpwEp(), 1);
+// verify the content of TwpValue
+        assertEquals( item_dst.getTwpValue(), 3);
+// verify the content of TsiEp
+        assertEquals( item_dst.getTsiEp(), 1);
+// verify the content of TsiValue
+        assertEquals( item_dst.getTsiValue(), 3);
+// verify the content of MuoEp
+        assertEquals( item_dst.getMuoEp(), 1);
+// verify the content of MuoValue
+        assertEquals( item_dst.getMuoValue(), 1);
+// verify the content of RwcEp
+        assertEquals( item_dst.getRwcEp(), 1);
+// verify the content of RwcValue
+        assertEquals( item_dst.getRwcValue(), 1);
+// verify the content of DaaEp
+        assertEquals( item_dst.getDaaEp(), 1);
+// verify the content of DaaValue
+        assertEquals( item_dst.getDaaValue(), 3);
+// verify the content of Df17caEp
+        assertEquals( item_dst.getDf17caEp(), 1);
+// verify the content of Df17caValue
+        assertEquals( item_dst.getDf17caValue(), 7);
+// verify the content of SvhEp
+        assertEquals( item_dst.getSvhEp(), 1);
+// verify the content of SvhValue
+        assertEquals( item_dst.getSvhValue(), 3);
+// verify the content of CatcEp
+        assertEquals( item_dst.getCatcEp(), 1);
+// verify the content of CatcValue
+        assertEquals( item_dst.getCatcValue(), 7);
+// verify the content of TaoEp
+        assertEquals( item_dst.getTaoEp(), 1);
+// verify the content of TaoValue
+        assertEquals( item_dst.getTaoValue(), 31);
 // verify the content of Spare1
         assertEquals( item_dst.getSpare1(), 1);
 
@@ -2246,30 +2246,30 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         // set the item
         item_src.setES(1 );
         item_src.setUAT(1 );
-        item_src.setRCE_EP(1 );
-        item_src.setRCE_VALUE(3 );
-        item_src.setRRL_EP(1 );
-        item_src.setRRL_VALUE(1 );
-        item_src.setPS3_EP(1 );
-        item_src.setPS3_VALUE(7 );
-        item_src.setTPW_EP(1 );
-        item_src.setTWP_VALUE(3 );
-        item_src.setTSI_EP(1 );
-        item_src.setTSI_VALUE(3 );
-        item_src.setMUO_EP(1 );
-        item_src.setMUO_VALUE(1 );
-        item_src.setRWC_EP(1 );
-        item_src.setRWC_VALUE(1 );
-        item_src.setDAA_EP(1 );
-        item_src.setDAA_VALUE(3 );
-        item_src.setDF17CA_EP(1 );
-        item_src.setDF17CA_VALUE(7 );
-        item_src.setSVH_EP(1 );
-        item_src.setSVH_VALUE(3 );
-        item_src.setCATC_EP(1 );
-        item_src.setCATC_VALUE(7 );
-        item_src.setTAO_EP(1 );
-        item_src.setTAO_VALUE(31 );
+        item_src.setRceEp(1 );
+        item_src.setRceValue(3 );
+        item_src.setRrlEp(1 );
+        item_src.setRrlValue(1 );
+        item_src.setPs3Ep(1 );
+        item_src.setPs3Value(7 );
+        item_src.setTpwEp(1 );
+        item_src.setTwpValue(3 );
+        item_src.setTsiEp(1 );
+        item_src.setTsiValue(3 );
+        item_src.setMuoEp(1 );
+        item_src.setMuoValue(1 );
+        item_src.setRwcEp(1 );
+        item_src.setRwcValue(1 );
+        item_src.setDaaEp(1 );
+        item_src.setDaaValue(3 );
+        item_src.setDf17caEp(1 );
+        item_src.setDf17caValue(7 );
+        item_src.setSvhEp(1 );
+        item_src.setSvhValue(3 );
+        item_src.setCatcEp(1 );
+        item_src.setCatcValue(7 );
+        item_src.setTaoEp(1 );
+        item_src.setTaoValue(31 );
         item_src.setSpare1(1 );
 
         assertEquals( item_src.isEmpty(), false );
@@ -2283,54 +2283,54 @@ public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
         assertEquals( item_dst.getES(), 1);
 // verify the content of UAT
         assertEquals( item_dst.getUAT(), 1);
-// verify the content of RCE_EP
-        assertEquals( item_dst.getRCE_EP(), 1);
-// verify the content of RCE_VALUE
-        assertEquals( item_dst.getRCE_VALUE(), 3);
-// verify the content of RRL_EP
-        assertEquals( item_dst.getRRL_EP(), 1);
-// verify the content of RRL_VALUE
-        assertEquals( item_dst.getRRL_VALUE(), 1);
-// verify the content of PS3_EP
-        assertEquals( item_dst.getPS3_EP(), 1);
-// verify the content of PS3_VALUE
-        assertEquals( item_dst.getPS3_VALUE(), 7);
-// verify the content of TPW_EP
-        assertEquals( item_dst.getTPW_EP(), 1);
-// verify the content of TWP_VALUE
-        assertEquals( item_dst.getTWP_VALUE(), 3);
-// verify the content of TSI_EP
-        assertEquals( item_dst.getTSI_EP(), 1);
-// verify the content of TSI_VALUE
-        assertEquals( item_dst.getTSI_VALUE(), 3);
-// verify the content of MUO_EP
-        assertEquals( item_dst.getMUO_EP(), 1);
-// verify the content of MUO_VALUE
-        assertEquals( item_dst.getMUO_VALUE(), 1);
-// verify the content of RWC_EP
-        assertEquals( item_dst.getRWC_EP(), 1);
-// verify the content of RWC_VALUE
-        assertEquals( item_dst.getRWC_VALUE(), 1);
-// verify the content of DAA_EP
-        assertEquals( item_dst.getDAA_EP(), 1);
-// verify the content of DAA_VALUE
-        assertEquals( item_dst.getDAA_VALUE(), 3);
-// verify the content of DF17CA_EP
-        assertEquals( item_dst.getDF17CA_EP(), 1);
-// verify the content of DF17CA_VALUE
-        assertEquals( item_dst.getDF17CA_VALUE(), 7);
-// verify the content of SVH_EP
-        assertEquals( item_dst.getSVH_EP(), 1);
-// verify the content of SVH_VALUE
-        assertEquals( item_dst.getSVH_VALUE(), 3);
-// verify the content of CATC_EP
-        assertEquals( item_dst.getCATC_EP(), 1);
-// verify the content of CATC_VALUE
-        assertEquals( item_dst.getCATC_VALUE(), 7);
-// verify the content of TAO_EP
-        assertEquals( item_dst.getTAO_EP(), 1);
-// verify the content of TAO_VALUE
-        assertEquals( item_dst.getTAO_VALUE(), 31);
+// verify the content of RceEp
+        assertEquals( item_dst.getRceEp(), 1);
+// verify the content of RceValue
+        assertEquals( item_dst.getRceValue(), 3);
+// verify the content of RrlEp
+        assertEquals( item_dst.getRrlEp(), 1);
+// verify the content of RrlValue
+        assertEquals( item_dst.getRrlValue(), 1);
+// verify the content of Ps3Ep
+        assertEquals( item_dst.getPs3Ep(), 1);
+// verify the content of Ps3Value
+        assertEquals( item_dst.getPs3Value(), 7);
+// verify the content of TpwEp
+        assertEquals( item_dst.getTpwEp(), 1);
+// verify the content of TwpValue
+        assertEquals( item_dst.getTwpValue(), 3);
+// verify the content of TsiEp
+        assertEquals( item_dst.getTsiEp(), 1);
+// verify the content of TsiValue
+        assertEquals( item_dst.getTsiValue(), 3);
+// verify the content of MuoEp
+        assertEquals( item_dst.getMuoEp(), 1);
+// verify the content of MuoValue
+        assertEquals( item_dst.getMuoValue(), 1);
+// verify the content of RwcEp
+        assertEquals( item_dst.getRwcEp(), 1);
+// verify the content of RwcValue
+        assertEquals( item_dst.getRwcValue(), 1);
+// verify the content of DaaEp
+        assertEquals( item_dst.getDaaEp(), 1);
+// verify the content of DaaValue
+        assertEquals( item_dst.getDaaValue(), 3);
+// verify the content of Df17caEp
+        assertEquals( item_dst.getDf17caEp(), 1);
+// verify the content of Df17caValue
+        assertEquals( item_dst.getDf17caValue(), 7);
+// verify the content of SvhEp
+        assertEquals( item_dst.getSvhEp(), 1);
+// verify the content of SvhValue
+        assertEquals( item_dst.getSvhValue(), 3);
+// verify the content of CatcEp
+        assertEquals( item_dst.getCatcEp(), 1);
+// verify the content of CatcValue
+        assertEquals( item_dst.getCatcValue(), 7);
+// verify the content of TaoEp
+        assertEquals( item_dst.getTaoEp(), 1);
+// verify the content of TaoValue
+        assertEquals( item_dst.getTaoValue(), 31);
 // verify the content of Spare1
         assertEquals( item_dst.getSpare1(), 1);
 

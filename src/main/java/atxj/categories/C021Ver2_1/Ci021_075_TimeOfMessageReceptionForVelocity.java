@@ -207,13 +207,13 @@ public class Ci021_075_TimeOfMessageReceptionForVelocity implements UapBasedChil
     /**
      * @brief setter for Time of Message Reception of Velocity
      *
-     * @param time_reception_velocity :Time of Message Reception of Velocity
+     * @param TimeReceptionVelocity :Time of Message Reception of Velocity
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public void settime_reception_velocity( int time_reception_velocity ) {
-        bit.checkUnsignedBitValue( time_reception_velocity, 24 );
-        bit.setUnsigned( m_asterix_data, time_reception_velocity, 24, 1 );
+    public void setTimeReceptionVelocity( int TimeReceptionVelocity ) {
+        bit.checkUnsignedBitValue( TimeReceptionVelocity, 24 );
+        bit.setUnsigned( m_asterix_data, TimeReceptionVelocity, 24, 1 );
 
         setFull();
     }
@@ -223,11 +223,11 @@ public class Ci021_075_TimeOfMessageReceptionForVelocity implements UapBasedChil
     /**
      * @brief getter for Time of Message Reception of Velocity
      *
-     * @return time_reception_velocity :Time of Message Reception of Velocity
+     * @return TimeReceptionVelocity :Time of Message Reception of Velocity
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public int gettime_reception_velocity() {
+    public int getTimeReceptionVelocity() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 

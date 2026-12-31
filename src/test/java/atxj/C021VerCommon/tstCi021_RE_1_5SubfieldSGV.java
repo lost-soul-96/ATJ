@@ -1,4 +1,4 @@
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.C021VerCommon;
 

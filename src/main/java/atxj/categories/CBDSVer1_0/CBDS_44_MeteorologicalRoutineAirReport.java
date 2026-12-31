@@ -207,7 +207,7 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Figure of Merit
      *
-     * @param FOM_SOURCE :Figure of Merit
+     * @param FomSource :Figure of Merit
      *     0   Invalid
      *     1   INS
      *     2   GNSS
@@ -226,9 +226,9 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
      *     15   Reserved
      *         Legal value in [0..15]
      */
-    public void setFOM_SOURCE( int FOM_SOURCE ) {
-        bit.checkUnsignedBitValue( FOM_SOURCE, 4 );
-        bit.setUnsigned( m_asterix_data, FOM_SOURCE, 64, 61 );
+    public void setFomSource( int FomSource ) {
+        bit.checkUnsignedBitValue( FomSource, 4 );
+        bit.setUnsigned( m_asterix_data, FomSource, 64, 61 );
 
         setFull();
     }
@@ -238,14 +238,14 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Wind speed and Direction
      *
-     * @param STATUS_WIND :Status Wind speed and Direction
+     * @param StatusWind :Status Wind speed and Direction
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_WIND( int STATUS_WIND ) {
-        bit.checkUnsignedBitValue( STATUS_WIND, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_WIND, 60, 60 );
+    public void setStatusWind( int StatusWind ) {
+        bit.checkUnsignedBitValue( StatusWind, 1 );
+        bit.setUnsigned( m_asterix_data, StatusWind, 60, 60 );
 
         setFull();
     }
@@ -255,13 +255,13 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Wind speed
      *
-     * @param WIND_SPEED :Wind speed
+     * @param WindSpeed :Wind speed
      *         LSB: 1 kt
      *         Legal value in [0..511]
      */
-    public void setWIND_SPEED( int WIND_SPEED ) {
-        bit.checkUnsignedBitValue( WIND_SPEED, 9 );
-        bit.setUnsigned( m_asterix_data, WIND_SPEED, 59, 51 );
+    public void setWindSpeed( int WindSpeed ) {
+        bit.checkUnsignedBitValue( WindSpeed, 9 );
+        bit.setUnsigned( m_asterix_data, WindSpeed, 59, 51 );
 
         setFull();
     }
@@ -271,13 +271,13 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Wind direction (True)
      *
-     * @param WIND_DIRECTION :Wind direction (True)
+     * @param WindDirection :Wind direction (True)
      *         LSB: 0.703125 deg
      *         Legal value in [0..511]
      */
-    public void setWIND_DIRECTION( int WIND_DIRECTION ) {
-        bit.checkUnsignedBitValue( WIND_DIRECTION, 9 );
-        bit.setUnsigned( m_asterix_data, WIND_DIRECTION, 50, 42 );
+    public void setWindDirection( int WindDirection ) {
+        bit.checkUnsignedBitValue( WindDirection, 9 );
+        bit.setUnsigned( m_asterix_data, WindDirection, 50, 42 );
 
         setFull();
     }
@@ -287,14 +287,14 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Static Air Temperature
      *
-     * @param STATUS_STATIC_AIR_TEMPERATURE :Status Static Air Temperature
+     * @param StatusStaticAirTemperature :Status Static Air Temperature
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_STATIC_AIR_TEMPERATURE( int STATUS_STATIC_AIR_TEMPERATURE ) {
-        bit.checkUnsignedBitValue( STATUS_STATIC_AIR_TEMPERATURE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_STATIC_AIR_TEMPERATURE, 41, 41 );
+    public void setStatusStaticAirTemperature( int StatusStaticAirTemperature ) {
+        bit.checkUnsignedBitValue( StatusStaticAirTemperature, 1 );
+        bit.setUnsigned( m_asterix_data, StatusStaticAirTemperature, 41, 41 );
 
         setFull();
     }
@@ -304,13 +304,13 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Static Air Temperature
      *
-     * @param STATIC_AIR_TEMPERATURE :Static Air Temperature
+     * @param StaticAirTemperature :Static Air Temperature
      *         LSB: 0.25 deg_C
      *         Legal value in [-512..511]
      */
-    public void setSTATIC_AIR_TEMPERATURE( int STATIC_AIR_TEMPERATURE ) {
-        bit.checkUnsignedBitValue( STATIC_AIR_TEMPERATURE, 10 );
-        bit.setUnsigned( m_asterix_data, STATIC_AIR_TEMPERATURE, 40, 31 );
+    public void setStaticAirTemperature( int StaticAirTemperature ) {
+        bit.checkUnsignedBitValue( StaticAirTemperature, 10 );
+        bit.setUnsigned( m_asterix_data, StaticAirTemperature, 40, 31 );
 
         setFull();
     }
@@ -320,14 +320,14 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Average Static Pressure
      *
-     * @param STATUS_AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @param StatusAverageStaticPressure :Status Average Static Pressure
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_AVERAGE_STATIC_PRESSURE( int STATUS_AVERAGE_STATIC_PRESSURE ) {
-        bit.checkUnsignedBitValue( STATUS_AVERAGE_STATIC_PRESSURE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_AVERAGE_STATIC_PRESSURE, 30, 30 );
+    public void setStatusAverageStaticPressure( int StatusAverageStaticPressure ) {
+        bit.checkUnsignedBitValue( StatusAverageStaticPressure, 1 );
+        bit.setUnsigned( m_asterix_data, StatusAverageStaticPressure, 30, 30 );
 
         setFull();
     }
@@ -337,13 +337,13 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Average Static Pressure
      *
-     * @param AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @param AverageStaticPressure :Status Average Static Pressure
      *         LSB: 1 hPa
      *         Legal value in [0..2047]
      */
-    public void setAVERAGE_STATIC_PRESSURE( int AVERAGE_STATIC_PRESSURE ) {
-        bit.checkUnsignedBitValue( AVERAGE_STATIC_PRESSURE, 11 );
-        bit.setUnsigned( m_asterix_data, AVERAGE_STATIC_PRESSURE, 29, 19 );
+    public void setAverageStaticPressure( int AverageStaticPressure ) {
+        bit.checkUnsignedBitValue( AverageStaticPressure, 11 );
+        bit.setUnsigned( m_asterix_data, AverageStaticPressure, 29, 19 );
 
         setFull();
     }
@@ -353,14 +353,14 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Turbulence
      *
-     * @param STATUS_TURBULENCE :Status Turbulence
+     * @param StatusTurbulence :Status Turbulence
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_TURBULENCE( int STATUS_TURBULENCE ) {
-        bit.checkUnsignedBitValue( STATUS_TURBULENCE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_TURBULENCE, 18, 18 );
+    public void setStatusTurbulence( int StatusTurbulence ) {
+        bit.checkUnsignedBitValue( StatusTurbulence, 1 );
+        bit.setUnsigned( m_asterix_data, StatusTurbulence, 18, 18 );
 
         setFull();
     }
@@ -389,14 +389,14 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief setter for Status Humidity
      *
-     * @param STATUS_HUMIDITY :Status Humidity
+     * @param StatusHumidity :Status Humidity
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_HUMIDITY( int STATUS_HUMIDITY ) {
-        bit.checkUnsignedBitValue( STATUS_HUMIDITY, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_HUMIDITY, 15, 15 );
+    public void setStatusHumidity( int StatusHumidity ) {
+        bit.checkUnsignedBitValue( StatusHumidity, 1 );
+        bit.setUnsigned( m_asterix_data, StatusHumidity, 15, 15 );
 
         setFull();
     }
@@ -437,7 +437,7 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Figure of Merit
      *
-     * @return FOM_SOURCE :Figure of Merit
+     * @return FomSource :Figure of Merit
      *     0   Invalid
      *     1   INS
      *     2   GNSS
@@ -456,7 +456,7 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
      *     15   Reserved
      *         Legal value in [0..15]
      */
-    public int getFOM_SOURCE() {
+    public int getFomSource() {
         return ( int )bit.getUnsigned( m_asterix_data, 64, 61 );
     }
 
@@ -465,12 +465,12 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Wind speed and Direction
      *
-     * @return STATUS_WIND :Status Wind speed and Direction
+     * @return StatusWind :Status Wind speed and Direction
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_WIND() {
+    public int getStatusWind() {
         return ( int )bit.getUnsigned( m_asterix_data, 60, 60 );
     }
 
@@ -479,11 +479,11 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Wind speed
      *
-     * @return WIND_SPEED :Wind speed
+     * @return WindSpeed :Wind speed
      *         LSB: 1 kt
      *         Legal value in [0..511]
      */
-    public int getWIND_SPEED() {
+    public int getWindSpeed() {
         return ( int )bit.getUnsigned( m_asterix_data, 59, 51 );
     }
 
@@ -492,11 +492,11 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Wind direction (True)
      *
-     * @return WIND_DIRECTION :Wind direction (True)
+     * @return WindDirection :Wind direction (True)
      *         LSB: 0.703125 deg
      *         Legal value in [0..511]
      */
-    public int getWIND_DIRECTION() {
+    public int getWindDirection() {
         return ( int )bit.getUnsigned( m_asterix_data, 50, 42 );
     }
 
@@ -505,12 +505,12 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Static Air Temperature
      *
-     * @return STATUS_STATIC_AIR_TEMPERATURE :Status Static Air Temperature
+     * @return StatusStaticAirTemperature :Status Static Air Temperature
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_STATIC_AIR_TEMPERATURE() {
+    public int getStatusStaticAirTemperature() {
         return ( int )bit.getUnsigned( m_asterix_data, 41, 41 );
     }
 
@@ -519,11 +519,11 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Static Air Temperature
      *
-     * @return STATIC_AIR_TEMPERATURE :Static Air Temperature
+     * @return StaticAirTemperature :Static Air Temperature
      *         LSB: 0.25 deg_C
      *         Legal value in [-512..511]
      */
-    public int getSTATIC_AIR_TEMPERATURE() {
+    public int getStaticAirTemperature() {
         return ( int )bit.getSigned( m_asterix_data, 40, 31 );
     }
 
@@ -532,12 +532,12 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Average Static Pressure
      *
-     * @return STATUS_AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @return StatusAverageStaticPressure :Status Average Static Pressure
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_AVERAGE_STATIC_PRESSURE() {
+    public int getStatusAverageStaticPressure() {
         return ( int )bit.getUnsigned( m_asterix_data, 30, 30 );
     }
 
@@ -546,11 +546,11 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Average Static Pressure
      *
-     * @return AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @return AverageStaticPressure :Status Average Static Pressure
      *         LSB: 1 hPa
      *         Legal value in [0..2047]
      */
-    public int getAVERAGE_STATIC_PRESSURE() {
+    public int getAverageStaticPressure() {
         return ( int )bit.getUnsigned( m_asterix_data, 29, 19 );
     }
 
@@ -559,12 +559,12 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Turbulence
      *
-     * @return STATUS_TURBULENCE :Status Turbulence
+     * @return StatusTurbulence :Status Turbulence
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_TURBULENCE() {
+    public int getStatusTurbulence() {
         return ( int )bit.getUnsigned( m_asterix_data, 18, 18 );
     }
 
@@ -589,12 +589,12 @@ public class CBDS_44_MeteorologicalRoutineAirReport implements UapBasedChild<CBD
     /**
      * @brief getter for Status Humidity
      *
-     * @return STATUS_HUMIDITY :Status Humidity
+     * @return StatusHumidity :Status Humidity
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_HUMIDITY() {
+    public int getStatusHumidity() {
         return ( int )bit.getUnsigned( m_asterix_data, 15, 15 );
     }
 

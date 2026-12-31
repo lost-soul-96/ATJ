@@ -207,14 +207,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Turbulence
      *
-     * @param STATUS_TURBULENCE :Status Turbulence
+     * @param StatusTurbulence :Status Turbulence
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_TURBULENCE( int STATUS_TURBULENCE ) {
-        bit.checkUnsignedBitValue( STATUS_TURBULENCE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_TURBULENCE, 64, 64 );
+    public void setStatusTurbulence( int StatusTurbulence ) {
+        bit.checkUnsignedBitValue( StatusTurbulence, 1 );
+        bit.setUnsigned( m_asterix_data, StatusTurbulence, 64, 64 );
 
         setFull();
     }
@@ -243,14 +243,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Wind Shear
      *
-     * @param STATUS_WIND_SHEAR :Status Wind Shear
+     * @param StatusWindShear :Status Wind Shear
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_WIND_SHEAR( int STATUS_WIND_SHEAR ) {
-        bit.checkUnsignedBitValue( STATUS_WIND_SHEAR, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_WIND_SHEAR, 61, 61 );
+    public void setStatusWindShear( int StatusWindShear ) {
+        bit.checkUnsignedBitValue( StatusWindShear, 1 );
+        bit.setUnsigned( m_asterix_data, StatusWindShear, 61, 61 );
 
         setFull();
     }
@@ -260,16 +260,16 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Wind Shear
      *
-     * @param WIND_SHEAR :Wind Shear
+     * @param WindShear :Wind Shear
      *     0   NIL
      *     1   LIGHT
      *     2   MODERATE
      *     3   SEVERE
      *         Legal value in [0..3]
      */
-    public void setWIND_SHEAR( int WIND_SHEAR ) {
-        bit.checkUnsignedBitValue( WIND_SHEAR, 2 );
-        bit.setUnsigned( m_asterix_data, WIND_SHEAR, 60, 59 );
+    public void setWindShear( int WindShear ) {
+        bit.checkUnsignedBitValue( WindShear, 2 );
+        bit.setUnsigned( m_asterix_data, WindShear, 60, 59 );
 
         setFull();
     }
@@ -279,14 +279,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Microburst
      *
-     * @param STATUS_MICROBURST :Status Microburst
+     * @param StatusMicroburst :Status Microburst
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_MICROBURST( int STATUS_MICROBURST ) {
-        bit.checkUnsignedBitValue( STATUS_MICROBURST, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_MICROBURST, 58, 58 );
+    public void setStatusMicroburst( int StatusMicroburst ) {
+        bit.checkUnsignedBitValue( StatusMicroburst, 1 );
+        bit.setUnsigned( m_asterix_data, StatusMicroburst, 58, 58 );
 
         setFull();
     }
@@ -315,14 +315,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Icing
      *
-     * @param STATUS_ICING :Status Icing
+     * @param StatusIcing :Status Icing
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_ICING( int STATUS_ICING ) {
-        bit.checkUnsignedBitValue( STATUS_ICING, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_ICING, 55, 55 );
+    public void setStatusIcing( int StatusIcing ) {
+        bit.checkUnsignedBitValue( StatusIcing, 1 );
+        bit.setUnsigned( m_asterix_data, StatusIcing, 55, 55 );
 
         setFull();
     }
@@ -351,14 +351,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Wake Vortex
      *
-     * @param STATUS_WAKE_VORTEX :Status Wake Vortex
+     * @param StatusWakeVortex :Status Wake Vortex
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_WAKE_VORTEX( int STATUS_WAKE_VORTEX ) {
-        bit.checkUnsignedBitValue( STATUS_WAKE_VORTEX, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_WAKE_VORTEX, 52, 52 );
+    public void setStatusWakeVortex( int StatusWakeVortex ) {
+        bit.checkUnsignedBitValue( StatusWakeVortex, 1 );
+        bit.setUnsigned( m_asterix_data, StatusWakeVortex, 52, 52 );
 
         setFull();
     }
@@ -368,16 +368,16 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Wake Vortex
      *
-     * @param WAKE_VORTEX :Wake Vortex
+     * @param WakeVortex :Wake Vortex
      *     0   NIL
      *     1   LIGHT
      *     2   MODERATE
      *     3   SEVERE
      *         Legal value in [0..3]
      */
-    public void setWAKE_VORTEX( int WAKE_VORTEX ) {
-        bit.checkUnsignedBitValue( WAKE_VORTEX, 2 );
-        bit.setUnsigned( m_asterix_data, WAKE_VORTEX, 51, 50 );
+    public void setWakeVortex( int WakeVortex ) {
+        bit.checkUnsignedBitValue( WakeVortex, 2 );
+        bit.setUnsigned( m_asterix_data, WakeVortex, 51, 50 );
 
         setFull();
     }
@@ -387,14 +387,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Static Air Temperature
      *
-     * @param STATUS_STATIC_AIR_TEMPERATURE :Status Static Air Temperature
+     * @param StatusStaticAirTemperature :Status Static Air Temperature
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_STATIC_AIR_TEMPERATURE( int STATUS_STATIC_AIR_TEMPERATURE ) {
-        bit.checkUnsignedBitValue( STATUS_STATIC_AIR_TEMPERATURE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_STATIC_AIR_TEMPERATURE, 49, 49 );
+    public void setStatusStaticAirTemperature( int StatusStaticAirTemperature ) {
+        bit.checkUnsignedBitValue( StatusStaticAirTemperature, 1 );
+        bit.setUnsigned( m_asterix_data, StatusStaticAirTemperature, 49, 49 );
 
         setFull();
     }
@@ -404,13 +404,13 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Static Air Temperature
      *
-     * @param STATIC_AIR_TEMPERATURE :Static Air Temperature
+     * @param StaticAirTemperature :Static Air Temperature
      *         LSB: 0.25 deg_C
      *         Legal value in [-512..511]
      */
-    public void setSTATIC_AIR_TEMPERATURE( int STATIC_AIR_TEMPERATURE ) {
-        bit.checkUnsignedBitValue( STATIC_AIR_TEMPERATURE, 10 );
-        bit.setUnsigned( m_asterix_data, STATIC_AIR_TEMPERATURE, 48, 39 );
+    public void setStaticAirTemperature( int StaticAirTemperature ) {
+        bit.checkUnsignedBitValue( StaticAirTemperature, 10 );
+        bit.setUnsigned( m_asterix_data, StaticAirTemperature, 48, 39 );
 
         setFull();
     }
@@ -420,14 +420,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Average Static Pressure
      *
-     * @param STATUS_AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @param StatusAverageStaticPressure :Status Average Static Pressure
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_AVERAGE_STATIC_PRESSURE( int STATUS_AVERAGE_STATIC_PRESSURE ) {
-        bit.checkUnsignedBitValue( STATUS_AVERAGE_STATIC_PRESSURE, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_AVERAGE_STATIC_PRESSURE, 38, 38 );
+    public void setStatusAverageStaticPressure( int StatusAverageStaticPressure ) {
+        bit.checkUnsignedBitValue( StatusAverageStaticPressure, 1 );
+        bit.setUnsigned( m_asterix_data, StatusAverageStaticPressure, 38, 38 );
 
         setFull();
     }
@@ -437,13 +437,13 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Average Static Pressure
      *
-     * @param AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @param AverageStaticPressure :Status Average Static Pressure
      *         LSB: 1 hPa
      *         Legal value in [0..2047]
      */
-    public void setAVERAGE_STATIC_PRESSURE( int AVERAGE_STATIC_PRESSURE ) {
-        bit.checkUnsignedBitValue( AVERAGE_STATIC_PRESSURE, 11 );
-        bit.setUnsigned( m_asterix_data, AVERAGE_STATIC_PRESSURE, 37, 27 );
+    public void setAverageStaticPressure( int AverageStaticPressure ) {
+        bit.checkUnsignedBitValue( AverageStaticPressure, 11 );
+        bit.setUnsigned( m_asterix_data, AverageStaticPressure, 37, 27 );
 
         setFull();
     }
@@ -453,14 +453,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Status Radio Height
      *
-     * @param STATUS_RADIO_HEIGHT :Status Radio Height
+     * @param StatusRadioHeight :Status Radio Height
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public void setSTATUS_RADIO_HEIGHT( int STATUS_RADIO_HEIGHT ) {
-        bit.checkUnsignedBitValue( STATUS_RADIO_HEIGHT, 1 );
-        bit.setUnsigned( m_asterix_data, STATUS_RADIO_HEIGHT, 26, 26 );
+    public void setStatusRadioHeight( int StatusRadioHeight ) {
+        bit.checkUnsignedBitValue( StatusRadioHeight, 1 );
+        bit.setUnsigned( m_asterix_data, StatusRadioHeight, 26, 26 );
 
         setFull();
     }
@@ -470,13 +470,13 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief setter for Radio Height
      *
-     * @param RADIO_HEIGHT :Radio Height
+     * @param RadioHeight :Radio Height
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public void setRADIO_HEIGHT( int RADIO_HEIGHT ) {
-        bit.checkUnsignedBitValue( RADIO_HEIGHT, 12 );
-        bit.setUnsigned( m_asterix_data, RADIO_HEIGHT, 25, 14 );
+    public void setRadioHeight( int RadioHeight ) {
+        bit.checkUnsignedBitValue( RadioHeight, 12 );
+        bit.setUnsigned( m_asterix_data, RadioHeight, 25, 14 );
 
         setFull();
     }
@@ -516,12 +516,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Turbulence
      *
-     * @return STATUS_TURBULENCE :Status Turbulence
+     * @return StatusTurbulence :Status Turbulence
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_TURBULENCE() {
+    public int getStatusTurbulence() {
         return ( int )bit.getUnsigned( m_asterix_data, 64, 64 );
     }
 
@@ -546,12 +546,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Wind Shear
      *
-     * @return STATUS_WIND_SHEAR :Status Wind Shear
+     * @return StatusWindShear :Status Wind Shear
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_WIND_SHEAR() {
+    public int getStatusWindShear() {
         return ( int )bit.getUnsigned( m_asterix_data, 61, 61 );
     }
 
@@ -560,14 +560,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Wind Shear
      *
-     * @return WIND_SHEAR :Wind Shear
+     * @return WindShear :Wind Shear
      *     0   NIL
      *     1   LIGHT
      *     2   MODERATE
      *     3   SEVERE
      *         Legal value in [0..3]
      */
-    public int getWIND_SHEAR() {
+    public int getWindShear() {
         return ( int )bit.getUnsigned( m_asterix_data, 60, 59 );
     }
 
@@ -576,12 +576,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Microburst
      *
-     * @return STATUS_MICROBURST :Status Microburst
+     * @return StatusMicroburst :Status Microburst
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_MICROBURST() {
+    public int getStatusMicroburst() {
         return ( int )bit.getUnsigned( m_asterix_data, 58, 58 );
     }
 
@@ -606,12 +606,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Icing
      *
-     * @return STATUS_ICING :Status Icing
+     * @return StatusIcing :Status Icing
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_ICING() {
+    public int getStatusIcing() {
         return ( int )bit.getUnsigned( m_asterix_data, 55, 55 );
     }
 
@@ -636,12 +636,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Wake Vortex
      *
-     * @return STATUS_WAKE_VORTEX :Status Wake Vortex
+     * @return StatusWakeVortex :Status Wake Vortex
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_WAKE_VORTEX() {
+    public int getStatusWakeVortex() {
         return ( int )bit.getUnsigned( m_asterix_data, 52, 52 );
     }
 
@@ -650,14 +650,14 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Wake Vortex
      *
-     * @return WAKE_VORTEX :Wake Vortex
+     * @return WakeVortex :Wake Vortex
      *     0   NIL
      *     1   LIGHT
      *     2   MODERATE
      *     3   SEVERE
      *         Legal value in [0..3]
      */
-    public int getWAKE_VORTEX() {
+    public int getWakeVortex() {
         return ( int )bit.getUnsigned( m_asterix_data, 51, 50 );
     }
 
@@ -666,12 +666,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Static Air Temperature
      *
-     * @return STATUS_STATIC_AIR_TEMPERATURE :Status Static Air Temperature
+     * @return StatusStaticAirTemperature :Status Static Air Temperature
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_STATIC_AIR_TEMPERATURE() {
+    public int getStatusStaticAirTemperature() {
         return ( int )bit.getUnsigned( m_asterix_data, 49, 49 );
     }
 
@@ -680,11 +680,11 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Static Air Temperature
      *
-     * @return STATIC_AIR_TEMPERATURE :Static Air Temperature
+     * @return StaticAirTemperature :Static Air Temperature
      *         LSB: 0.25 deg_C
      *         Legal value in [-512..511]
      */
-    public int getSTATIC_AIR_TEMPERATURE() {
+    public int getStaticAirTemperature() {
         return ( int )bit.getSigned( m_asterix_data, 48, 39 );
     }
 
@@ -693,12 +693,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Average Static Pressure
      *
-     * @return STATUS_AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @return StatusAverageStaticPressure :Status Average Static Pressure
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_AVERAGE_STATIC_PRESSURE() {
+    public int getStatusAverageStaticPressure() {
         return ( int )bit.getUnsigned( m_asterix_data, 38, 38 );
     }
 
@@ -707,11 +707,11 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Average Static Pressure
      *
-     * @return AVERAGE_STATIC_PRESSURE :Status Average Static Pressure
+     * @return AverageStaticPressure :Status Average Static Pressure
      *         LSB: 1 hPa
      *         Legal value in [0..2047]
      */
-    public int getAVERAGE_STATIC_PRESSURE() {
+    public int getAverageStaticPressure() {
         return ( int )bit.getUnsigned( m_asterix_data, 37, 27 );
     }
 
@@ -720,12 +720,12 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Status Radio Height
      *
-     * @return STATUS_RADIO_HEIGHT :Status Radio Height
+     * @return StatusRadioHeight :Status Radio Height
      *     0   Invalid
      *     1   Valid
      *         Legal value in [0..1]
      */
-    public int getSTATUS_RADIO_HEIGHT() {
+    public int getStatusRadioHeight() {
         return ( int )bit.getUnsigned( m_asterix_data, 26, 26 );
     }
 
@@ -734,11 +734,11 @@ public class CBDS_45_MeteorologicalHazardReport implements UapBasedChild<CBDS_45
     /**
      * @brief getter for Radio Height
      *
-     * @return RADIO_HEIGHT :Radio Height
+     * @return RadioHeight :Radio Height
      *         LSB: 16 ft
      *         Legal value in [0..4095]
      */
-    public int getRADIO_HEIGHT() {
+    public int getRadioHeight() {
         return ( int )bit.getUnsigned( m_asterix_data, 25, 14 );
     }
 

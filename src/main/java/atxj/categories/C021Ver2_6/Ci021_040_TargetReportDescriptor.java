@@ -133,9 +133,9 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
         new variableFixedItem(1),
         /**
          * Data structure Fixed #3
-         * TBC_EP: Total Bits Corrected - Populated Bit
+         * TbcEp: Total Bits Corrected - Populated Bit
          *      Bits 8-8
-         * TBC_VALUE: Total Bits Corrected - vALUE
+         * TbcValue: Total Bits Corrected - vALUE
          *      Bits 7-2
          * FX4: Extension Indicator
          *      Bits 1-1
@@ -634,14 +634,14 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
     /**
      * @brief setter for Total Bits Corrected - Populated Bit
      *
-     * @param TBC_EP :Total Bits Corrected - Populated Bit
+     * @param TbcEp :Total Bits Corrected - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public void setTBC_EP( int TBC_EP ) {
-        bit.checkUnsignedBitValue( TBC_EP, 1 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, TBC_EP, 8, 8 );
+    public void setTbcEp( int TbcEp ) {
+        bit.checkUnsignedBitValue( TbcEp, 1 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, TbcEp, 8, 8 );
         setFX( 3 );
     }
 
@@ -650,12 +650,12 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
     /**
      * @brief setter for Total Bits Corrected - vALUE
      *
-     * @param TBC_VALUE :Total Bits Corrected - vALUE
+     * @param TbcValue :Total Bits Corrected - vALUE
      *         Legal value in [0..63]
      */
-    public void setTBC_VALUE( int TBC_VALUE ) {
-        bit.checkUnsignedBitValue( TBC_VALUE, 6 );
-        bit.setUnsigned( m_setter[3].m_asterix_data, TBC_VALUE, 7, 2 );
+    public void setTbcValue( int TbcValue ) {
+        bit.checkUnsignedBitValue( TbcValue, 6 );
+        bit.setUnsigned( m_setter[3].m_asterix_data, TbcValue, 7, 2 );
         setFX( 3 );
     }
 
@@ -952,12 +952,12 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
     /**
      * @brief getter for Total Bits Corrected - Populated Bit
      *
-     * @return TBC_EP :Total Bits Corrected - Populated Bit
+     * @return TbcEp :Total Bits Corrected - Populated Bit
      *     0   Element not populated
      *     1   Element populated
      *         Legal value in [0..1]
      */
-    public int getTBC_EP() {
+    public int getTbcEp() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 8, 8 );
     }
 
@@ -966,10 +966,10 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
     /**
      * @brief getter for Total Bits Corrected - vALUE
      *
-     * @return TBC_VALUE :Total Bits Corrected - vALUE
+     * @return TbcValue :Total Bits Corrected - vALUE
      *         Legal value in [0..63]
      */
-    public int getTBC_VALUE() {
+    public int getTbcValue() {
         return ( int )bit.getUnsigned( m_setter[3].m_asterix_data, 7, 2 );
     }
 

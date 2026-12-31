@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C010Ver1_1;
 
@@ -93,53 +93,53 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for DRHO
+        // Test for DeltaRho
 // test for minimum value
-        item.setDRHO(-128);
-        assertEquals( item.getDRHO(), -128 );
+        item.setDeltaRho(-128);
+        assertEquals( item.getDeltaRho(), -128 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDTHETA(), 0 );
+        assertEquals( item.getDeltaTheta(), 0 );
 // test for maximum value
-        item.setDRHO(127);
-        assertEquals( item.getDRHO(), 127 );
+        item.setDeltaRho(127);
+        assertEquals( item.getDeltaRho(), 127 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDTHETA(), 0 );
+        assertEquals( item.getDeltaTheta(), 0 );
 
 // test for zero value
-        item.setDRHO(0);
-        assertEquals( item.getDRHO(), 0 );
+        item.setDeltaRho(0);
+        assertEquals( item.getDeltaRho(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDTHETA(), 0 );
+        assertEquals( item.getDeltaTheta(), 0 );
 
         item.clear();
-// End test for DRHO
+// End test for DeltaRho
 
-// Test for DTHETA
+// Test for DeltaTheta
 // test for minimum value
-        item.setDTHETA(-128);
-        assertEquals( item.getDTHETA(), -128 );
+        item.setDeltaTheta(-128);
+        assertEquals( item.getDeltaTheta(), -128 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDRHO(), 0 );
+        assertEquals( item.getDeltaRho(), 0 );
 // test for maximum value
-        item.setDTHETA(127);
-        assertEquals( item.getDTHETA(), 127 );
+        item.setDeltaTheta(127);
+        assertEquals( item.getDeltaTheta(), 127 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDRHO(), 0 );
+        assertEquals( item.getDeltaRho(), 0 );
 
 // test for zero value
-        item.setDTHETA(0);
-        assertEquals( item.getDTHETA(), 0 );
+        item.setDeltaTheta(0);
+        assertEquals( item.getDeltaTheta(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getDRHO(), 0 );
+        assertEquals( item.getDeltaRho(), 0 );
 
         item.clear();
-// End test for DTHETA
+// End test for DeltaTheta
 
     }
 
@@ -158,29 +158,29 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for DRHO
+        // Test for DeltaRho
 // test for maximum value
-        item.setDRHO(127);
-        assertEquals( item.getDRHO(), 127 );
+        item.setDeltaRho(127);
+        assertEquals( item.getDeltaRho(), 127 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DRHO
+// End test for DeltaRho
 
-// Test for DTHETA
+// Test for DeltaTheta
 // test for maximum value
-        item.setDTHETA(127);
-        assertEquals( item.getDTHETA(), 127 );
+        item.setDeltaTheta(127);
+        assertEquals( item.getDeltaTheta(), 127 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for DTHETA
+// End test for DeltaTheta
 
     }
 
@@ -200,33 +200,33 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for DRHO
+// Test for DeltaRho
 // test for maximum value
-        item.setDRHO(127);
-        assertEquals( item.getDRHO(), 127 );
+        item.setDeltaRho(127);
+        assertEquals( item.getDeltaRho(), 127 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "7f 00" );
         item.clear();
-// End test for DRHO
+// End test for DeltaRho
 
-// Test for DTHETA
+// Test for DeltaTheta
 // test for maximum value
-        item.setDTHETA(127);
-        assertEquals( item.getDTHETA(), 127 );
+        item.setDeltaTheta(127);
+        assertEquals( item.getDeltaTheta(), 127 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 7f" );
         item.clear();
-// End test for DTHETA
+// End test for DeltaTheta
 
         // test for serialize overflow
         serial.reset();
         // test for maximum value
-        item.setDTHETA(127);
-        assertEquals( item.getDTHETA(), 127 );
+        item.setDeltaTheta(127);
+        assertEquals( item.getDeltaTheta(), 127 );
         assertEquals( item.isEmpty(), false );
 
         item.serialize(serial);
@@ -261,10 +261,10 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of DRHO
-        assertEquals( item.getDRHO(), 0 );
-// verify the content of DTHETA
-        assertEquals( item.getDTHETA(), 0 );
+// verify the content of DeltaRho
+        assertEquals( item.getDeltaRho(), 0 );
+// verify the content of DeltaTheta
+        assertEquals( item.getDeltaTheta(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -281,10 +281,10 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of DRHO
-        assertEquals( item.getDRHO(), 127);
-// verify the content of DTHETA
-        assertEquals( item.getDTHETA(), 127);
+// verify the content of DeltaRho
+        assertEquals( item.getDeltaRho(), 127);
+// verify the content of DeltaTheta
+        assertEquals( item.getDeltaTheta(), 127);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -312,8 +312,8 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setDRHO(126 );
-        item_src.setDTHETA(125 );
+        item_src.setDeltaRho(126 );
+        item_src.setDeltaTheta(125 );
 
         assertEquals(item_src.isEmpty(), false);
 
@@ -329,10 +329,10 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of DRHO
-        assertEquals( item_dst.getDRHO(), 126);
-// verify the content of DTHETA
-        assertEquals( item_dst.getDTHETA(), 125);
+        // verify the content of DeltaRho
+        assertEquals( item_dst.getDeltaRho(), 126);
+// verify the content of DeltaTheta
+        assertEquals( item_dst.getDeltaTheta(), 125);
 
         // Verify that clearing the item_dst, the UAP does not change
         item_dst.clear();
@@ -372,8 +372,8 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setDRHO(116 );
-        item_src.setDTHETA(115 );
+        item_src.setDeltaRho(116 );
+        item_src.setDeltaTheta(115 );
 
         assertEquals(item_src.isEmpty(), false);
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -382,10 +382,10 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
         // Copy
         Ci010_280_SpecialPurposeRepetition item_dst = new Ci010_280_SpecialPurposeRepetition(item_src);
 
-        // verify the content of DRHO
-        assertEquals( item_dst.getDRHO(), 116);
-// verify the content of DTHETA
-        assertEquals( item_dst.getDTHETA(), 115);
+        // verify the content of DeltaRho
+        assertEquals( item_dst.getDeltaRho(), 116);
+// verify the content of DeltaTheta
+        assertEquals( item_dst.getDeltaTheta(), 115);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();
@@ -409,6 +409,50 @@ public class tstCi010_280_SpecialPurposeRepetition implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci010_280_SpecialPurposeRepetition.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci010_280_SpecialPurposeRepetition item = new Ci010_280_SpecialPurposeRepetition();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of DeltaRho
+        assertEquals( item.getDeltaRho(), 0 );
+// verify the content of DeltaTheta
+        assertEquals( item.getDeltaTheta(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "7f 7f" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of DeltaRho
+        assertEquals( item.getDeltaRho(), 127);
+// verify the content of DeltaTheta
+        assertEquals( item.getDeltaTheta(), 127);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

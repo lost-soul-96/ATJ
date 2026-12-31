@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.CBDSVer1_0;
 
@@ -93,40 +93,40 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for RA_STATUS
+        // Test for RaStatus
 // test for minimum value
-        item.setRA_STATUS(0);
-        assertEquals( item.getRA_STATUS(), 0 );
+        item.setRaStatus(0);
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setRA_STATUS(1);
-        assertEquals( item.getRA_STATUS(), 1 );
+        item.setRaStatus(1);
+        assertEquals( item.getRaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for RA_STATUS
+// End test for RaStatus
 
 // Test for RA
 // test for minimum value
@@ -134,14 +134,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getRA(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -149,14 +149,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getRA(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
@@ -165,54 +165,54 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getRA(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for RA
 
-// Test for TTA_STATUS
+// Test for TtaStatus
 // test for minimum value
-        item.setTTA_STATUS(0);
-        assertEquals( item.getTTA_STATUS(), 0 );
+        item.setTtaStatus(0);
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setTTA_STATUS(1);
-        assertEquals( item.getTTA_STATUS(), 1 );
+        item.setTtaStatus(1);
+        assertEquals( item.getTtaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for TTA_STATUS
+// End test for TtaStatus
 
 // Test for TTA
 // test for minimum value
@@ -220,14 +220,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTTA(), -1024 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -235,14 +235,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTTA(), 1023 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
@@ -251,54 +251,54 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTTA(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for TTA
 
-// Test for GS_STATUS
+// Test for GsStatus
 // test for minimum value
-        item.setGS_STATUS(0);
-        assertEquals( item.getGS_STATUS(), 0 );
+        item.setGsStatus(0);
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setGS_STATUS(1);
-        assertEquals( item.getGS_STATUS(), 1 );
+        item.setGsStatus(1);
+        assertEquals( item.getGsStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for GS_STATUS
+// End test for GsStatus
 
 // Test for GS
 // test for minimum value
@@ -306,14 +306,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getGS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -321,54 +321,54 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getGS(), 1023 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for GS
 
-// Test for TAR_STATUS
+// Test for TarStatus
 // test for minimum value
-        item.setTAR_STATUS(0);
-        assertEquals( item.getTAR_STATUS(), 0 );
+        item.setTarStatus(0);
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setTAR_STATUS(1);
-        assertEquals( item.getTAR_STATUS(), 1 );
+        item.setTarStatus(1);
+        assertEquals( item.getTarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for TAR_STATUS
+// End test for TarStatus
 
 // Test for TAR
 // test for minimum value
@@ -376,14 +376,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTAR(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
@@ -391,14 +391,14 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTAR(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
@@ -407,54 +407,54 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTAR(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for TAR
 
-// Test for TAS_STATUS
+// Test for TasStatus
 // test for minimum value
-        item.setTAS_STATUS(0);
-        assertEquals( item.getTAS_STATUS(), 0 );
+        item.setTasStatus(0);
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setTAS_STATUS(1);
-        assertEquals( item.getTAS_STATUS(), 1 );
+        item.setTasStatus(1);
+        assertEquals( item.getTasStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for TAS_STATUS
+// End test for TasStatus
 
 // Test for TAS
 // test for minimum value
@@ -462,30 +462,30 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTAS(), -512 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setTAS(511);
         assertEquals( item.getTAS(), 511 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 
 // test for zero value
@@ -493,15 +493,15 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getTAS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -513,30 +513,30 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertEquals( item.getBDS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
 // test for maximum value
         item.setBDS(255);
         assertEquals( item.getBDS(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getRA_STATUS(), 0 );
+        assertEquals( item.getRaStatus(), 0 );
         assertEquals( item.getRA(), 0 );
-        assertEquals( item.getTTA_STATUS(), 0 );
+        assertEquals( item.getTtaStatus(), 0 );
         assertEquals( item.getTTA(), 0 );
-        assertEquals( item.getGS_STATUS(), 0 );
+        assertEquals( item.getGsStatus(), 0 );
         assertEquals( item.getGS(), 0 );
-        assertEquals( item.getTAR_STATUS(), 0 );
+        assertEquals( item.getTarStatus(), 0 );
         assertEquals( item.getTAR(), 0 );
-        assertEquals( item.getTAS_STATUS(), 0 );
+        assertEquals( item.getTasStatus(), 0 );
         assertEquals( item.getTAS(), 0 );
 
         item.clear();
@@ -559,17 +559,17 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for RA_STATUS
+        // Test for RaStatus
 // test for maximum value
-        item.setRA_STATUS(1);
-        assertEquals( item.getRA_STATUS(), 1 );
+        item.setRaStatus(1);
+        assertEquals( item.getRaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for RA_STATUS
+// End test for RaStatus
 
 // Test for RA
 // test for maximum value
@@ -583,17 +583,17 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for RA
 
-// Test for TTA_STATUS
+// Test for TtaStatus
 // test for maximum value
-        item.setTTA_STATUS(1);
-        assertEquals( item.getTTA_STATUS(), 1 );
+        item.setTtaStatus(1);
+        assertEquals( item.getTtaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TTA_STATUS
+// End test for TtaStatus
 
 // Test for TTA
 // test for maximum value
@@ -607,17 +607,17 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for TTA
 
-// Test for GS_STATUS
+// Test for GsStatus
 // test for maximum value
-        item.setGS_STATUS(1);
-        assertEquals( item.getGS_STATUS(), 1 );
+        item.setGsStatus(1);
+        assertEquals( item.getGsStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for GS_STATUS
+// End test for GsStatus
 
 // Test for GS
 // test for maximum value
@@ -631,17 +631,17 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for GS
 
-// Test for TAR_STATUS
+// Test for TarStatus
 // test for maximum value
-        item.setTAR_STATUS(1);
-        assertEquals( item.getTAR_STATUS(), 1 );
+        item.setTarStatus(1);
+        assertEquals( item.getTarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TAR_STATUS
+// End test for TarStatus
 
 // Test for TAR
 // test for maximum value
@@ -655,17 +655,17 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for TAR
 
-// Test for TAS_STATUS
+// Test for TasStatus
 // test for maximum value
-        item.setTAS_STATUS(1);
-        assertEquals( item.getTAS_STATUS(), 1 );
+        item.setTasStatus(1);
+        assertEquals( item.getTasStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TAS_STATUS
+// End test for TasStatus
 
 // Test for TAS
 // test for maximum value
@@ -709,16 +709,16 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for RA_STATUS
+// Test for RaStatus
 // test for maximum value
-        item.setRA_STATUS(1);
-        assertEquals( item.getRA_STATUS(), 1 );
+        item.setRaStatus(1);
+        assertEquals( item.getRaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00" );
         item.clear();
-// End test for RA_STATUS
+// End test for RaStatus
 
 // Test for RA
 // test for maximum value
@@ -731,16 +731,16 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.clear();
 // End test for RA
 
-// Test for TTA_STATUS
+// Test for TtaStatus
 // test for maximum value
-        item.setTTA_STATUS(1);
-        assertEquals( item.getTTA_STATUS(), 1 );
+        item.setTtaStatus(1);
+        assertEquals( item.getTtaStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 10 00 00 00 00 00 00" );
         item.clear();
-// End test for TTA_STATUS
+// End test for TtaStatus
 
 // Test for TTA
 // test for maximum value
@@ -753,16 +753,16 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.clear();
 // End test for TTA
 
-// Test for GS_STATUS
+// Test for GsStatus
 // test for maximum value
-        item.setGS_STATUS(1);
-        assertEquals( item.getGS_STATUS(), 1 );
+        item.setGsStatus(1);
+        assertEquals( item.getGsStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 01 00 00 00 00 00" );
         item.clear();
-// End test for GS_STATUS
+// End test for GsStatus
 
 // Test for GS
 // test for maximum value
@@ -775,16 +775,16 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.clear();
 // End test for GS
 
-// Test for TAR_STATUS
+// Test for TarStatus
 // test for maximum value
-        item.setTAR_STATUS(1);
-        assertEquals( item.getTAR_STATUS(), 1 );
+        item.setTarStatus(1);
+        assertEquals( item.getTarStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 20 00 00 00" );
         item.clear();
-// End test for TAR_STATUS
+// End test for TarStatus
 
 // Test for TAR
 // test for maximum value
@@ -797,16 +797,16 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.clear();
 // End test for TAR
 
-// Test for TAS_STATUS
+// Test for TasStatus
 // test for maximum value
-        item.setTAS_STATUS(1);
-        assertEquals( item.getTAS_STATUS(), 1 );
+        item.setTasStatus(1);
+        assertEquals( item.getTasStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 04 00 00" );
         item.clear();
-// End test for TAS_STATUS
+// End test for TasStatus
 
 // Test for TAS
 // test for maximum value
@@ -869,24 +869,24 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of RA_STATUS
-        assertEquals( item.getRA_STATUS(), 0 );
+// verify the content of RaStatus
+        assertEquals( item.getRaStatus(), 0 );
 // verify the content of RA
         assertEquals( item.getRA(), 0 );
-// verify the content of TTA_STATUS
-        assertEquals( item.getTTA_STATUS(), 0 );
+// verify the content of TtaStatus
+        assertEquals( item.getTtaStatus(), 0 );
 // verify the content of TTA
         assertEquals( item.getTTA(), 0 );
-// verify the content of GS_STATUS
-        assertEquals( item.getGS_STATUS(), 0 );
+// verify the content of GsStatus
+        assertEquals( item.getGsStatus(), 0 );
 // verify the content of GS
         assertEquals( item.getGS(), 0 );
-// verify the content of TAR_STATUS
-        assertEquals( item.getTAR_STATUS(), 0 );
+// verify the content of TarStatus
+        assertEquals( item.getTarStatus(), 0 );
 // verify the content of TAR
         assertEquals( item.getTAR(), 0 );
-// verify the content of TAS_STATUS
-        assertEquals( item.getTAS_STATUS(), 0 );
+// verify the content of TasStatus
+        assertEquals( item.getTasStatus(), 0 );
 // verify the content of TAS
         assertEquals( item.getTAS(), 0 );
 // verify the content of BDS
@@ -907,24 +907,24 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of RA_STATUS
-        assertEquals( item.getRA_STATUS(), 1);
+// verify the content of RaStatus
+        assertEquals( item.getRaStatus(), 1);
 // verify the content of RA
         assertEquals( item.getRA(), 511);
-// verify the content of TTA_STATUS
-        assertEquals( item.getTTA_STATUS(), 1);
+// verify the content of TtaStatus
+        assertEquals( item.getTtaStatus(), 1);
 // verify the content of TTA
         assertEquals( item.getTTA(), 1023);
-// verify the content of GS_STATUS
-        assertEquals( item.getGS_STATUS(), 1);
+// verify the content of GsStatus
+        assertEquals( item.getGsStatus(), 1);
 // verify the content of GS
         assertEquals( item.getGS(), 1023);
-// verify the content of TAR_STATUS
-        assertEquals( item.getTAR_STATUS(), 1);
+// verify the content of TarStatus
+        assertEquals( item.getTarStatus(), 1);
 // verify the content of TAR
         assertEquals( item.getTAR(), 511);
-// verify the content of TAS_STATUS
-        assertEquals( item.getTAS_STATUS(), 1);
+// verify the content of TasStatus
+        assertEquals( item.getTasStatus(), 1);
 // verify the content of TAS
         assertEquals( item.getTAS(), 511);
 // verify the content of BDS
@@ -956,15 +956,15 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setRA_STATUS(1 );
+        item_src.setRaStatus(1 );
         item_src.setRA(510 );
-        item_src.setTTA_STATUS(1 );
+        item_src.setTtaStatus(1 );
         item_src.setTTA(1021 );
-        item_src.setGS_STATUS(1 );
+        item_src.setGsStatus(1 );
         item_src.setGS(1020 );
-        item_src.setTAR_STATUS(1 );
+        item_src.setTarStatus(1 );
         item_src.setTAR(507 );
-        item_src.setTAS_STATUS(1 );
+        item_src.setTasStatus(1 );
         item_src.setTAS(506 );
         item_src.setBDS(249 );
 
@@ -982,24 +982,24 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of RA_STATUS
-        assertEquals( item_dst.getRA_STATUS(), 1);
+        // verify the content of RaStatus
+        assertEquals( item_dst.getRaStatus(), 1);
 // verify the content of RA
         assertEquals( item_dst.getRA(), 510);
-// verify the content of TTA_STATUS
-        assertEquals( item_dst.getTTA_STATUS(), 1);
+// verify the content of TtaStatus
+        assertEquals( item_dst.getTtaStatus(), 1);
 // verify the content of TTA
         assertEquals( item_dst.getTTA(), 1021);
-// verify the content of GS_STATUS
-        assertEquals( item_dst.getGS_STATUS(), 1);
+// verify the content of GsStatus
+        assertEquals( item_dst.getGsStatus(), 1);
 // verify the content of GS
         assertEquals( item_dst.getGS(), 1020);
-// verify the content of TAR_STATUS
-        assertEquals( item_dst.getTAR_STATUS(), 1);
+// verify the content of TarStatus
+        assertEquals( item_dst.getTarStatus(), 1);
 // verify the content of TAR
         assertEquals( item_dst.getTAR(), 507);
-// verify the content of TAS_STATUS
-        assertEquals( item_dst.getTAS_STATUS(), 1);
+// verify the content of TasStatus
+        assertEquals( item_dst.getTasStatus(), 1);
 // verify the content of TAS
         assertEquals( item_dst.getTAS(), 506);
 // verify the content of BDS
@@ -1043,15 +1043,15 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setRA_STATUS(1 );
+        item_src.setRaStatus(1 );
         item_src.setRA(500 );
-        item_src.setTTA_STATUS(1 );
+        item_src.setTtaStatus(1 );
         item_src.setTTA(1011 );
-        item_src.setGS_STATUS(1 );
+        item_src.setGsStatus(1 );
         item_src.setGS(1010 );
-        item_src.setTAR_STATUS(1 );
+        item_src.setTarStatus(1 );
         item_src.setTAR(497 );
-        item_src.setTAS_STATUS(1 );
+        item_src.setTasStatus(1 );
         item_src.setTAS(496 );
         item_src.setBDS(239 );
 
@@ -1062,24 +1062,24 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
         // Copy
         CBDS_50_TrackAndTurnReport item_dst = new CBDS_50_TrackAndTurnReport(item_src);
 
-        // verify the content of RA_STATUS
-        assertEquals( item_dst.getRA_STATUS(), 1);
+        // verify the content of RaStatus
+        assertEquals( item_dst.getRaStatus(), 1);
 // verify the content of RA
         assertEquals( item_dst.getRA(), 500);
-// verify the content of TTA_STATUS
-        assertEquals( item_dst.getTTA_STATUS(), 1);
+// verify the content of TtaStatus
+        assertEquals( item_dst.getTtaStatus(), 1);
 // verify the content of TTA
         assertEquals( item_dst.getTTA(), 1011);
-// verify the content of GS_STATUS
-        assertEquals( item_dst.getGS_STATUS(), 1);
+// verify the content of GsStatus
+        assertEquals( item_dst.getGsStatus(), 1);
 // verify the content of GS
         assertEquals( item_dst.getGS(), 1010);
-// verify the content of TAR_STATUS
-        assertEquals( item_dst.getTAR_STATUS(), 1);
+// verify the content of TarStatus
+        assertEquals( item_dst.getTarStatus(), 1);
 // verify the content of TAR
         assertEquals( item_dst.getTAR(), 497);
-// verify the content of TAS_STATUS
-        assertEquals( item_dst.getTAS_STATUS(), 1);
+// verify the content of TasStatus
+        assertEquals( item_dst.getTasStatus(), 1);
 // verify the content of TAS
         assertEquals( item_dst.getTAS(), 496);
 // verify the content of BDS
@@ -1107,6 +1107,86 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(CBDS_50_TrackAndTurnReport.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final CBDS_50_TrackAndTurnReport item = new CBDS_50_TrackAndTurnReport();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of RaStatus
+        assertEquals( item.getRaStatus(), 0 );
+// verify the content of RA
+        assertEquals( item.getRA(), 0 );
+// verify the content of TtaStatus
+        assertEquals( item.getTtaStatus(), 0 );
+// verify the content of TTA
+        assertEquals( item.getTTA(), 0 );
+// verify the content of GsStatus
+        assertEquals( item.getGsStatus(), 0 );
+// verify the content of GS
+        assertEquals( item.getGS(), 0 );
+// verify the content of TarStatus
+        assertEquals( item.getTarStatus(), 0 );
+// verify the content of TAR
+        assertEquals( item.getTAR(), 0 );
+// verify the content of TasStatus
+        assertEquals( item.getTasStatus(), 0 );
+// verify the content of TAS
+        assertEquals( item.getTAS(), 0 );
+// verify the content of BDS
+        assertEquals( item.getBDS(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "bf f7 ff ff ef fd ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of RaStatus
+        assertEquals( item.getRaStatus(), 1);
+// verify the content of RA
+        assertEquals( item.getRA(), 511);
+// verify the content of TtaStatus
+        assertEquals( item.getTtaStatus(), 1);
+// verify the content of TTA
+        assertEquals( item.getTTA(), 1023);
+// verify the content of GsStatus
+        assertEquals( item.getGsStatus(), 1);
+// verify the content of GS
+        assertEquals( item.getGS(), 1023);
+// verify the content of TarStatus
+        assertEquals( item.getTarStatus(), 1);
+// verify the content of TAR
+        assertEquals( item.getTAR(), 511);
+// verify the content of TasStatus
+        assertEquals( item.getTasStatus(), 1);
+// verify the content of TAS
+        assertEquals( item.getTAS(), 511);
+// verify the content of BDS
+        assertEquals( item.getBDS(), 255);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

@@ -1,4 +1,4 @@
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.C021Ver2_1;
 
@@ -108,12 +108,12 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
@@ -127,55 +127,55 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
         item.clear();
 // End test for POA
 
-// Test for CDTI_S
+// Test for CdtiS
 // test for maximum value
-        item.setCDTI_S(1);
-        assertEquals( item.getCDTI_S(), 1 );
+        item.setCdtiS(1);
+        assertEquals( item.getCdtiS(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
         item.clear();
-// End test for CDTI_S
+// End test for CdtiS
 
-// Test for B2_low
+// Test for B2Low
 // test for maximum value
-        item.setB2_low(1);
-        assertEquals( item.getB2_low(), 1 );
+        item.setB2Low(1);
+        assertEquals( item.getB2Low(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
         item.clear();
-// End test for B2_low
+// End test for B2Low
 
 // Test for RAS
 // test for maximum value
@@ -185,11 +185,11 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
@@ -204,11 +204,11 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getSpare2(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), false);
 
@@ -223,27 +223,27 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
-        assertEquals( item.getlength_width(), 0 );
+        assertEquals( item.getLengthWidth(), 0 );
 // check the value of FX bits
         assertEquals( item.isFX1Set(), true);
 
         item.clear();
 // End test for Spare2
 
-// Test for length_width
+// Test for LengthWidth
 // test for maximum value
-        item.setlength_width(15);
-        assertEquals( item.getlength_width(), 15 );
+        item.setLengthWidth(15);
+        assertEquals( item.getLengthWidth(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
         assertEquals( item.getSpare1(), 0 );
         assertEquals( item.getPOA(), 0 );
-        assertEquals( item.getCDTI_S(), 0 );
-        assertEquals( item.getB2_low(), 0 );
+        assertEquals( item.getCdtiS(), 0 );
+        assertEquals( item.getB2Low(), 0 );
         assertEquals( item.getRAS(), 0 );
         assertEquals( item.getIDENT(), 0 );
         assertEquals( item.getSpare2(), 0 );
@@ -251,7 +251,7 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item.isFX1Set(), true);
 
         item.clear();
-// End test for length_width
+// End test for LengthWidth
 
     }
 
@@ -295,29 +295,29 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for POA
 
-// Test for CDTI_S
+// Test for CdtiS
 // test for maximum value
-        item.setCDTI_S(1);
-        assertEquals( item.getCDTI_S(), 1 );
+        item.setCdtiS(1);
+        assertEquals( item.getCdtiS(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for CDTI_S
+// End test for CdtiS
 
-// Test for B2_low
+// Test for B2Low
 // test for maximum value
-        item.setB2_low(1);
-        assertEquals( item.getB2_low(), 1 );
+        item.setB2Low(1);
+        assertEquals( item.getB2Low(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for B2_low
+// End test for B2Low
 
 // Test for RAS
 // test for maximum value
@@ -355,17 +355,17 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for Spare2
 
-// Test for length_width
+// Test for LengthWidth
 // test for maximum value
-        item.setlength_width(15);
-        assertEquals( item.getlength_width(), 15 );
+        item.setLengthWidth(15);
+        assertEquals( item.getLengthWidth(), 15 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for length_width
+// End test for LengthWidth
 
     }
 
@@ -408,27 +408,27 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         item.clear();
 // End test for POA
 
-// Test for CDTI_S
+// Test for CdtiS
 // test for maximum value
-        item.setCDTI_S(1);
-        assertEquals( item.getCDTI_S(), 1 );
+        item.setCdtiS(1);
+        assertEquals( item.getCdtiS(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "10" );
         item.clear();
-// End test for CDTI_S
+// End test for CdtiS
 
-// Test for B2_low
+// Test for B2Low
 // test for maximum value
-        item.setB2_low(1);
-        assertEquals( item.getB2_low(), 1 );
+        item.setB2Low(1);
+        assertEquals( item.getB2Low(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "08" );
         item.clear();
-// End test for B2_low
+// End test for B2Low
 
 // Test for RAS
 // test for maximum value
@@ -463,16 +463,16 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         item.clear();
 // End test for Spare2
 
-// Test for length_width
+// Test for LengthWidth
 // test for maximum value
-        item.setlength_width(15);
-        assertEquals( item.getlength_width(), 15 );
+        item.setLengthWidth(15);
+        assertEquals( item.getLengthWidth(), 15 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "01 0f" );
         item.clear();
-// End test for length_width
+// End test for LengthWidth
 
         // test for serialize overflow
         serial.reset();
@@ -515,18 +515,18 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item.getSpare1(), 0 );
 // verify the content of POA
         assertEquals( item.getPOA(), 0 );
-// verify the content of CDTI_S
-        assertEquals( item.getCDTI_S(), 0 );
-// verify the content of B2_low
-        assertEquals( item.getB2_low(), 0 );
+// verify the content of CdtiS
+        assertEquals( item.getCdtiS(), 0 );
+// verify the content of B2Low
+        assertEquals( item.getB2Low(), 0 );
 // verify the content of RAS
         assertEquals( item.getRAS(), 0 );
 // verify the content of IDENT
         assertEquals( item.getIDENT(), 0 );
 // verify the content of Spare2
         assertEquals( item.getSpare2(), 0 );
-// verify the content of length_width
-        assertEquals( item.getlength_width(), 0 );
+// verify the content of LengthWidth
+        assertEquals( item.getLengthWidth(), 0 );
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -547,18 +547,18 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item.getSpare1(), 3);
 // verify the content of POA
         assertEquals( item.getPOA(), 1);
-// verify the content of CDTI_S
-        assertEquals( item.getCDTI_S(), 1);
-// verify the content of B2_low
-        assertEquals( item.getB2_low(), 1);
+// verify the content of CdtiS
+        assertEquals( item.getCdtiS(), 1);
+// verify the content of B2Low
+        assertEquals( item.getB2Low(), 1);
 // verify the content of RAS
         assertEquals( item.getRAS(), 1);
 // verify the content of IDENT
         assertEquals( item.getIDENT(), 1);
 // verify the content of Spare2
         assertEquals( item.getSpare2(), 15);
-// verify the content of length_width
-        assertEquals( item.getlength_width(), 15);
+// verify the content of LengthWidth
+        assertEquals( item.getLengthWidth(), 15);
 // verify that UAP has been set
         assertEquals( m_uap.isEmpty(), false );
 
@@ -588,12 +588,12 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         // set the item
         item_src.setSpare1(3 );
         item_src.setPOA(1 );
-        item_src.setCDTI_S(1 );
-        item_src.setB2_low(1 );
+        item_src.setCdtiS(1 );
+        item_src.setB2Low(1 );
         item_src.setRAS(1 );
         item_src.setIDENT(1 );
         item_src.setSpare2(15 );
-        item_src.setlength_width(15 );
+        item_src.setLengthWidth(15 );
 
         assertEquals( item_src.isEmpty(), false );
 
@@ -613,18 +613,18 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item_dst.getSpare1(), 3);
 // verify the content of POA
         assertEquals( item_dst.getPOA(), 1);
-// verify the content of CDTI_S
-        assertEquals( item_dst.getCDTI_S(), 1);
-// verify the content of B2_low
-        assertEquals( item_dst.getB2_low(), 1);
+// verify the content of CdtiS
+        assertEquals( item_dst.getCdtiS(), 1);
+// verify the content of B2Low
+        assertEquals( item_dst.getB2Low(), 1);
 // verify the content of RAS
         assertEquals( item_dst.getRAS(), 1);
 // verify the content of IDENT
         assertEquals( item_dst.getIDENT(), 1);
 // verify the content of Spare2
         assertEquals( item_dst.getSpare2(), 15);
-// verify the content of length_width
-        assertEquals( item_dst.getlength_width(), 15);
+// verify the content of LengthWidth
+        assertEquals( item_dst.getLengthWidth(), 15);
 
         assertEquals( item_dst.isEmpty(), false );
 
@@ -667,12 +667,12 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         // set the item
         item_src.setSpare1(3 );
         item_src.setPOA(1 );
-        item_src.setCDTI_S(1 );
-        item_src.setB2_low(1 );
+        item_src.setCdtiS(1 );
+        item_src.setB2Low(1 );
         item_src.setRAS(1 );
         item_src.setIDENT(1 );
         item_src.setSpare2(15 );
-        item_src.setlength_width(15 );
+        item_src.setLengthWidth(15 );
 
         assertEquals( item_src.isEmpty(), false );
         // verify that the UAP has been changed: bit 10 high (10 startingfrom 0)
@@ -685,18 +685,18 @@ public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBa
         assertEquals( item_dst.getSpare1(), 3);
 // verify the content of POA
         assertEquals( item_dst.getPOA(), 1);
-// verify the content of CDTI_S
-        assertEquals( item_dst.getCDTI_S(), 1);
-// verify the content of B2_low
-        assertEquals( item_dst.getB2_low(), 1);
+// verify the content of CdtiS
+        assertEquals( item_dst.getCdtiS(), 1);
+// verify the content of B2Low
+        assertEquals( item_dst.getB2Low(), 1);
 // verify the content of RAS
         assertEquals( item_dst.getRAS(), 1);
 // verify the content of IDENT
         assertEquals( item_dst.getIDENT(), 1);
 // verify the content of Spare2
         assertEquals( item_dst.getSpare2(), 15);
-// verify the content of length_width
-        assertEquals( item_dst.getlength_width(), 15);
+// verify the content of LengthWidth
+        assertEquals( item_dst.getLengthWidth(), 15);
 
         // verify that clearing the item_dst the UAP remains unchanged
         item_dst.clear();

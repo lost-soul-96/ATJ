@@ -277,14 +277,14 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild<Ci021_
     /**
      * @brief setter for Cockpit Display of Traffic Information Airborne
      *
-     * @param CDTI_A :Cockpit Display of Traffic Information Airborne
+     * @param CdtiA :Cockpit Display of Traffic Information Airborne
      *     0   CDTI not operational
      *     1   CDTI operational
      *         Legal value in [0..1]
      */
-    public void setCDTI_A( int CDTI_A ) {
-        bit.checkUnsignedBitValue( CDTI_A, 1 );
-        bit.setUnsigned( m_asterix_data, CDTI_A, 3, 3 );
+    public void setCdtiA( int CdtiA ) {
+        bit.checkUnsignedBitValue( CdtiA, 1 );
+        bit.setUnsigned( m_asterix_data, CdtiA, 3, 3 );
 
         setFull();
     }
@@ -294,14 +294,14 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild<Ci021_
     /**
      * @brief setter for TCAS System Status
      *
-     * @param not_TCAS :TCAS System Status
+     * @param NotTcas :TCAS System Status
      *     0   TCAS operational or unknown
      *     1   TCAS not installed or not operational
      *         Legal value in [0..1]
      */
-    public void setnot_TCAS( int not_TCAS ) {
-        bit.checkUnsignedBitValue( not_TCAS, 1 );
-        bit.setUnsigned( m_asterix_data, not_TCAS, 2, 2 );
+    public void setNotTcas( int NotTcas ) {
+        bit.checkUnsignedBitValue( NotTcas, 1 );
+        bit.setUnsigned( m_asterix_data, NotTcas, 2, 2 );
 
         setFull();
     }
@@ -386,12 +386,12 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild<Ci021_
     /**
      * @brief getter for Cockpit Display of Traffic Information Airborne
      *
-     * @return CDTI_A :Cockpit Display of Traffic Information Airborne
+     * @return CdtiA :Cockpit Display of Traffic Information Airborne
      *     0   CDTI not operational
      *     1   CDTI operational
      *         Legal value in [0..1]
      */
-    public int getCDTI_A() {
+    public int getCdtiA() {
         return ( int )bit.getUnsigned( m_asterix_data, 3, 3 );
     }
 
@@ -400,12 +400,12 @@ public class Ci021_008_AircraftOperationalStatus implements UapBasedChild<Ci021_
     /**
      * @brief getter for TCAS System Status
      *
-     * @return not_TCAS :TCAS System Status
+     * @return NotTcas :TCAS System Status
      *     0   TCAS operational or unknown
      *     1   TCAS not installed or not operational
      *         Legal value in [0..1]
      */
-    public int getnot_TCAS() {
+    public int getNotTcas() {
         return ( int )bit.getUnsigned( m_asterix_data, 2, 2 );
     }
 

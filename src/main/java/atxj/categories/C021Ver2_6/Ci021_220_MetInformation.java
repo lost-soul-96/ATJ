@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_6;
 
-import java.util.Arrays;
+// TYPE: Compound
+
 import java.util.List;
 import java.util.Vector;
 
@@ -18,8 +19,6 @@ import atxj.common.DataItemAndUapIndex;
  * Note:
 
  */
-
-// TYPE: Compound
 
 public class Ci021_220_MetInformation implements UapBasedChild<Ci021_220_MetInformation>, UapBasedParent {
 

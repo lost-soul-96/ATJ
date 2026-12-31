@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.CBDSVer1_0;
 
@@ -93,220 +93,220 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.setUAPFRN(this, 5);
         assertEquals(item.isEmpty(), true);
 
-        // Test for MCP_ALT_STATUS
+        // Test for McpAltStatus
 // test for minimum value
-        item.setMCP_ALT_STATUS(0);
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
+        item.setMcpAltStatus(0);
+        assertEquals( item.getMcpAltStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setMCP_ALT_STATUS(1);
-        assertEquals( item.getMCP_ALT_STATUS(), 1 );
+        item.setMcpAltStatus(1);
+        assertEquals( item.getMcpAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for MCP_ALT_STATUS
+// End test for McpAltStatus
 
-// Test for MCP_ALT
+// Test for McpAlt
 // test for minimum value
-        item.setMCP_ALT(0);
-        assertEquals( item.getMCP_ALT(), 0 );
+        item.setMcpAlt(0);
+        assertEquals( item.getMcpAlt(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setMCP_ALT(4095);
-        assertEquals( item.getMCP_ALT(), 4095 );
+        item.setMcpAlt(4095);
+        assertEquals( item.getMcpAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for MCP_ALT
+// End test for McpAlt
 
-// Test for FMS_ALT_STATUS
+// Test for FmsAltStatus
 // test for minimum value
-        item.setFMS_ALT_STATUS(0);
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
+        item.setFmsAltStatus(0);
+        assertEquals( item.getFmsAltStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setFMS_ALT_STATUS(1);
-        assertEquals( item.getFMS_ALT_STATUS(), 1 );
+        item.setFmsAltStatus(1);
+        assertEquals( item.getFmsAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for FMS_ALT_STATUS
+// End test for FmsAltStatus
 
-// Test for FMS_ALT
+// Test for FmsAlt
 // test for minimum value
-        item.setFMS_ALT(0);
-        assertEquals( item.getFMS_ALT(), 0 );
+        item.setFmsAlt(0);
+        assertEquals( item.getFmsAlt(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setFMS_ALT(4095);
-        assertEquals( item.getFMS_ALT(), 4095 );
+        item.setFmsAlt(4095);
+        assertEquals( item.getFmsAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for FMS_ALT
+// End test for FmsAlt
 
-// Test for BP_STATUS
+// Test for BpStatus
 // test for minimum value
-        item.setBP_STATUS(0);
-        assertEquals( item.getBP_STATUS(), 0 );
+        item.setBpStatus(0);
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setBP_STATUS(1);
-        assertEquals( item.getBP_STATUS(), 1 );
+        item.setBpStatus(1);
+        assertEquals( item.getBpStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for BP_STATUS
+// End test for BpStatus
 
 // Test for BP
 // test for minimum value
@@ -314,38 +314,38 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getBP(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setBP(4095);
         assertEquals( item.getBP(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -357,85 +357,85 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getres1(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setres1(255);
         assertEquals( item.getres1(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for res1
 
-// Test for MODE_STATUS
+// Test for ModeStatus
 // test for minimum value
-        item.setMODE_STATUS(0);
-        assertEquals( item.getMODE_STATUS(), 0 );
+        item.setModeStatus(0);
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setMODE_STATUS(1);
-        assertEquals( item.getMODE_STATUS(), 1 );
+        item.setModeStatus(1);
+        assertEquals( item.getModeStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for MODE_STATUS
+// End test for ModeStatus
 
 // Test for VNAV
 // test for minimum value
@@ -443,85 +443,85 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getVNAV(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setVNAV(1);
         assertEquals( item.getVNAV(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for VNAV
 
-// Test for ALT_HOLD
+// Test for AltHold
 // test for minimum value
-        item.setALT_HOLD(0);
-        assertEquals( item.getALT_HOLD(), 0 );
+        item.setAltHold(0);
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setALT_HOLD(1);
-        assertEquals( item.getALT_HOLD(), 1 );
+        item.setAltHold(1);
+        assertEquals( item.getAltHold(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for ALT_HOLD
+// End test for AltHold
 
 // Test for APP
 // test for minimum value
@@ -529,38 +529,38 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setAPP(1);
         assertEquals( item.getAPP(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
@@ -572,128 +572,128 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getres2(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
         item.setres2(3);
         assertEquals( item.getres2(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
 // End test for res2
 
-// Test for TARGET_ALT_STATUS
+// Test for TargetAltStatus
 // test for minimum value
-        item.setTARGET_ALT_STATUS(0);
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
+        item.setTargetAltStatus(0);
+        assertEquals( item.getTargetAltStatus(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setTARGET_ALT_STATUS(1);
-        assertEquals( item.getTARGET_ALT_STATUS(), 1 );
+        item.setTargetAltStatus(1);
+        assertEquals( item.getTargetAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for TARGET_ALT_STATUS
+// End test for TargetAltStatus
 
-// Test for TARGET_ALT_SOURCE
+// Test for TargetAltSource
 // test for minimum value
-        item.setTARGET_ALT_SOURCE(0);
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        item.setTargetAltSource(0);
+        assertEquals( item.getTargetAltSource(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 // test for maximum value
-        item.setTARGET_ALT_SOURCE(3);
-        assertEquals( item.getTARGET_ALT_SOURCE(), 3 );
+        item.setTargetAltSource(3);
+        assertEquals( item.getTargetAltSource(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
         assertEquals( item.getBDS(), 0 );
 
         item.clear();
-// End test for TARGET_ALT_SOURCE
+// End test for TargetAltSource
 
 // Test for BDS
 // test for minimum value
@@ -701,39 +701,39 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertEquals( item.getBDS(), 0 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
 // test for maximum value
         item.setBDS(255);
         assertEquals( item.getBDS(), 255 );
         assertEquals( item.isEmpty(), false );
 // check that other fields are empty
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-        assertEquals( item.getMCP_ALT(), 0 );
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-        assertEquals( item.getFMS_ALT(), 0 );
-        assertEquals( item.getBP_STATUS(), 0 );
+        assertEquals( item.getMcpAltStatus(), 0 );
+        assertEquals( item.getMcpAlt(), 0 );
+        assertEquals( item.getFmsAltStatus(), 0 );
+        assertEquals( item.getFmsAlt(), 0 );
+        assertEquals( item.getBpStatus(), 0 );
         assertEquals( item.getBP(), 0 );
         assertEquals( item.getres1(), 0 );
-        assertEquals( item.getMODE_STATUS(), 0 );
+        assertEquals( item.getModeStatus(), 0 );
         assertEquals( item.getVNAV(), 0 );
-        assertEquals( item.getALT_HOLD(), 0 );
+        assertEquals( item.getAltHold(), 0 );
         assertEquals( item.getAPP(), 0 );
         assertEquals( item.getres2(), 0 );
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+        assertEquals( item.getTargetAltStatus(), 0 );
+        assertEquals( item.getTargetAltSource(), 0 );
 
         item.clear();
 // End test for BDS
@@ -755,65 +755,65 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         // Verify that uap is empty
         assertTrue(m_uap.to_string().isEmpty());
 
-        // Test for MCP_ALT_STATUS
+        // Test for McpAltStatus
 // test for maximum value
-        item.setMCP_ALT_STATUS(1);
-        assertEquals( item.getMCP_ALT_STATUS(), 1 );
+        item.setMcpAltStatus(1);
+        assertEquals( item.getMcpAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MCP_ALT_STATUS
+// End test for McpAltStatus
 
-// Test for MCP_ALT
+// Test for McpAlt
 // test for maximum value
-        item.setMCP_ALT(4095);
-        assertEquals( item.getMCP_ALT(), 4095 );
+        item.setMcpAlt(4095);
+        assertEquals( item.getMcpAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MCP_ALT
+// End test for McpAlt
 
-// Test for FMS_ALT_STATUS
+// Test for FmsAltStatus
 // test for maximum value
-        item.setFMS_ALT_STATUS(1);
-        assertEquals( item.getFMS_ALT_STATUS(), 1 );
+        item.setFmsAltStatus(1);
+        assertEquals( item.getFmsAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for FMS_ALT_STATUS
+// End test for FmsAltStatus
 
-// Test for FMS_ALT
+// Test for FmsAlt
 // test for maximum value
-        item.setFMS_ALT(4095);
-        assertEquals( item.getFMS_ALT(), 4095 );
+        item.setFmsAlt(4095);
+        assertEquals( item.getFmsAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for FMS_ALT
+// End test for FmsAlt
 
-// Test for BP_STATUS
+// Test for BpStatus
 // test for maximum value
-        item.setBP_STATUS(1);
-        assertEquals( item.getBP_STATUS(), 1 );
+        item.setBpStatus(1);
+        assertEquals( item.getBpStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for BP_STATUS
+// End test for BpStatus
 
 // Test for BP
 // test for maximum value
@@ -839,17 +839,17 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for res1
 
-// Test for MODE_STATUS
+// Test for ModeStatus
 // test for maximum value
-        item.setMODE_STATUS(1);
-        assertEquals( item.getMODE_STATUS(), 1 );
+        item.setModeStatus(1);
+        assertEquals( item.getModeStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for MODE_STATUS
+// End test for ModeStatus
 
 // Test for VNAV
 // test for maximum value
@@ -863,17 +863,17 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for VNAV
 
-// Test for ALT_HOLD
+// Test for AltHold
 // test for maximum value
-        item.setALT_HOLD(1);
-        assertEquals( item.getALT_HOLD(), 1 );
+        item.setAltHold(1);
+        assertEquals( item.getAltHold(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for ALT_HOLD
+// End test for AltHold
 
 // Test for APP
 // test for maximum value
@@ -899,29 +899,29 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         assertTrue( m_uap.to_string().isEmpty() );
 // End test for res2
 
-// Test for TARGET_ALT_STATUS
+// Test for TargetAltStatus
 // test for maximum value
-        item.setTARGET_ALT_STATUS(1);
-        assertEquals( item.getTARGET_ALT_STATUS(), 1 );
+        item.setTargetAltStatus(1);
+        assertEquals( item.getTargetAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TARGET_ALT_STATUS
+// End test for TargetAltStatus
 
-// Test for TARGET_ALT_SOURCE
+// Test for TargetAltSource
 // test for maximum value
-        item.setTARGET_ALT_SOURCE(3);
-        assertEquals( item.getTARGET_ALT_SOURCE(), 3 );
+        item.setTargetAltSource(3);
+        assertEquals( item.getTargetAltSource(), 3 );
         assertEquals( item.isEmpty(), false );
 // check that uap is not empty
         assertTrue( !m_uap.to_string().isEmpty() );
         item.clear();
 // check that uap is empty
         assertTrue( m_uap.to_string().isEmpty() );
-// End test for TARGET_ALT_SOURCE
+// End test for TargetAltSource
 
 // Test for BDS
 // test for maximum value
@@ -953,60 +953,60 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "" );
 
-// Test for MCP_ALT_STATUS
+// Test for McpAltStatus
 // test for maximum value
-        item.setMCP_ALT_STATUS(1);
-        assertEquals( item.getMCP_ALT_STATUS(), 1 );
+        item.setMcpAltStatus(1);
+        assertEquals( item.getMcpAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "80 00 00 00 00 00 00 00" );
         item.clear();
-// End test for MCP_ALT_STATUS
+// End test for McpAltStatus
 
-// Test for MCP_ALT
+// Test for McpAlt
 // test for maximum value
-        item.setMCP_ALT(4095);
-        assertEquals( item.getMCP_ALT(), 4095 );
+        item.setMcpAlt(4095);
+        assertEquals( item.getMcpAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "7f f8 00 00 00 00 00 00" );
         item.clear();
-// End test for MCP_ALT
+// End test for McpAlt
 
-// Test for FMS_ALT_STATUS
+// Test for FmsAltStatus
 // test for maximum value
-        item.setFMS_ALT_STATUS(1);
-        assertEquals( item.getFMS_ALT_STATUS(), 1 );
+        item.setFmsAltStatus(1);
+        assertEquals( item.getFmsAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 04 00 00 00 00 00 00" );
         item.clear();
-// End test for FMS_ALT_STATUS
+// End test for FmsAltStatus
 
-// Test for FMS_ALT
+// Test for FmsAlt
 // test for maximum value
-        item.setFMS_ALT(4095);
-        assertEquals( item.getFMS_ALT(), 4095 );
+        item.setFmsAlt(4095);
+        assertEquals( item.getFmsAlt(), 4095 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 03 ff c0 00 00 00 00" );
         item.clear();
-// End test for FMS_ALT
+// End test for FmsAlt
 
-// Test for BP_STATUS
+// Test for BpStatus
 // test for maximum value
-        item.setBP_STATUS(1);
-        assertEquals( item.getBP_STATUS(), 1 );
+        item.setBpStatus(1);
+        assertEquals( item.getBpStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 20 00 00 00 00" );
         item.clear();
-// End test for BP_STATUS
+// End test for BpStatus
 
 // Test for BP
 // test for maximum value
@@ -1030,16 +1030,16 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.clear();
 // End test for res1
 
-// Test for MODE_STATUS
+// Test for ModeStatus
 // test for maximum value
-        item.setMODE_STATUS(1);
-        assertEquals( item.getMODE_STATUS(), 1 );
+        item.setModeStatus(1);
+        assertEquals( item.getModeStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 01 00 00" );
         item.clear();
-// End test for MODE_STATUS
+// End test for ModeStatus
 
 // Test for VNAV
 // test for maximum value
@@ -1052,16 +1052,16 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.clear();
 // End test for VNAV
 
-// Test for ALT_HOLD
+// Test for AltHold
 // test for maximum value
-        item.setALT_HOLD(1);
-        assertEquals( item.getALT_HOLD(), 1 );
+        item.setAltHold(1);
+        assertEquals( item.getAltHold(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 40 00" );
         item.clear();
-// End test for ALT_HOLD
+// End test for AltHold
 
 // Test for APP
 // test for maximum value
@@ -1085,27 +1085,27 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.clear();
 // End test for res2
 
-// Test for TARGET_ALT_STATUS
+// Test for TargetAltStatus
 // test for maximum value
-        item.setTARGET_ALT_STATUS(1);
-        assertEquals( item.getTARGET_ALT_STATUS(), 1 );
+        item.setTargetAltStatus(1);
+        assertEquals( item.getTargetAltStatus(), 1 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 04 00" );
         item.clear();
-// End test for TARGET_ALT_STATUS
+// End test for TargetAltStatus
 
-// Test for TARGET_ALT_SOURCE
+// Test for TargetAltSource
 // test for maximum value
-        item.setTARGET_ALT_SOURCE(3);
-        assertEquals( item.getTARGET_ALT_SOURCE(), 3 );
+        item.setTargetAltSource(3);
+        assertEquals( item.getTargetAltSource(), 3 );
         assertEquals( item.isEmpty(), false );
         serial.reset();
         item.serialize( serial );
         assertEquals( utils.byteArray2HexString(serial.toByteArray()), "00 00 00 00 00 00 03 00" );
         item.clear();
-// End test for TARGET_ALT_SOURCE
+// End test for TargetAltSource
 
 // Test for BDS
 // test for maximum value
@@ -1157,34 +1157,34 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.unserialize( atxjStream0 );
 // verify that all the input string has been read
         assertEquals( start_position0, atxjStream0.count() );
-// verify the content of MCP_ALT_STATUS
-        assertEquals( item.getMCP_ALT_STATUS(), 0 );
-// verify the content of MCP_ALT
-        assertEquals( item.getMCP_ALT(), 0 );
-// verify the content of FMS_ALT_STATUS
-        assertEquals( item.getFMS_ALT_STATUS(), 0 );
-// verify the content of FMS_ALT
-        assertEquals( item.getFMS_ALT(), 0 );
-// verify the content of BP_STATUS
-        assertEquals( item.getBP_STATUS(), 0 );
+// verify the content of McpAltStatus
+        assertEquals( item.getMcpAltStatus(), 0 );
+// verify the content of McpAlt
+        assertEquals( item.getMcpAlt(), 0 );
+// verify the content of FmsAltStatus
+        assertEquals( item.getFmsAltStatus(), 0 );
+// verify the content of FmsAlt
+        assertEquals( item.getFmsAlt(), 0 );
+// verify the content of BpStatus
+        assertEquals( item.getBpStatus(), 0 );
 // verify the content of BP
         assertEquals( item.getBP(), 0 );
 // verify the content of res1
         assertEquals( item.getres1(), 0 );
-// verify the content of MODE_STATUS
-        assertEquals( item.getMODE_STATUS(), 0 );
+// verify the content of ModeStatus
+        assertEquals( item.getModeStatus(), 0 );
 // verify the content of VNAV
         assertEquals( item.getVNAV(), 0 );
-// verify the content of ALT_HOLD
-        assertEquals( item.getALT_HOLD(), 0 );
+// verify the content of AltHold
+        assertEquals( item.getAltHold(), 0 );
 // verify the content of APP
         assertEquals( item.getAPP(), 0 );
 // verify the content of res2
         assertEquals( item.getres2(), 0 );
-// verify the content of TARGET_ALT_STATUS
-        assertEquals( item.getTARGET_ALT_STATUS(), 0 );
-// verify the content of TARGET_ALT_SOURCE
-        assertEquals( item.getTARGET_ALT_SOURCE(), 0 );
+// verify the content of TargetAltStatus
+        assertEquals( item.getTargetAltStatus(), 0 );
+// verify the content of TargetAltSource
+        assertEquals( item.getTargetAltSource(), 0 );
 // verify the content of BDS
         assertEquals( item.getBDS(), 0 );
 // verify that UAP has been set
@@ -1203,34 +1203,34 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item.unserialize( atxjStream1 );
 // verify that all the input string has been read
         assertEquals( start_position1, atxjStream1.count() );
-// verify the content of MCP_ALT_STATUS
-        assertEquals( item.getMCP_ALT_STATUS(), 1);
-// verify the content of MCP_ALT
-        assertEquals( item.getMCP_ALT(), 4095);
-// verify the content of FMS_ALT_STATUS
-        assertEquals( item.getFMS_ALT_STATUS(), 1);
-// verify the content of FMS_ALT
-        assertEquals( item.getFMS_ALT(), 4095);
-// verify the content of BP_STATUS
-        assertEquals( item.getBP_STATUS(), 1);
+// verify the content of McpAltStatus
+        assertEquals( item.getMcpAltStatus(), 1);
+// verify the content of McpAlt
+        assertEquals( item.getMcpAlt(), 4095);
+// verify the content of FmsAltStatus
+        assertEquals( item.getFmsAltStatus(), 1);
+// verify the content of FmsAlt
+        assertEquals( item.getFmsAlt(), 4095);
+// verify the content of BpStatus
+        assertEquals( item.getBpStatus(), 1);
 // verify the content of BP
         assertEquals( item.getBP(), 4095);
 // verify the content of res1
         assertEquals( item.getres1(), 255);
-// verify the content of MODE_STATUS
-        assertEquals( item.getMODE_STATUS(), 1);
+// verify the content of ModeStatus
+        assertEquals( item.getModeStatus(), 1);
 // verify the content of VNAV
         assertEquals( item.getVNAV(), 1);
-// verify the content of ALT_HOLD
-        assertEquals( item.getALT_HOLD(), 1);
+// verify the content of AltHold
+        assertEquals( item.getAltHold(), 1);
 // verify the content of APP
         assertEquals( item.getAPP(), 1);
 // verify the content of res2
         assertEquals( item.getres2(), 3);
-// verify the content of TARGET_ALT_STATUS
-        assertEquals( item.getTARGET_ALT_STATUS(), 1);
-// verify the content of TARGET_ALT_SOURCE
-        assertEquals( item.getTARGET_ALT_SOURCE(), 3);
+// verify the content of TargetAltStatus
+        assertEquals( item.getTargetAltStatus(), 1);
+// verify the content of TargetAltSource
+        assertEquals( item.getTargetAltSource(), 3);
 // verify the content of BDS
         assertEquals( item.getBDS(), 255);
 // verify that UAP has been set
@@ -1260,20 +1260,20 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item_src.setUAPFRN(this, 17);
 
         // set the item
-        item_src.setMCP_ALT_STATUS(1 );
-        item_src.setMCP_ALT(4094 );
-        item_src.setFMS_ALT_STATUS(1 );
-        item_src.setFMS_ALT(4093 );
-        item_src.setBP_STATUS(1 );
+        item_src.setMcpAltStatus(1 );
+        item_src.setMcpAlt(4094 );
+        item_src.setFmsAltStatus(1 );
+        item_src.setFmsAlt(4093 );
+        item_src.setBpStatus(1 );
         item_src.setBP(4092 );
         item_src.setres1(251 );
-        item_src.setMODE_STATUS(1 );
+        item_src.setModeStatus(1 );
         item_src.setVNAV(1 );
-        item_src.setALT_HOLD(1 );
+        item_src.setAltHold(1 );
         item_src.setAPP(1 );
         item_src.setres2(3 );
-        item_src.setTARGET_ALT_STATUS(1 );
-        item_src.setTARGET_ALT_SOURCE(3 );
+        item_src.setTargetAltStatus(1 );
+        item_src.setTargetAltSource(3 );
         item_src.setBDS(250 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -1290,34 +1290,34 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         item_dst.set(item_src);
 
         // verify the correctness of the assignment
-        // verify the content of MCP_ALT_STATUS
-        assertEquals( item_dst.getMCP_ALT_STATUS(), 1);
-// verify the content of MCP_ALT
-        assertEquals( item_dst.getMCP_ALT(), 4094);
-// verify the content of FMS_ALT_STATUS
-        assertEquals( item_dst.getFMS_ALT_STATUS(), 1);
-// verify the content of FMS_ALT
-        assertEquals( item_dst.getFMS_ALT(), 4093);
-// verify the content of BP_STATUS
-        assertEquals( item_dst.getBP_STATUS(), 1);
+        // verify the content of McpAltStatus
+        assertEquals( item_dst.getMcpAltStatus(), 1);
+// verify the content of McpAlt
+        assertEquals( item_dst.getMcpAlt(), 4094);
+// verify the content of FmsAltStatus
+        assertEquals( item_dst.getFmsAltStatus(), 1);
+// verify the content of FmsAlt
+        assertEquals( item_dst.getFmsAlt(), 4093);
+// verify the content of BpStatus
+        assertEquals( item_dst.getBpStatus(), 1);
 // verify the content of BP
         assertEquals( item_dst.getBP(), 4092);
 // verify the content of res1
         assertEquals( item_dst.getres1(), 251);
-// verify the content of MODE_STATUS
-        assertEquals( item_dst.getMODE_STATUS(), 1);
+// verify the content of ModeStatus
+        assertEquals( item_dst.getModeStatus(), 1);
 // verify the content of VNAV
         assertEquals( item_dst.getVNAV(), 1);
-// verify the content of ALT_HOLD
-        assertEquals( item_dst.getALT_HOLD(), 1);
+// verify the content of AltHold
+        assertEquals( item_dst.getAltHold(), 1);
 // verify the content of APP
         assertEquals( item_dst.getAPP(), 1);
 // verify the content of res2
         assertEquals( item_dst.getres2(), 3);
-// verify the content of TARGET_ALT_STATUS
-        assertEquals( item_dst.getTARGET_ALT_STATUS(), 1);
-// verify the content of TARGET_ALT_SOURCE
-        assertEquals( item_dst.getTARGET_ALT_SOURCE(), 3);
+// verify the content of TargetAltStatus
+        assertEquals( item_dst.getTargetAltStatus(), 1);
+// verify the content of TargetAltSource
+        assertEquals( item_dst.getTargetAltSource(), 3);
 // verify the content of BDS
         assertEquals( item_dst.getBDS(), 250);
 
@@ -1359,20 +1359,20 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         // link the uap to the item
         item_src.setUAPFRN(this, 10);
         // set the item
-        item_src.setMCP_ALT_STATUS(1 );
-        item_src.setMCP_ALT(4084 );
-        item_src.setFMS_ALT_STATUS(1 );
-        item_src.setFMS_ALT(4083 );
-        item_src.setBP_STATUS(1 );
+        item_src.setMcpAltStatus(1 );
+        item_src.setMcpAlt(4084 );
+        item_src.setFmsAltStatus(1 );
+        item_src.setFmsAlt(4083 );
+        item_src.setBpStatus(1 );
         item_src.setBP(4082 );
         item_src.setres1(241 );
-        item_src.setMODE_STATUS(1 );
+        item_src.setModeStatus(1 );
         item_src.setVNAV(1 );
-        item_src.setALT_HOLD(1 );
+        item_src.setAltHold(1 );
         item_src.setAPP(1 );
         item_src.setres2(3 );
-        item_src.setTARGET_ALT_STATUS(1 );
-        item_src.setTARGET_ALT_SOURCE(3 );
+        item_src.setTargetAltStatus(1 );
+        item_src.setTargetAltSource(3 );
         item_src.setBDS(240 );
 
         assertEquals(item_src.isEmpty(), false);
@@ -1382,34 +1382,34 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
         // Copy
         CBDS_40_SelectedVerticalIntention item_dst = new CBDS_40_SelectedVerticalIntention(item_src);
 
-        // verify the content of MCP_ALT_STATUS
-        assertEquals( item_dst.getMCP_ALT_STATUS(), 1);
-// verify the content of MCP_ALT
-        assertEquals( item_dst.getMCP_ALT(), 4084);
-// verify the content of FMS_ALT_STATUS
-        assertEquals( item_dst.getFMS_ALT_STATUS(), 1);
-// verify the content of FMS_ALT
-        assertEquals( item_dst.getFMS_ALT(), 4083);
-// verify the content of BP_STATUS
-        assertEquals( item_dst.getBP_STATUS(), 1);
+        // verify the content of McpAltStatus
+        assertEquals( item_dst.getMcpAltStatus(), 1);
+// verify the content of McpAlt
+        assertEquals( item_dst.getMcpAlt(), 4084);
+// verify the content of FmsAltStatus
+        assertEquals( item_dst.getFmsAltStatus(), 1);
+// verify the content of FmsAlt
+        assertEquals( item_dst.getFmsAlt(), 4083);
+// verify the content of BpStatus
+        assertEquals( item_dst.getBpStatus(), 1);
 // verify the content of BP
         assertEquals( item_dst.getBP(), 4082);
 // verify the content of res1
         assertEquals( item_dst.getres1(), 241);
-// verify the content of MODE_STATUS
-        assertEquals( item_dst.getMODE_STATUS(), 1);
+// verify the content of ModeStatus
+        assertEquals( item_dst.getModeStatus(), 1);
 // verify the content of VNAV
         assertEquals( item_dst.getVNAV(), 1);
-// verify the content of ALT_HOLD
-        assertEquals( item_dst.getALT_HOLD(), 1);
+// verify the content of AltHold
+        assertEquals( item_dst.getAltHold(), 1);
 // verify the content of APP
         assertEquals( item_dst.getAPP(), 1);
 // verify the content of res2
         assertEquals( item_dst.getres2(), 3);
-// verify the content of TARGET_ALT_STATUS
-        assertEquals( item_dst.getTARGET_ALT_STATUS(), 1);
-// verify the content of TARGET_ALT_SOURCE
-        assertEquals( item_dst.getTARGET_ALT_SOURCE(), 3);
+// verify the content of TargetAltStatus
+        assertEquals( item_dst.getTargetAltStatus(), 1);
+// verify the content of TargetAltSource
+        assertEquals( item_dst.getTargetAltSource(), 3);
 // verify the content of BDS
         assertEquals( item_dst.getBDS(), 240);
 
@@ -1435,6 +1435,102 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(CBDS_40_SelectedVerticalIntention.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final CBDS_40_SelectedVerticalIntention item = new CBDS_40_SelectedVerticalIntention();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00 00 00 00 00 00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of McpAltStatus
+        assertEquals( item.getMcpAltStatus(), 0 );
+// verify the content of McpAlt
+        assertEquals( item.getMcpAlt(), 0 );
+// verify the content of FmsAltStatus
+        assertEquals( item.getFmsAltStatus(), 0 );
+// verify the content of FmsAlt
+        assertEquals( item.getFmsAlt(), 0 );
+// verify the content of BpStatus
+        assertEquals( item.getBpStatus(), 0 );
+// verify the content of BP
+        assertEquals( item.getBP(), 0 );
+// verify the content of res1
+        assertEquals( item.getres1(), 0 );
+// verify the content of ModeStatus
+        assertEquals( item.getModeStatus(), 0 );
+// verify the content of VNAV
+        assertEquals( item.getVNAV(), 0 );
+// verify the content of AltHold
+        assertEquals( item.getAltHold(), 0 );
+// verify the content of APP
+        assertEquals( item.getAPP(), 0 );
+// verify the content of res2
+        assertEquals( item.getres2(), 0 );
+// verify the content of TargetAltStatus
+        assertEquals( item.getTargetAltStatus(), 0 );
+// verify the content of TargetAltSource
+        assertEquals( item.getTargetAltSource(), 0 );
+// verify the content of BDS
+        assertEquals( item.getBDS(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff ff ff ff ff ff ff ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of McpAltStatus
+        assertEquals( item.getMcpAltStatus(), 1);
+// verify the content of McpAlt
+        assertEquals( item.getMcpAlt(), 4095);
+// verify the content of FmsAltStatus
+        assertEquals( item.getFmsAltStatus(), 1);
+// verify the content of FmsAlt
+        assertEquals( item.getFmsAlt(), 4095);
+// verify the content of BpStatus
+        assertEquals( item.getBpStatus(), 1);
+// verify the content of BP
+        assertEquals( item.getBP(), 4095);
+// verify the content of res1
+        assertEquals( item.getres1(), 255);
+// verify the content of ModeStatus
+        assertEquals( item.getModeStatus(), 1);
+// verify the content of VNAV
+        assertEquals( item.getVNAV(), 1);
+// verify the content of AltHold
+        assertEquals( item.getAltHold(), 1);
+// verify the content of APP
+        assertEquals( item.getAPP(), 1);
+// verify the content of res2
+        assertEquals( item.getres2(), 3);
+// verify the content of TargetAltStatus
+        assertEquals( item.getTargetAltStatus(), 1);
+// verify the content of TargetAltSource
+        assertEquals( item.getTargetAltSource(), 3);
+// verify the content of BDS
+        assertEquals( item.getBDS(), 255);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

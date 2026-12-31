@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021VerCommon;
 
@@ -520,6 +520,58 @@ public class tstCi021_RE_1_5SubfieldSelH implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_RE_1_5SubfieldSelH.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_RE_1_5SubfieldSelH item = new Ci021_RE_1_5SubfieldSelH();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00 00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of Spare2
+        assertEquals( item.getSpare2(), 0 );
+// verify the content of HRD
+        assertEquals( item.getHRD(), 0 );
+// verify the content of Stat
+        assertEquals( item.getStat(), 0 );
+// verify the content of SelH
+        assertEquals( item.getSelH(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "fd ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of Spare2
+        assertEquals( item.getSpare2(), 15);
+// verify the content of HRD
+        assertEquals( item.getHRD(), 1);
+// verify the content of Stat
+        assertEquals( item.getStat(), 1);
+// verify the content of SelH
+        assertEquals( item.getSelH(), 511);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

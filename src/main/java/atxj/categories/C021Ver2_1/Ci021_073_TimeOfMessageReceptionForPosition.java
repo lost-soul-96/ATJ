@@ -207,13 +207,13 @@ public class Ci021_073_TimeOfMessageReceptionForPosition implements UapBasedChil
     /**
      * @brief setter for Time of Message Reception for Position
      *
-     * @param time_reception_position :Time of Message Reception for Position
+     * @param TimeReceptionPosition :Time of Message Reception for Position
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public void settime_reception_position( int time_reception_position ) {
-        bit.checkUnsignedBitValue( time_reception_position, 24 );
-        bit.setUnsigned( m_asterix_data, time_reception_position, 24, 1 );
+    public void setTimeReceptionPosition( int TimeReceptionPosition ) {
+        bit.checkUnsignedBitValue( TimeReceptionPosition, 24 );
+        bit.setUnsigned( m_asterix_data, TimeReceptionPosition, 24, 1 );
 
         setFull();
     }
@@ -223,11 +223,11 @@ public class Ci021_073_TimeOfMessageReceptionForPosition implements UapBasedChil
     /**
      * @brief getter for Time of Message Reception for Position
      *
-     * @return time_reception_position :Time of Message Reception for Position
+     * @return TimeReceptionPosition :Time of Message Reception for Position
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public int gettime_reception_position() {
+    public int getTimeReceptionPosition() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 

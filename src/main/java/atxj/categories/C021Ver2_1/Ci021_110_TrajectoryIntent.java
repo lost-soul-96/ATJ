@@ -1,7 +1,8 @@
 
 package atxj.categories.C021Ver2_1;
 
-import java.util.Arrays;
+// TYPE: Compound
+
 import java.util.List;
 import java.util.Vector;
 
@@ -23,8 +24,6 @@ import atxj.common.DataItemAndUapIndex;
 5. TOV gives the estimated time before reaching the point. It is defined as the absolute time from midnight.
 6. TOV is meaningful only if TOA is set to 1.
  */
-
-// TYPE: Compound
 
 public class Ci021_110_TrajectoryIntent implements UapBasedChild<Ci021_110_TrajectoryIntent>, UapBasedParent {
 

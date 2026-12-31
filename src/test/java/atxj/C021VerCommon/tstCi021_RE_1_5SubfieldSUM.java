@@ -1,5 +1,5 @@
 
-// TYPE Fixed
+// TYPE: Fixed
 
 package atxj.C021VerCommon;
 
@@ -791,6 +791,74 @@ public class tstCi021_RE_1_5SubfieldSUM implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_RE_1_5SubfieldSUM.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("unserialize methods II")
+    public void unserializeTestII() {
+        // TEST 8
+        // Verify that the item can be correctly deserialized
+        final Ci021_RE_1_5SubfieldSUM item = new Ci021_RE_1_5SubfieldSUM();
+
+        // TEST 8
+        byte[] src0 = utils.hexString2ByteArray( "00" );
+        AtxjArrayInputStream atxjStream0 = new AtxjArrayInputStream( src0 );
+        int start_position0 = src0.length;
+// unserialize the item
+        item.unserialize( atxjStream0 );
+// verify that all the input string has been read
+        assertEquals( start_position0, atxjStream0.count() );
+// verify the content of M5
+        assertEquals( item.getM5(), 0 );
+// verify the content of ID
+        assertEquals( item.getID(), 0 );
+// verify the content of DA
+        assertEquals( item.getDA(), 0 );
+// verify the content of M1
+        assertEquals( item.getM1(), 0 );
+// verify the content of M2
+        assertEquals( item.getM2(), 0 );
+// verify the content of M3
+        assertEquals( item.getM3(), 0 );
+// verify the content of MC
+        assertEquals( item.getMC(), 0 );
+// verify the content of PO
+        assertEquals( item.getPO(), 0 );
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream0 ), -1 );
+// clean up
+        item.clear();
+
+        byte[] src1 = utils.hexString2ByteArray( "ff" );
+        AtxjArrayInputStream atxjStream1 = new AtxjArrayInputStream( src1 );
+        int start_position1 = src1.length;
+// unserialize the item
+        item.unserialize( atxjStream1 );
+// verify that all the input string has been read
+        assertEquals( start_position1, atxjStream1.count() );
+// verify the content of M5
+        assertEquals( item.getM5(), 1);
+// verify the content of ID
+        assertEquals( item.getID(), 1);
+// verify the content of DA
+        assertEquals( item.getDA(), 1);
+// verify the content of M1
+        assertEquals( item.getM1(), 1);
+// verify the content of M2
+        assertEquals( item.getM2(), 1);
+// verify the content of M3
+        assertEquals( item.getM3(), 1);
+// verify the content of MC
+        assertEquals( item.getMC(), 1);
+// verify the content of PO
+        assertEquals( item.getPO(), 1);
+
+// read it again => overflow: all data have been already read
+        assertEquals( item.unserialize( atxjStream1 ), -1 );
+// clean up
+        item.clear();
 
     }
 }

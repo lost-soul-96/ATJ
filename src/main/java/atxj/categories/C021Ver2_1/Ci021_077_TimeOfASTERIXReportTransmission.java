@@ -207,13 +207,13 @@ public class Ci021_077_TimeOfASTERIXReportTransmission implements UapBasedChild<
     /**
      * @brief setter for Time of ASTERIX Report Transmission
      *
-     * @param time_report_transmission :Time of ASTERIX Report Transmission
+     * @param TimeReportTransmission :Time of ASTERIX Report Transmission
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public void settime_report_transmission( int time_report_transmission ) {
-        bit.checkUnsignedBitValue( time_report_transmission, 24 );
-        bit.setUnsigned( m_asterix_data, time_report_transmission, 24, 1 );
+    public void setTimeReportTransmission( int TimeReportTransmission ) {
+        bit.checkUnsignedBitValue( TimeReportTransmission, 24 );
+        bit.setUnsigned( m_asterix_data, TimeReportTransmission, 24, 1 );
 
         setFull();
     }
@@ -223,11 +223,11 @@ public class Ci021_077_TimeOfASTERIXReportTransmission implements UapBasedChild<
     /**
      * @brief getter for Time of ASTERIX Report Transmission
      *
-     * @return time_report_transmission :Time of ASTERIX Report Transmission
+     * @return TimeReportTransmission :Time of ASTERIX Report Transmission
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public int gettime_report_transmission() {
+    public int getTimeReportTransmission() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 

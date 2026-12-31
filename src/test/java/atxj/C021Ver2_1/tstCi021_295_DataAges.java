@@ -1,3 +1,4 @@
+// TYPE: Compound
 
 package atxj.C021Ver2_1;
 
@@ -16,8 +17,6 @@ import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
 import atxj.common.UapBasedParent;
 import atxj.utils.utils;
-
-// compound
 
 public class tstCi021_295_DataAges implements UapBasedParent {
 
@@ -1746,5 +1745,15 @@ public class tstCi021_295_DataAges implements UapBasedParent {
     public void mandatoryTest() {
         // TEST 7
         assertFalse(Ci021_295_DataAges.mandatory());
+    }
+
+    ///////////////////////////////////////////////////////////
+    @Test
+    @DisplayName("self assignment")
+    public void selfAssignment() {
+
+        final Ci021_295_DataAges item_src = new Ci021_295_DataAges();
+
+        item_src.set(item_src);
     }
 }

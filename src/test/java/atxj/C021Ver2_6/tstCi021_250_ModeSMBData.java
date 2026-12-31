@@ -1,5 +1,5 @@
 
-// TYPE Repetitive
+// TYPE: Repetitive
 
 package atxj.C021Ver2_6;
 

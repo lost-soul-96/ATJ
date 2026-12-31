@@ -207,13 +207,13 @@ public class Ci021_072_TimeOfApplicabilityForVelocity implements UapBasedChild<C
     /**
      * @brief setter for Time of Applicability for Velocity
      *
-     * @param time_applicability_velocity :Time of Applicability for Velocity
+     * @param TimeApplicabilityVelocity :Time of Applicability for Velocity
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public void settime_applicability_velocity( int time_applicability_velocity ) {
-        bit.checkUnsignedBitValue( time_applicability_velocity, 24 );
-        bit.setUnsigned( m_asterix_data, time_applicability_velocity, 24, 1 );
+    public void setTimeApplicabilityVelocity( int TimeApplicabilityVelocity ) {
+        bit.checkUnsignedBitValue( TimeApplicabilityVelocity, 24 );
+        bit.setUnsigned( m_asterix_data, TimeApplicabilityVelocity, 24, 1 );
 
         setFull();
     }
@@ -223,11 +223,11 @@ public class Ci021_072_TimeOfApplicabilityForVelocity implements UapBasedChild<C
     /**
      * @brief getter for Time of Applicability for Velocity
      *
-     * @return time_applicability_velocity :Time of Applicability for Velocity
+     * @return TimeApplicabilityVelocity :Time of Applicability for Velocity
      *         LSB: 0.0078125 s
      *         Legal value in [0..16777215]
      */
-    public int gettime_applicability_velocity() {
+    public int getTimeApplicabilityVelocity() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
 
