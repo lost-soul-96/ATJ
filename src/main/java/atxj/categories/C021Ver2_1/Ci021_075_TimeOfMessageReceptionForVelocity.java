@@ -20,7 +20,7 @@ The time of message reception value is reset to zero at every midnight.
 
 public class Ci021_075_TimeOfMessageReceptionForVelocity implements UapBasedChild<Ci021_075_TimeOfMessageReceptionForVelocity> {
 
-    static final private int SIZE = 3;
+    private static final int SIZE = 3;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci021_075_TimeOfMessageReceptionForVelocity implements UapBasedChil
      */
     public Ci021_075_TimeOfMessageReceptionForVelocity(final Ci021_075_TimeOfMessageReceptionForVelocity other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class Ci021_075_TimeOfMessageReceptionForVelocity implements UapBasedChil
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

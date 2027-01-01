@@ -20,7 +20,7 @@ import atxj.utils.bit;
 
 public class Ci021_220SubfieldTMP implements UapBasedChild<Ci021_220SubfieldTMP> {
 
-    static final private int SIZE = 2;
+    private static final int SIZE = 2;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci021_220SubfieldTMP implements UapBasedChild<Ci021_220SubfieldTMP>
      */
     public Ci021_220SubfieldTMP(final Ci021_220SubfieldTMP other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class Ci021_220SubfieldTMP implements UapBasedChild<Ci021_220SubfieldTMP>
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

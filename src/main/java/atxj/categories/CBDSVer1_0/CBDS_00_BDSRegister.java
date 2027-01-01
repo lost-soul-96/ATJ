@@ -20,7 +20,7 @@ import atxj.utils.bit;
 
 public class CBDS_00_BDSRegister implements UapBasedChild<CBDS_00_BDSRegister> {
 
-    static final private int SIZE = 8;
+    private static final int SIZE = 8;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class CBDS_00_BDSRegister implements UapBasedChild<CBDS_00_BDSRegister> {
      */
     public CBDS_00_BDSRegister(final CBDS_00_BDSRegister other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class CBDS_00_BDSRegister implements UapBasedChild<CBDS_00_BDSRegister> {
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

@@ -13,14 +13,14 @@ import atxj.utils.bit;
 
 /**
  * @brief Class Ci010_140_TimeOfDay 'Time of Day'
- *  Absolute time stamping expressed as UTC.
- * Note:
-
+ *        Absolute time stamping expressed as UTC.
+ *        Note:
+ * 
  */
 
 public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
 
-    static final private int SIZE = 3;
+    private static final int SIZE = 3;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
      */
     public Ci010_140_TimeOfDay(final Ci010_140_TimeOfDay other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -83,13 +83,13 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
     /**
      * @brief write the class data into an output string
      *
-     * @param output_stream:     string where the object shall written to
+     * @param output_stream: string where the object shall written to
      *
      * @return
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize( AtxjArrayOutputStream output_stream) {
+    public int serialize(AtxjArrayOutputStream output_stream) {
 
         if (isEmpty())
             return 0; // no data available
@@ -117,10 +117,10 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream:     string containing the input data
+     * @param input_stream: string containing the input data
      *
      * @return
-     *         >=0        : number of bytes red from the input stream
+     *         >=0 : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -149,7 +149,6 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }
@@ -158,7 +157,7 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
      * @brief checks if the item is empty (no data written)
      *
      * @return
-     *         true  empty item (never written)
+     *         true empty item (never written)
      *         false data item contains data
      */
     public boolean isEmpty() {
@@ -208,17 +207,17 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
      * @brief setter for Time of Day
      *
      * @param ToD :Time of Day
-     *         LSB: 0.0078125 s
-     *         Legal value in [0..16777215]
+     *            LSB: 0.0078125 s
+     *            Legal value in [0..16777215]
      */
-    public void setToD( int ToD ) {
-        bit.checkUnsignedBitValue( ToD, 24 );
-        bit.setUnsigned( m_asterix_data, ToD, 24, 1 );
+    public void setToD(int ToD) {
+        bit.checkUnsignedBitValue(ToD, 24);
+        bit.setUnsigned(m_asterix_data, ToD, 24, 1);
 
         setFull();
     }
 
-//////////////////////////////////////////////////////////////
+    //////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Time of Day
@@ -230,5 +229,4 @@ public class Ci010_140_TimeOfDay implements UapBasedChild<Ci010_140_TimeOfDay> {
     public int getToD() {
         return ( int )bit.getUnsigned( m_asterix_data, 24, 1 );
     }
-
 }

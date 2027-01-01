@@ -13,10 +13,9 @@ import atxj.utils.bit;
 
 /**
  * @brief Class Ci010_000_MessageType 'Message Type'
- *        This data item allows for a more convenient handling of the messages
- *        at the receiver side by further defining the type of transaction.
- *        Note:
- * 
+ *  This data item allows for a more convenient handling of the messages at the receiver side by further defining the type of transaction.
+ * Note:
+
  */
 
 public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageType> {
@@ -54,7 +53,7 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
      */
     public Ci010_000_MessageType(final Ci010_000_MessageType other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -84,13 +83,13 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
     /**
      * @brief write the class data into an output string
      *
-     * @param output_stream: string where the object shall written to
+     * @param output_stream:     string where the object shall written to
      *
      * @return
      *         0 ok
      *         -1 max_length reached writing the output string
      */
-    public int serialize(AtxjArrayOutputStream output_stream) {
+    public int serialize( AtxjArrayOutputStream output_stream) {
 
         if (isEmpty())
             return 0; // no data available
@@ -118,10 +117,10 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
     /**
      * @brief read the class data from an input string
      *
-     * @param input_stream: string containing the input data
+     * @param input_stream:     string containing the input data
      *
      * @return
-     *         >=0 : number of bytes red from the input stream
+     *         >=0        : number of bytes red from the input stream
      *         -1 Overflow: reached the end of input string
      */
     public int unserialize(AtxjArrayInputStream input_stream) {
@@ -150,7 +149,6 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }
@@ -159,7 +157,7 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
      * @brief checks if the item is empty (no data written)
      *
      * @return
-     *         true empty item (never written)
+     *         true  empty item (never written)
      *         false data item contains data
      */
     public boolean isEmpty() {
@@ -209,33 +207,33 @@ public class Ci010_000_MessageType implements UapBasedChild<Ci010_000_MessageTyp
      * @brief setter for Type of msg.
      *
      * @param MsgTyp :Type of msg.
-     *               1 Target Report
-     *               2 Start of Update Cycle
-     *               3 Periodic Status Message
-     *               4 Event-triggered Status Message
-     *               Legal value in [0..255]
+     *     1   Target Report
+     *     2   Start of Update Cycle
+     *     3   Periodic Status Message
+     *     4   Event-triggered Status Message
+     *         Legal value in [0..255]
      */
-    public void setMsgTyp(int MsgTyp) {
-        bit.checkUnsignedBitValue(MsgTyp, 8);
-        bit.setUnsigned(m_asterix_data, MsgTyp, 8, 1);
+    public void setMsgTyp( int MsgTyp ) {
+        bit.checkUnsignedBitValue( MsgTyp, 8 );
+        bit.setUnsigned( m_asterix_data, MsgTyp, 8, 1 );
 
         setFull();
     }
 
-    //////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
 
     /**
      * @brief getter for Type of msg.
      *
      * @return MsgTyp :Type of msg.
-     *         1 Target Report
-     *         2 Start of Update Cycle
-     *         3 Periodic Status Message
-     *         4 Event-triggered Status Message
+     *     1   Target Report
+     *     2   Start of Update Cycle
+     *     3   Periodic Status Message
+     *     4   Event-triggered Status Message
      *         Legal value in [0..255]
      */
     public int getMsgTyp() {
-        return (int) bit.getUnsigned(m_asterix_data, 8, 1);
+        return ( int )bit.getUnsigned( m_asterix_data, 8, 1 );
     }
 
 }

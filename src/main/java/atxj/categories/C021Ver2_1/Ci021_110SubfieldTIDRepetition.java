@@ -25,7 +25,7 @@ import atxj.utils.bit;
 
 public class Ci021_110SubfieldTIDRepetition implements UapBasedChild<Ci021_110SubfieldTIDRepetition> {
 
-    static final private int SIZE = 15;
+    private static final int SIZE = 15;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -58,7 +58,7 @@ public class Ci021_110SubfieldTIDRepetition implements UapBasedChild<Ci021_110Su
      */
     public Ci021_110SubfieldTIDRepetition(final Ci021_110SubfieldTIDRepetition other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -154,7 +154,6 @@ public class Ci021_110SubfieldTIDRepetition implements UapBasedChild<Ci021_110Su
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

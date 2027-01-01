@@ -20,7 +20,7 @@ Bit-8 (ICF), when set to '1' indicates that new information is available in the 
 
 public class Ci021_200_TargetStatus implements UapBasedChild<Ci021_200_TargetStatus> {
 
-    static final private int SIZE = 1;
+    private static final int SIZE = 1;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci021_200_TargetStatus implements UapBasedChild<Ci021_200_TargetSta
      */
     public Ci021_200_TargetStatus(final Ci021_200_TargetStatus other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class Ci021_200_TargetStatus implements UapBasedChild<Ci021_200_TargetSta
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

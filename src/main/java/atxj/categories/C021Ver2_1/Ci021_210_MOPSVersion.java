@@ -20,7 +20,7 @@ Bit 7 (VNS) when set to 1 indicates that the aircraft transmits a MOPS Version i
 
 public class Ci021_210_MOPSVersion implements UapBasedChild<Ci021_210_MOPSVersion> {
 
-    static final private int SIZE = 1;
+    private static final int SIZE = 1;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci021_210_MOPSVersion implements UapBasedChild<Ci021_210_MOPSVersio
      */
     public Ci021_210_MOPSVersion(final Ci021_210_MOPSVersion other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class Ci021_210_MOPSVersion implements UapBasedChild<Ci021_210_MOPSVersio
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }

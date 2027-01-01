@@ -20,7 +20,7 @@ import atxj.utils.bit;
 
 public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChild<Ci010_040_MeasuredPositionInPolarCoOrdinates> {
 
-    static final private int SIZE = 4;
+    private static final int SIZE = 4;
 
     protected byte[] m_asterix_data = new byte[SIZE];
 
@@ -53,7 +53,7 @@ public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChi
      */
     public Ci010_040_MeasuredPositionInPolarCoOrdinates(final Ci010_040_MeasuredPositionInPolarCoOrdinates other) {
 
-        m_asterix_data = new byte[SIZE];
+        m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
         m_empty = other.m_empty;
@@ -149,7 +149,6 @@ public class Ci010_040_MeasuredPositionInPolarCoOrdinates implements UapBasedChi
      */
     public void clear() {
 
-        // m_asterix_data = new byte[SIZE];
         Arrays.fill(m_asterix_data, (byte) 0);
         setEmpty();
     }
