@@ -16,10 +16,10 @@ import atxj.categories.C010Ver1_1.Ci010_270_TargetSizeAndOrientation;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.VariableDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_270_TargetSizeAndOrientation implements UapBasedParent {
+public class tstCi010_270_TargetSizeAndOrientation extends VariableDataItem<Ci010_270_TargetSizeAndOrientation> {
 
     protected Uap m_uap = new Uap(32);
 

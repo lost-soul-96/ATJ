@@ -18,10 +18,10 @@ import atxj.categories.CBDSVer1_0.CBDS_40_SelectedVerticalIntention;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
+public class tstCBDS_40_SelectedVerticalIntention extends FixedDataItem<CBDS_40_SelectedVerticalIntention> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCBDS_40_SelectedVerticalIntention implements UapBasedParent {
     // be empty.
 
     public tstCBDS_40_SelectedVerticalIntention() {
+        super(CBDS_40_SelectedVerticalIntention.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

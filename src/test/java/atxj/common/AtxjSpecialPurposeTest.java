@@ -8,7 +8,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-public class AtxjSpecialPurposeTest implements UapBasedParent {
+public class AtxjSpecialPurposeTest extends FixedDataItem<CSpecialPurpose> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -19,6 +19,8 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
     // be empty.
 
     public AtxjSpecialPurposeTest() {
+
+        super(0);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 
@@ -178,6 +180,7 @@ public class AtxjSpecialPurposeTest implements UapBasedParent {
         // deserialize overflow
         src2 = utils.hexString2ByteArray("00");
         unserial2 = new AtxjArrayInputStream(src2);
+        this.setFRN(5);
         // unserialize the item
         assertEquals(item.unserialize(unserial2), -1);
     }

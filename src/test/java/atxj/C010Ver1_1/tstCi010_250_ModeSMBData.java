@@ -19,11 +19,11 @@ import atxj.categories.C010Ver1_1.Ci010_250_ModeSMBDataRepetition;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.RepetitiveDataItem;
 import atxj.utils.utils;
 import org.apache.commons.lang3.ArrayUtils;
 
-public class tstCi010_250_ModeSMBData implements UapBasedParent {
+public class tstCi010_250_ModeSMBData extends RepetitiveDataItem<Ci010_250_ModeSMBData, Ci010_250_ModeSMBDataRepetition> {
 
     protected Uap m_uap = new Uap(32);
 

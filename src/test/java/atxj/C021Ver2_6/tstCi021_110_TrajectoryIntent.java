@@ -16,10 +16,10 @@ import atxj.categories.C021Ver2_6.Ci021_110SubfieldTIDRepetition;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.CompoundDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
+public class tstCi021_110_TrajectoryIntent extends CompoundDataItem<Ci021_110_TrajectoryIntent> {
 
     protected Uap m_uap = new Uap(72);
 
@@ -31,6 +31,7 @@ public class tstCi021_110_TrajectoryIntent implements UapBasedParent {
     AtxjArrayOutputStream m_serial = new AtxjArrayOutputStream(1000);
 
     tstCi021_110_TrajectoryIntent() {
+        super(Ci021_110_TrajectoryIntent.EXPLICIT);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

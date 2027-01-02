@@ -8,12 +8,11 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
 import java.util.Arrays;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-public class variableFixedItemTest implements UapBasedParent {
+public class variableFixedItemTest extends variableFixedItem {
 
     protected Uap m_uap = new Uap(32);
 
@@ -24,6 +23,7 @@ public class variableFixedItemTest implements UapBasedParent {
     // be empty.
 
     public variableFixedItemTest() {
+        super(10);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

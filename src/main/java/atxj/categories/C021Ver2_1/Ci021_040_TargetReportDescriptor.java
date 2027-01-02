@@ -1,14 +1,11 @@
 
-// TYPE Variable
+// TYPE: Variable
 
 package atxj.categories.C021Ver2_1;
 
-import atxj.common.AtxjArrayInputStream;
-import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedChild;
-import atxj.common.UapBasedParent;
 import atxj.utils.bit;
 import atxj.utils.variableFixedItem;
+import atxj.common.VariableDataItem;
 
 /**
  * @brief Class Ci021_040_TargetReportDescriptor 'Target Report Descriptor'
@@ -17,96 +14,65 @@ import atxj.utils.variableFixedItem;
 1. Bit 3 indicates that the position reported by the target is within a credible range from the ground station. The range check is followed by the CPR validation to ensure that global and local position decoding both indicate valid position information. Bit 3=1 indicates that the range check was done, but the CPR validation is not yet completed. Once CPR validation is completed, Bit 3 will be reset to 0. 2. The second extension signals the reasons for which the report has been indicated as suspect (indication Confidence Level (CL) in the first extension). Bit 2 indicates that the Range Check failed, i.e. the target is reported outside the credible range for the Ground Station. For operational users such a target will be suppressed. In services used for monitoring the Ground Station, the target will be transmitted with bit 2 indicating the fault condition. 3. Bit 5 represents the setting of the GO/NOGO-bit as defined in item I023/100 of category 023 [Ref. 3]. 4. Bits 8/6 are reserved for future use.
  */
 
-public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040_TargetReportDescriptor> {
-
-    // index of the last m_asterix_data touched with a setXXX
-    protected int m_last_m_asterix_data_set = 0;
-
-    protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
-
-    protected variableFixedItem[] m_setter = new variableFixedItem[] {
-        /**
-        * Data structure Fixed #0
-        * ATP: Address Type
-        *      Bits 8-6
-        * ARC: Altitude Reporting Capability
-        *      Bits 5-4
-        * RC: Range Check
-        *      Bits 3-3
-        * RAB: Report Type
-        *      Bits 2-2
-        * FX1: Field Extension
-        *      Bits 1-1
-        */
-        new variableFixedItem(1),
-        /**
-         * Data structure Fixed #1
-         * DCR: Differential Correction
-         *      Bits 8-8
-         * GBS: Ground Bit Setting
-         *      Bits 7-7
-         * SIM: Simulated Target
-         *      Bits 6-6
-         * TST: Test Target
-         *      Bits 5-5
-         * SAA: Selected Altitude Available
-         *      Bits 4-4
-         * CL: Confidence Level
-         *      Bits 3-2
-         * FX2: Field Extension
-         *      Bits 1-1
-         */
-        new variableFixedItem(1),
-        /**
-         * Data structure Fixed #2
-         * Spare1: Spare bits set to 0
-         *      Bits 8-7
-         * IPC: Independent Position Check
-         *      Bits 6-6
-         * NOGO: No-go Bit Status
-         *      Bits 5-5
-         * CPR: Compact Position Reporting
-         *      Bits 4-4
-         * LDPJ: Local Decoding Position Jump
-         *      Bits 3-3
-         * RCF: Range Check
-         *      Bits 2-2
-         * FX3: Field Extension
-         *      Bits 1-1
-         */
-        new variableFixedItem(1)
-    };
-
-    private void setEmpty() {
-        if (m_parent != null)
-            m_parent.resetFRN(m_frn);
-    }
-
-    private void setFull() {
-        if (m_parent != null)
-            m_parent.setFRN(m_frn);
-    }
+public class Ci021_040_TargetReportDescriptor extends VariableDataItem<Ci021_040_TargetReportDescriptor> {
 
     /**
      * @brief class constructor
      *
      */
     public Ci021_040_TargetReportDescriptor() {
-    }
-
-    public void clear() {
-        m_last_m_asterix_data_set = 0;
-
-        for ( int inx =0; inx < m_setter.length; inx++ )
-            m_setter[inx].clear();
-
-        setEmpty();
-    }
-
-    public boolean isEmpty() {
-        // is empty if nobody made a setXXX
-        return ( m_last_m_asterix_data_set == 0 );
+        m_setter = new variableFixedItem[] {
+            /**
+            * Data structure Fixed #0
+            * ATP: Address Type
+            *      Bits 8-6
+            * ARC: Altitude Reporting Capability
+            *      Bits 5-4
+            * RC: Range Check
+            *      Bits 3-3
+            * RAB: Report Type
+            *      Bits 2-2
+            * FX1: Field Extension
+            *      Bits 1-1
+            */
+            new variableFixedItem(1),
+            /**
+             * Data structure Fixed #1
+             * DCR: Differential Correction
+             *      Bits 8-8
+             * GBS: Ground Bit Setting
+             *      Bits 7-7
+             * SIM: Simulated Target
+             *      Bits 6-6
+             * TST: Test Target
+             *      Bits 5-5
+             * SAA: Selected Altitude Available
+             *      Bits 4-4
+             * CL: Confidence Level
+             *      Bits 3-2
+             * FX2: Field Extension
+             *      Bits 1-1
+             */
+            new variableFixedItem(1),
+            /**
+             * Data structure Fixed #2
+             * Spare1: Spare bits set to 0
+             *      Bits 8-7
+             * IPC: Independent Position Check
+             *      Bits 6-6
+             * NOGO: No-go Bit Status
+             *      Bits 5-5
+             * CPR: Compact Position Reporting
+             *      Bits 4-4
+             * LDPJ: Local Decoding Position Jump
+             *      Bits 3-3
+             * RCF: Range Check
+             *      Bits 2-2
+             * FX3: Field Extension
+             *      Bits 1-1
+             */
+            new variableFixedItem(1)
+        };
     }
 
     /**
@@ -114,6 +80,59 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
      *
      */
     public Ci021_040_TargetReportDescriptor(final Ci021_040_TargetReportDescriptor other) {
+
+        m_setter = new variableFixedItem[] {
+            /**
+            * Data structure Fixed #0
+            * ATP: Address Type
+            *      Bits 8-6
+            * ARC: Altitude Reporting Capability
+            *      Bits 5-4
+            * RC: Range Check
+            *      Bits 3-3
+            * RAB: Report Type
+            *      Bits 2-2
+            * FX1: Field Extension
+            *      Bits 1-1
+            */
+            new variableFixedItem(1),
+            /**
+             * Data structure Fixed #1
+             * DCR: Differential Correction
+             *      Bits 8-8
+             * GBS: Ground Bit Setting
+             *      Bits 7-7
+             * SIM: Simulated Target
+             *      Bits 6-6
+             * TST: Test Target
+             *      Bits 5-5
+             * SAA: Selected Altitude Available
+             *      Bits 4-4
+             * CL: Confidence Level
+             *      Bits 3-2
+             * FX2: Field Extension
+             *      Bits 1-1
+             */
+            new variableFixedItem(1),
+            /**
+             * Data structure Fixed #2
+             * Spare1: Spare bits set to 0
+             *      Bits 8-7
+             * IPC: Independent Position Check
+             *      Bits 6-6
+             * NOGO: No-go Bit Status
+             *      Bits 5-5
+             * CPR: Compact Position Reporting
+             *      Bits 4-4
+             * LDPJ: Local Decoding Position Jump
+             *      Bits 3-3
+             * RCF: Range Check
+             *      Bits 2-2
+             * FX3: Field Extension
+             *      Bits 1-1
+             */
+            new variableFixedItem(1)
+        };
 
         m_last_m_asterix_data_set = other.m_last_m_asterix_data_set;
 
@@ -148,86 +167,6 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
     }
 
     /**
-      * @brief write the class data into an output string
-      *
-      * @param output_stream: string where the object shall written to
-      *
-      * @return
-      *         0 ok
-      *         -1 max_length reached writing the output string
-      */
-    public int serialize( AtxjArrayOutputStream output_stream) {
-
-        if (isEmpty())
-            return 0; // no data available
-
-        int marked_position = output_stream.count();
-
-        // Write into the output_stream, if there is enough space
-        for ( int inx = 0; inx < m_last_m_asterix_data_set; inx++ ) {
-            int result = m_setter[inx].serialize(output_stream);
-            if (result < 0) {
-                // no enough space to copy this item
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        // Compute the size of moved octets
-        return (output_stream.count() - marked_position);
-    }
-
-    public boolean isUAPSetOrEmpty(int frn) {
-        if (m_parent == null)
-            return true;
-        else
-            return m_parent.isUAPSet(frn);
-    }
-
-    /**
-     * @brief read the class data from an input string
-     *
-     * @param input_stream:     string containing the input data
-     *
-     * @return
-     *          >=0        : number of bytes red from the input stream
-     *         -1 Overflow: reached the end of input string
-     */
-    public int unserialize(AtxjArrayInputStream input_stream) {
-
-        if (!isUAPSetOrEmpty(m_frn))
-            return 0;
-
-        int marked_position = input_stream.count();
-
-        clear();
-
-        for ( int inx = 0; inx < m_setter.length; inx++ ) {
-
-            // get the item at index inx
-            variableFixedItem item = m_setter[inx];
-            int result = item.unserialize(input_stream);
-
-            if (result < 0) {
-                // no space left ==> rollback
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-
-            m_last_m_asterix_data_set = inx + 1;
-
-            if (!item.isFXSet())
-                break;
-
-        }
-
-        setFull();
-
-        // return the number of octets used
-        return ( input_stream.count() - marked_position );
-    }
-
-    /**
      * @brief checks if this data items is mandatory
      *
      * @return
@@ -236,35 +175,6 @@ public class Ci021_040_TargetReportDescriptor implements UapBasedChild<Ci021_040
      */
     public static boolean mandatory() {
         return true;
-    }
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    @Override
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
-    }
-
-    private void setFX(int fx_index) {
-
-        if (m_last_m_asterix_data_set < fx_index + 1)
-            m_last_m_asterix_data_set = fx_index + 1;
-
-        if (fx_index == 0) {
-            setFull();
-            return;
-        }
-
-        if (m_setter[fx_index - 1].isFXSet() == false) {
-            bit.setUnsigned(m_setter[fx_index - 1].m_asterix_data, 1, 1, 1);
-            setFX(fx_index - 1);
-        }
     }
 
     //////////////////////////////////////////////////////////////

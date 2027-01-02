@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_1.Ci021_295SubfieldBVR;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_295SubfieldBVR implements UapBasedParent {
+public class tstCi021_295SubfieldBVR extends FixedDataItem<Ci021_295SubfieldBVR> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_295SubfieldBVR implements UapBasedParent {
     // be empty.
 
     public tstCi021_295SubfieldBVR() {
+        super(Ci021_295SubfieldBVR.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

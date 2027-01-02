@@ -3,15 +3,11 @@ package atxj.categories.C021VerCommon;
 
 // TYPE: Compound
 
-import java.util.List;
 import java.util.Vector;
-
-import atxj.common.AtxjArrayInputStream;
-import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedChild;
-import atxj.common.UapBasedParent;
-import atxj.common.Uap;
+import atxj.common.CompoundDataItem;
 import atxj.common.DataItemAndUapIndex;
+import atxj.common.Uap;
+import java.util.List;
 
 /**
  * @brief Class Ci021_RE_1_5_ReservedExpansionField 'Reserved Expansion Field'
@@ -20,12 +16,10 @@ import atxj.common.DataItemAndUapIndex;
 
  */
 
-public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_RE_1_5_ReservedExpansionField>, UapBasedParent {
+public class Ci021_RE_1_5_ReservedExpansionField extends CompoundDataItem<Ci021_RE_1_5_ReservedExpansionField> {
 
-    protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
-
-    protected Uap m_uap = new Uap(8);
+    static final public int UAP_BITS = 8;
+    static final public boolean EXPLICIT = true;
 
     public final Ci021_RE_1_5SubfieldBPS BPS = new Ci021_RE_1_5SubfieldBPS();
 
@@ -43,10 +37,6 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_
 
     public final Ci021_RE_1_5SubfieldMES MES = new Ci021_RE_1_5SubfieldMES();
 
-    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(BPS, 0),new DataItemAndUapIndex(SelH, 1),
-        new DataItemAndUapIndex(NAV, 2),new DataItemAndUapIndex(GAO, 3),new DataItemAndUapIndex(SGV, 4),new DataItemAndUapIndex(STA, 5),
-        new DataItemAndUapIndex(TNH, 6),new DataItemAndUapIndex(MES, 7) ));
-
     //////////////////////////////////////////////////////////////////////////
     /**
      * @brief class constructor
@@ -54,16 +44,15 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_
      */
     public Ci021_RE_1_5_ReservedExpansionField() {
 
+        super(EXPLICIT);
+        m_uap = new Uap(UAP_BITS);
         m_uap.setFixedLength(true);
-        // Initialize the item to set the UAP
-        BPS.setUAPFRN( this,0 );
-        SelH.setUAPFRN( this,1 );
-        NAV.setUAPFRN( this,2 );
-        GAO.setUAPFRN( this,3 );
-        SGV.setUAPFRN( this,4 );
-        STA.setUAPFRN( this,5 );
-        TNH.setUAPFRN( this,6 );
-        MES.setUAPFRN( this,7 );
+        dataItems = new Vector<>(List.of( new DataItemAndUapIndex(BPS, 0),new DataItemAndUapIndex(SelH, 1),new DataItemAndUapIndex(NAV, 2),
+                                          new DataItemAndUapIndex(GAO, 3),new DataItemAndUapIndex(SGV, 4),new DataItemAndUapIndex(STA, 5),new DataItemAndUapIndex(TNH, 6),
+                                          new DataItemAndUapIndex(MES, 7) ));
+        for (DataItemAndUapIndex item : dataItems) {
+            item.dataItem.setUAPFRN(this, item.uapIndex);
+        }
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -73,6 +62,13 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_
      *
      */
     public Ci021_RE_1_5_ReservedExpansionField( final Ci021_RE_1_5_ReservedExpansionField other ) {
+
+        super(EXPLICIT);
+        m_uap = new Uap(UAP_BITS);
+        m_uap.setFixedLength(true);
+        dataItems = new Vector<>(List.of( new DataItemAndUapIndex(BPS, 0),new DataItemAndUapIndex(SelH, 1),new DataItemAndUapIndex(NAV, 2),
+                                          new DataItemAndUapIndex(GAO, 3),new DataItemAndUapIndex(SGV, 4),new DataItemAndUapIndex(STA, 5),new DataItemAndUapIndex(TNH, 6),
+                                          new DataItemAndUapIndex(MES, 7) ));
 
         // copy the setUAP
         m_uap.set(other.m_uap);
@@ -135,188 +131,10 @@ public class Ci021_RE_1_5_ReservedExpansionField implements UapBasedChild<Ci021_
 
     }
 
-    /**
-     * @brief write the class data into an output string
-     *
-     * @param output_stream: string where the object shall written to
-     *
-     * @return
-     *         0 ok
-     *         -1 max_length reached writing the output string
-     */
-    public int serialize( AtxjArrayOutputStream output_stream ) {
-
-        if ( isEmpty() )
-            return 0; // no data available
-
-        int marked_position = output_stream.count();
-
-        // Make room for the lenght octet (Explicit)
-        output_stream.write(0);
-
-        if ( m_uap.serialize(output_stream) < 0 ) {
-            output_stream.rollback(marked_position);
-            return -1;
-        }
-
-        // serialize all the remaining fields
-        for (DataItemAndUapIndex item : dataItems) {
-            if (item.dataItem.serialize(output_stream) < 0) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        // check the lenght octet (Explicit)
-        if ( output_stream.count() - marked_position > 0xff ) {
-            output_stream.rollback( marked_position );
-            return -1;
-        }
-        output_stream.writeAt(marked_position, output_stream.count() - marked_position);
-
-        return ( output_stream.count() - marked_position );
-    }
-
-    public boolean isUAPSetOrEmpty(int frn) {
-        if (m_parent == null)
-            return true;
-        else
-            return m_parent.isUAPSet(frn);
-    }
-
-    //////////////////////////////////////////////////////////////////////////
-
-    /**
-     * @brief read the class data from an input string
-     *
-     * @param input_stream:     string containing the input data
-     *
-     * @return
-     *          >=0        : number of bytes red from the input stream
-     *         -1 Overflow: reached the end of input string
-     */
-    public int unserialize( AtxjArrayInputStream input_stream ) {
-
-        if (!isUAPSetOrEmpty(m_frn))
-            return 0;
-
-        int marked_position = input_stream.count();
-
-        clear();
-
-        // explicit field
-        int length = input_stream.read();
-        if (length < 0 || length > input_stream.available() + 1) {
-            input_stream.rollback(marked_position);
-            return -1;
-        }
-
-        if ( m_uap.unserialize(input_stream) < 0 ) {
-            // no space left ==> rollback
-            input_stream.rollback(marked_position);
-            return -1;
-        }
-
-        // unserialize all the remaining fields
-        for (DataItemAndUapIndex item : dataItems) {
-            if (item.dataItem.unserialize(input_stream) < 0) {
-                // no space left ==> rollback
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        // explicit check
-        if ( length != ( input_stream.count() - marked_position ) ) {
-            input_stream.rollback(marked_position);
-            return -1;
-        }
-
-        // set the presence on the parent UAP
-        setUAP();
-
-        // return the number of consumed octets
-        return ( input_stream.count() - marked_position );
-    }
-
-    //////////////////////////////////////////////////////////////////////////
-
-    public void clear() {
-        // clear all the field of the object
-        for (DataItemAndUapIndex item : dataItems)
-            item.dataItem.clear();
-
-        m_uap.clear();
-
-        if ( m_parent != null )
-            m_parent.resetFRN( m_frn );
-    }
-
-    //////////////////////////////////////////////////////////////
-
-    public boolean isEmpty() {
-        return m_uap.isEmpty();
-    }
-
-    //////////////////////////////////////////////////////////////
-
-    public int setUAP() {
-        if ( m_parent != null ) {
-            if (m_uap.isEmpty())
-                m_parent.resetFRN( m_frn );
-            else
-                m_parent.setFRN( m_frn );
-        }
-        return 0;
-    }
-
     //////////////////////////////////////////////////////////////
 
     public static boolean mandatory() {
         return false;
-    }
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    @Override
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
-    }
-
-    //////////////////////////////////////////////////////////////
-    @Override
-    public void setFRN( int frn ) {
-        if ( m_uap.isEmpty() && m_parent != null )
-            m_parent.setFRN( m_frn );
-
-        m_uap.setPosition( frn );
-    }
-
-    //////////////////////////////////////////////////////////////
-    @Override
-    public void resetFRN( int frn ) {
-        m_uap.resetPosition( frn );
-
-        if ( m_uap.isEmpty() && m_parent != null )
-            m_parent.resetFRN( m_frn );
-    }
-
-    /**
-     * @brief return the value of the bit frn in the UAP
-     * @param frn Fied Reference Number
-     * @return
-     *         1: if the item corresponfing to the frn is set
-     *         0: not set
-     */
-    @Override
-    public boolean isUAPSet(int frn) {
-        return (m_uap.getPosition( frn ) != 0);
     }
 
 //////////////////////////////////////////////////////////////

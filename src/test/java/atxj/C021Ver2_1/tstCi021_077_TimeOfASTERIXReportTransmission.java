@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_1.Ci021_077_TimeOfASTERIXReportTransmission;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_077_TimeOfASTERIXReportTransmission implements UapBasedParent {
+public class tstCi021_077_TimeOfASTERIXReportTransmission extends FixedDataItem<Ci021_077_TimeOfASTERIXReportTransmission> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_077_TimeOfASTERIXReportTransmission implements UapBasedPar
     // be empty.
 
     public tstCi021_077_TimeOfASTERIXReportTransmission() {
+        super(Ci021_077_TimeOfASTERIXReportTransmission.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

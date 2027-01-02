@@ -18,10 +18,10 @@ import atxj.categories.CBDSVer1_0.CBDS_50_TrackAndTurnReport;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
+public class tstCBDS_50_TrackAndTurnReport extends FixedDataItem<CBDS_50_TrackAndTurnReport> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCBDS_50_TrackAndTurnReport implements UapBasedParent {
     // be empty.
 
     public tstCBDS_50_TrackAndTurnReport() {
+        super(CBDS_50_TrackAndTurnReport.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

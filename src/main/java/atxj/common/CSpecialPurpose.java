@@ -4,37 +4,13 @@ import java.util.Arrays;
 
 // TYPE: Fixed
 
-public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
-
-    byte[] m_asterix_data;
-
-    UapBasedParent m_parent;
-    int m_frn;
-    boolean m_empty;
-
-    private void setEmpty() {
-
-        if (!m_empty && m_parent != null)
-            m_parent.resetFRN(m_frn);
-        m_empty = true;
-    }
-
-    private void setFull() {
-
-        if (m_empty && m_parent != null)
-            m_parent.setFRN(m_frn);
-        m_empty = false;
-    }
+public class CSpecialPurpose extends FixedDataItem<CSpecialPurpose> {
 
     /**
      * @brief class constructor
      */
     public CSpecialPurpose() {
-
-        m_asterix_data = null;
-        m_parent = null;
-        m_frn = 0xff;
-        m_empty = true;
+        super(0);
     }
 
     /**
@@ -58,6 +34,7 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
      */
     public CSpecialPurpose(final CSpecialPurpose other) {
 
+        super(other.m_asterix_data.length);
         m_asterix_data = new byte[other.m_asterix_data.length];
         System.arraycopy(other.m_asterix_data, 0, m_asterix_data, 0, other.m_asterix_data.length);
 
@@ -73,6 +50,7 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
      *                    output string
      * @return 0 ok -1 max_length reached writing the output string
      */
+    @Override
     public int serialize(AtxjArrayOutputStream output_stream) {
 
         if (isEmpty())
@@ -94,6 +72,7 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
      *                          unserialization will start
      * @return 0 ok -1 Overflow: reached the end of input string
      */
+    @Override
     public int unserialize(AtxjArrayInputStream input_stream) {
 
         if (!isUAPSetOrEmpty(m_frn))
@@ -125,39 +104,11 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
     }
 
     /**
-     * @brief clear the data of the object
-     */
-    public void clear() {
-        m_asterix_data = null;
-        setEmpty();
-    }
-
-    /**
-     * @brief checks if the item is empty (no data written)
-     * @return true empty item (never written) 0
-     */
-    public boolean isEmpty() {
-        return m_empty;
-    }
-
-    /**
      * @brief checks if this data items is mandatory
      * @return true mandatory
      */
     public static boolean mandatory() {
         return false;
-    }
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number) of this data item
-     *        into the UAP of
-     *        the parent object
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
     }
 
     //////////////////////////////
@@ -187,11 +138,6 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
             return null;
 
         return Arrays.copyOf(m_asterix_data, m_asterix_data.length);
-
-        // byte[] result = new byte[m_asterix_data.length];
-        // System.arraycopy(m_asterix_data, 0, result, 0, m_asterix_data.length);
-
-        // return result;
     }
 
     /**
@@ -214,11 +160,4 @@ public class CSpecialPurpose implements UapBasedChild<CSpecialPurpose> {
 
     // return to_be_written;
     // }
-
-    public boolean isUAPSetOrEmpty(int frn) {
-        if (m_parent == null)
-            return true;
-        else
-            return m_parent.isUAPSet(frn);
-    }
 }

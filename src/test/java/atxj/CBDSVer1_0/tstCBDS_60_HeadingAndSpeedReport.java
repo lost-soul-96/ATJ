@@ -18,10 +18,10 @@ import atxj.categories.CBDSVer1_0.CBDS_60_HeadingAndSpeedReport;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
+public class tstCBDS_60_HeadingAndSpeedReport extends FixedDataItem<CBDS_60_HeadingAndSpeedReport> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCBDS_60_HeadingAndSpeedReport implements UapBasedParent {
     // be empty.
 
     public tstCBDS_60_HeadingAndSpeedReport() {
+        super(CBDS_60_HeadingAndSpeedReport.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

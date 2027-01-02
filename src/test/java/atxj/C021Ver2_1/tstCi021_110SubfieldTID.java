@@ -19,11 +19,11 @@ import atxj.categories.C021Ver2_1.Ci021_110SubfieldTIDRepetition;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.RepetitiveDataItem;
 import atxj.utils.utils;
 import org.apache.commons.lang3.ArrayUtils;
 
-public class tstCi021_110SubfieldTID implements UapBasedParent {
+public class tstCi021_110SubfieldTID extends RepetitiveDataItem<Ci021_110SubfieldTID, Ci021_110SubfieldTIDRepetition> {
 
     protected Uap m_uap = new Uap(32);
 

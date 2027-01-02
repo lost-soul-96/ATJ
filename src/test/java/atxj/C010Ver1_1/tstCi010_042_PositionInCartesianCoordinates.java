@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_042_PositionInCartesianCoordinates;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_042_PositionInCartesianCoordinates implements UapBasedParent {
+public class tstCi010_042_PositionInCartesianCoordinates extends FixedDataItem<Ci010_042_PositionInCartesianCoordinates> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_042_PositionInCartesianCoordinates implements UapBasedPare
     // be empty.
 
     public tstCi010_042_PositionInCartesianCoordinates() {
+        super(Ci010_042_PositionInCartesianCoordinates.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

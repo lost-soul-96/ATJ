@@ -15,10 +15,10 @@ import atxj.categories.C021Ver2_1.Ci021_220_MetInformation;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.CompoundDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_220_MetInformation implements UapBasedParent {
+public class tstCi021_220_MetInformation extends CompoundDataItem<Ci021_220_MetInformation> {
 
     protected Uap m_uap = new Uap(72);
 
@@ -30,6 +30,7 @@ public class tstCi021_220_MetInformation implements UapBasedParent {
     AtxjArrayOutputStream m_serial = new AtxjArrayOutputStream(1000);
 
     tstCi021_220_MetInformation() {
+        super(Ci021_220_MetInformation.EXPLICIT);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

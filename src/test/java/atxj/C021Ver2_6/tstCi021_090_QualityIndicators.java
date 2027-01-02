@@ -16,10 +16,10 @@ import atxj.categories.C021Ver2_6.Ci021_090_QualityIndicators;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.VariableDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_090_QualityIndicators implements UapBasedParent {
+public class tstCi021_090_QualityIndicators extends VariableDataItem<Ci021_090_QualityIndicators> {
 
     protected Uap m_uap = new Uap(32);
 

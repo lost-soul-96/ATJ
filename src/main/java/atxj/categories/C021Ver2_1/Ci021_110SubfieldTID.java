@@ -4,11 +4,9 @@
 package atxj.categories.C021Ver2_1;
 
 import java.util.ArrayList;
-
+import atxj.common.RepetitiveDataItem;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedChild;
-import atxj.common.UapBasedParent;
 
 /**
  * @brief Class Ci021_110_TrajectoryIntent 'Trajectory Intent'
@@ -22,12 +20,7 @@ import atxj.common.UapBasedParent;
 6. TOV is meaningful only if TOA is set to 1.
  */
 
-public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID> {
-
-    protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
-
-    protected ArrayList<Ci021_110SubfieldTIDRepetition> m_array = new ArrayList<Ci021_110SubfieldTIDRepetition>();
+public class Ci021_110SubfieldTID extends RepetitiveDataItem<Ci021_110SubfieldTID, Ci021_110SubfieldTIDRepetition> {
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -35,6 +28,7 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
      *
      */
     public Ci021_110SubfieldTID() {
+        m_array = new ArrayList<Ci021_110SubfieldTIDRepetition>();
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -44,6 +38,8 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
      *
      */
     public Ci021_110SubfieldTID( final Ci021_110SubfieldTID other ) {
+
+        m_array = new ArrayList<Ci021_110SubfieldTIDRepetition>();
 
         for ( Ci021_110SubfieldTIDRepetition inx : other.m_array )
             m_array.add( new Ci021_110SubfieldTIDRepetition(inx) );
@@ -75,12 +71,6 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
     }
 
     //////////////////////////////////////////////////////////////
-
-    public void clear() {
-        m_array.clear();
-        if ( m_parent != null )
-            m_parent.resetFRN( m_frn );
-    }
 
     //////////////////////////////////////////////////////////////////////////
 
@@ -115,15 +105,6 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
 
         return ( output_stream.count() - marked_position );
     }
-
-    public boolean isUAPSetOrEmpty(int frn) {
-        if (m_parent == null)
-            return true;
-        else
-            return m_parent.isUAPSet(frn);
-    }
-
-    //////////////////////////////////////////////////////////////////////////
 
     /**
      * @brief read the class data from an input string
@@ -169,27 +150,6 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
         return ( input_stream.count() - marked_position );
     }
 
-    //////////////////////////////////////////////////////////////////////////
-
-    public boolean isEmpty() {
-        return (m_array.size() == 0);
-    }
-
-    //////////////////////////////////////////////////////////////
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    @Override
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
-    }
-
     //////////////////////////////////////////////////////////////
 
     // std::string to_string( int ident_chars )
@@ -228,10 +188,6 @@ public class Ci021_110SubfieldTID implements UapBasedChild<Ci021_110SubfieldTID>
     }
 
     //////////////////////////////////////////////////////////////////////////
-
-    public int getRepetitions() {
-        return m_array.size();
-    }
 
     //////////////////////////////////////////////////////////////////////////
 

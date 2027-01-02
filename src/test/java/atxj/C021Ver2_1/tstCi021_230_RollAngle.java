@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_1.Ci021_230_RollAngle;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_230_RollAngle implements UapBasedParent {
+public class tstCi021_230_RollAngle extends FixedDataItem<Ci021_230_RollAngle> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_230_RollAngle implements UapBasedParent {
     // be empty.
 
     public tstCi021_230_RollAngle() {
+        super(Ci021_230_RollAngle.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_6.Ci021_080_TargetAddress;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_080_TargetAddress implements UapBasedParent {
+public class tstCi021_080_TargetAddress extends FixedDataItem<Ci021_080_TargetAddress> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_080_TargetAddress implements UapBasedParent {
     // be empty.
 
     public tstCi021_080_TargetAddress() {
+        super(Ci021_080_TargetAddress.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

@@ -15,10 +15,10 @@ import atxj.categories.C021VerCommon.Ci021_RE_1_5SubfieldMES;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.CompoundDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_RE_1_5SubfieldMES implements UapBasedParent {
+public class tstCi021_RE_1_5SubfieldMES extends CompoundDataItem<Ci021_RE_1_5SubfieldMES> {
 
     protected Uap m_uap = new Uap(72);
 
@@ -30,6 +30,7 @@ public class tstCi021_RE_1_5SubfieldMES implements UapBasedParent {
     AtxjArrayOutputStream m_serial = new AtxjArrayOutputStream(1000);
 
     tstCi021_RE_1_5SubfieldMES() {
+        super(Ci021_RE_1_5SubfieldMES.EXPLICIT);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

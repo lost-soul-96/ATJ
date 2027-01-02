@@ -18,10 +18,10 @@ import atxj.categories.CBDSVer1_0.CBDS_00_BDSRegister;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCBDS_00_BDSRegister implements UapBasedParent {
+public class tstCBDS_00_BDSRegister extends FixedDataItem<CBDS_00_BDSRegister> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCBDS_00_BDSRegister implements UapBasedParent {
     // be empty.
 
     public tstCBDS_00_BDSRegister() {
+        super(CBDS_00_BDSRegister.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

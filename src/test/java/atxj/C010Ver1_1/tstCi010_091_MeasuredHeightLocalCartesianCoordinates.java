@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_091_MeasuredHeightLocalCartesianCoordina
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements UapBasedParent {
+public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates extends FixedDataItem<Ci010_091_MeasuredHeightLocalCartesianCoordinates> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_091_MeasuredHeightLocalCartesianCoordinates implements Uap
     // be empty.
 
     public tstCi010_091_MeasuredHeightLocalCartesianCoordinates() {
+        super(Ci010_091_MeasuredHeightLocalCartesianCoordinates.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

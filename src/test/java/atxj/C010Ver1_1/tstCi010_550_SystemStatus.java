@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_550_SystemStatus;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_550_SystemStatus implements UapBasedParent {
+public class tstCi010_550_SystemStatus extends FixedDataItem<Ci010_550_SystemStatus> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_550_SystemStatus implements UapBasedParent {
     // be empty.
 
     public tstCi010_550_SystemStatus() {
+        super(Ci010_550_SystemStatus.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

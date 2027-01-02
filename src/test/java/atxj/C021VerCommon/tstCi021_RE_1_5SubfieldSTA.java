@@ -16,10 +16,10 @@ import atxj.categories.C021VerCommon.Ci021_RE_1_5SubfieldSTA;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.VariableDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_RE_1_5SubfieldSTA implements UapBasedParent {
+public class tstCi021_RE_1_5SubfieldSTA extends VariableDataItem<Ci021_RE_1_5SubfieldSTA> {
 
     protected Uap m_uap = new Uap(32);
 

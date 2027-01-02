@@ -18,10 +18,11 @@ import atxj.categories.C021Ver2_6.Ci021_076_TimeOfMessageReceptionOfVelocityHigh
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_076_TimeOfMessageReceptionOfVelocityHighPrecision implements UapBasedParent {
+public class tstCi021_076_TimeOfMessageReceptionOfVelocityHighPrecision extends
+    FixedDataItem<Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +33,7 @@ public class tstCi021_076_TimeOfMessageReceptionOfVelocityHighPrecision implemen
     // be empty.
 
     public tstCi021_076_TimeOfMessageReceptionOfVelocityHighPrecision() {
+        super(Ci021_076_TimeOfMessageReceptionOfVelocityHighPrecision.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

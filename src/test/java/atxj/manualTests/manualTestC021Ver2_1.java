@@ -18,7 +18,7 @@ import atxj.categories.C021Ver2_1.C021Ver2_1;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
 public class manualTestC021Ver2_1 {

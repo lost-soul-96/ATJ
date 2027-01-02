@@ -4,11 +4,9 @@
 package atxj.categories.C021Ver2_6;
 
 import java.util.ArrayList;
-
+import atxj.common.RepetitiveDataItem;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedChild;
-import atxj.common.UapBasedParent;
 
 /**
  * @brief Class Ci021_250_ModeSMBData 'Mode S MB Data'
@@ -18,12 +16,7 @@ import atxj.common.UapBasedParent;
 2. For the transmission of BDS30, item 260 is used.
  */
 
-public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBData> {
-
-    protected UapBasedParent m_parent = null;
-    protected int m_frn = 0xff;
-
-    protected ArrayList<Ci021_250_ModeSMBDataRepetition> m_array = new ArrayList<Ci021_250_ModeSMBDataRepetition>();
+public class Ci021_250_ModeSMBData extends RepetitiveDataItem<Ci021_250_ModeSMBData, Ci021_250_ModeSMBDataRepetition> {
 
     //////////////////////////////////////////////////////////////////////////
     /**
@@ -31,6 +24,7 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
      *
      */
     public Ci021_250_ModeSMBData() {
+        m_array = new ArrayList<Ci021_250_ModeSMBDataRepetition>();
     }
 
     //////////////////////////////////////////////////////////////////////////
@@ -40,6 +34,8 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
      *
      */
     public Ci021_250_ModeSMBData( final Ci021_250_ModeSMBData other ) {
+
+        m_array = new ArrayList<Ci021_250_ModeSMBDataRepetition>();
 
         for ( Ci021_250_ModeSMBDataRepetition inx : other.m_array )
             m_array.add( new Ci021_250_ModeSMBDataRepetition(inx) );
@@ -71,12 +67,6 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
     }
 
     //////////////////////////////////////////////////////////////
-
-    public void clear() {
-        m_array.clear();
-        if ( m_parent != null )
-            m_parent.resetFRN( m_frn );
-    }
 
     //////////////////////////////////////////////////////////////////////////
 
@@ -111,15 +101,6 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
 
         return ( output_stream.count() - marked_position );
     }
-
-    public boolean isUAPSetOrEmpty(int frn) {
-        if (m_parent == null)
-            return true;
-        else
-            return m_parent.isUAPSet(frn);
-    }
-
-    //////////////////////////////////////////////////////////////////////////
 
     /**
      * @brief read the class data from an input string
@@ -165,27 +146,6 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
         return ( input_stream.count() - marked_position );
     }
 
-    //////////////////////////////////////////////////////////////////////////
-
-    public boolean isEmpty() {
-        return (m_array.size() == 0);
-    }
-
-    //////////////////////////////////////////////////////////////
-
-    /**
-     * @brief set the parent and the frn (Field Reference Number)
-     *        of this data item into the UAP of the parent object
-     *
-     * @param parent object that has a UAP
-     * @param frn    index inside the UAP of the parent
-     */
-    @Override
-    public void setUAPFRN(UapBasedParent parent, int frn) {
-        m_parent = parent;
-        m_frn = frn;
-    }
-
     //////////////////////////////////////////////////////////////
 
     // std::string to_string( int ident_chars )
@@ -224,10 +184,6 @@ public class Ci021_250_ModeSMBData implements UapBasedChild<Ci021_250_ModeSMBDat
     }
 
     //////////////////////////////////////////////////////////////////////////
-
-    public int getRepetitions() {
-        return m_array.size();
-    }
 
     //////////////////////////////////////////////////////////////////////////
 

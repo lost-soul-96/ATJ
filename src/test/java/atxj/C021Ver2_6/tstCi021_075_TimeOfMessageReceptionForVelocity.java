@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_6.Ci021_075_TimeOfMessageReceptionForVelocity;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_075_TimeOfMessageReceptionForVelocity implements UapBasedParent {
+public class tstCi021_075_TimeOfMessageReceptionForVelocity extends FixedDataItem<Ci021_075_TimeOfMessageReceptionForVelocity> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_075_TimeOfMessageReceptionForVelocity implements UapBasedP
     // be empty.
 
     public tstCi021_075_TimeOfMessageReceptionForVelocity() {
+        super(Ci021_075_TimeOfMessageReceptionForVelocity.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

@@ -16,10 +16,10 @@ import atxj.categories.C021Ver2_1.Ci021_271_SurfaceCapabilitiesAndCharacteristic
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.VariableDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics implements UapBasedParent {
+public class tstCi021_271_SurfaceCapabilitiesAndCharacteristics extends VariableDataItem<Ci021_271_SurfaceCapabilitiesAndCharacteristics> {
 
     protected Uap m_uap = new Uap(32);
 

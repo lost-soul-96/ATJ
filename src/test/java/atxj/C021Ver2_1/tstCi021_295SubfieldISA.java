@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_1.Ci021_295SubfieldISA;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_295SubfieldISA implements UapBasedParent {
+public class tstCi021_295SubfieldISA extends FixedDataItem<Ci021_295SubfieldISA> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_295SubfieldISA implements UapBasedParent {
     // be empty.
 
     public tstCi021_295SubfieldISA() {
+        super(Ci021_295SubfieldISA.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

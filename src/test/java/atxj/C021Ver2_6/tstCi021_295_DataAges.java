@@ -15,10 +15,10 @@ import atxj.categories.C021Ver2_6.Ci021_295_DataAges;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.CompoundDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_295_DataAges implements UapBasedParent {
+public class tstCi021_295_DataAges extends CompoundDataItem<Ci021_295_DataAges> {
 
     protected Uap m_uap = new Uap(72);
 
@@ -30,6 +30,7 @@ public class tstCi021_295_DataAges implements UapBasedParent {
     AtxjArrayOutputStream m_serial = new AtxjArrayOutputStream(1000);
 
     tstCi021_295_DataAges() {
+        super(Ci021_295_DataAges.EXPLICIT);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

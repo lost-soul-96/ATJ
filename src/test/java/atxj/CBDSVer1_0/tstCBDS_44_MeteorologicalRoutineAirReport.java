@@ -18,10 +18,10 @@ import atxj.categories.CBDSVer1_0.CBDS_44_MeteorologicalRoutineAirReport;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent {
+public class tstCBDS_44_MeteorologicalRoutineAirReport extends FixedDataItem<CBDS_44_MeteorologicalRoutineAirReport> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCBDS_44_MeteorologicalRoutineAirReport implements UapBasedParent
     // be empty.
 
     public tstCBDS_44_MeteorologicalRoutineAirReport() {
+        super(CBDS_44_MeteorologicalRoutineAirReport.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

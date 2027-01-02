@@ -18,10 +18,10 @@ import atxj.categories.C021Ver2_6.Ci021_250_ModeSMBDataRepetition;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi021_250_ModeSMBDataRepetition implements UapBasedParent {
+public class tstCi021_250_ModeSMBDataRepetition extends FixedDataItem<Ci021_250_ModeSMBDataRepetition> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi021_250_ModeSMBDataRepetition implements UapBasedParent {
     // be empty.
 
     public tstCi021_250_ModeSMBDataRepetition() {
+        super(Ci021_250_ModeSMBDataRepetition.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

@@ -3,10 +3,10 @@ package atxj.common;
 
 public class DataItemAndUapIndex {
 
-    public UapBasedChild dataItem;
+    public DataItem dataItem;
     public int uapIndex;
 
-    public DataItemAndUapIndex(UapBasedChild dataItem, int uapIndex) {
+    public DataItemAndUapIndex(DataItem dataItem, int uapIndex) {
         this.dataItem = dataItem;
         this.uapIndex = uapIndex;
     }

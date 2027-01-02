@@ -18,10 +18,11 @@ import atxj.categories.C010Ver1_1.Ci010_202_CalculatedTrackVelocityInCartesianCo
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_202_CalculatedTrackVelocityInCartesianCoordinates implements UapBasedParent {
+public class tstCi010_202_CalculatedTrackVelocityInCartesianCoordinates extends
+    FixedDataItem<Ci010_202_CalculatedTrackVelocityInCartesianCoordinates> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +33,7 @@ public class tstCi010_202_CalculatedTrackVelocityInCartesianCoordinates implemen
     // be empty.
 
     public tstCi010_202_CalculatedTrackVelocityInCartesianCoordinates() {
+        super(Ci010_202_CalculatedTrackVelocityInCartesianCoordinates.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

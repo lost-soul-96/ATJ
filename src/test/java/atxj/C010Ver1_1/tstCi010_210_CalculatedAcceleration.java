@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_210_CalculatedAcceleration;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_210_CalculatedAcceleration implements UapBasedParent {
+public class tstCi010_210_CalculatedAcceleration extends FixedDataItem<Ci010_210_CalculatedAcceleration> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_210_CalculatedAcceleration implements UapBasedParent {
     // be empty.
 
     public tstCi010_210_CalculatedAcceleration() {
+        super(Ci010_210_CalculatedAcceleration.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

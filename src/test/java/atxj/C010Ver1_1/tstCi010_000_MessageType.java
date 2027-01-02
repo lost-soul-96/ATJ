@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_000_MessageType;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_000_MessageType implements UapBasedParent {
+public class tstCi010_000_MessageType extends FixedDataItem<Ci010_000_MessageType> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_000_MessageType implements UapBasedParent {
     // be empty.
 
     public tstCi010_000_MessageType() {
+        super(Ci010_000_MessageType.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

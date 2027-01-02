@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_140_TimeOfDay;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_140_TimeOfDay implements UapBasedParent {
+public class tstCi010_140_TimeOfDay extends FixedDataItem<Ci010_140_TimeOfDay> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_140_TimeOfDay implements UapBasedParent {
     // be empty.
 
     public tstCi010_140_TimeOfDay() {
+        super(Ci010_140_TimeOfDay.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

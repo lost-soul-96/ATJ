@@ -16,10 +16,10 @@ import atxj.categories.C010Ver1_1.Ci010_020_TargetReportDescriptor;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.VariableDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_020_TargetReportDescriptor implements UapBasedParent {
+public class tstCi010_020_TargetReportDescriptor extends VariableDataItem<Ci010_020_TargetReportDescriptor> {
 
     protected Uap m_uap = new Uap(32);
 

@@ -18,10 +18,10 @@ import atxj.categories.C010Ver1_1.Ci010_090_FlightLevelInBinaryRepresentation;
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
 import atxj.common.Uap;
-import atxj.common.UapBasedParent;
+import atxj.common.FixedDataItem;
 import atxj.utils.utils;
 
-public class tstCi010_090_FlightLevelInBinaryRepresentation implements UapBasedParent {
+public class tstCi010_090_FlightLevelInBinaryRepresentation extends FixedDataItem<Ci010_090_FlightLevelInBinaryRepresentation> {
 
     protected Uap m_uap = new Uap(32);
 
@@ -32,6 +32,7 @@ public class tstCi010_090_FlightLevelInBinaryRepresentation implements UapBasedP
     // be empty.
 
     public tstCi010_090_FlightLevelInBinaryRepresentation() {
+        super(Ci010_090_FlightLevelInBinaryRepresentation.SIZE);
         m_string = new byte[255];
         Arrays.fill(m_string, (byte) 255);
 

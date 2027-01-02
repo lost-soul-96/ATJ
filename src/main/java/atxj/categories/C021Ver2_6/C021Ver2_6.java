@@ -8,17 +8,17 @@ import java.util.Vector;
 
 import atxj.common.AtxjArrayInputStream;
 import atxj.common.AtxjArrayOutputStream;
-import atxj.common.UapBasedParent;
-import atxj.common.Uap;
+import atxj.common.CompoundDataItem;
 import atxj.common.CSpecialPurpose;
 import atxj.common.DataItemAndUapIndex;
+import atxj.common.Uap;
 import atxj.categories.C021VerCommon.Ci021_RE_1_5_ReservedExpansionField;
 
 // ADS-B Target Reports
 
-public class C021Ver2_6 implements UapBasedParent {
+public class C021Ver2_6 extends CompoundDataItem<C021Ver2_6> {
 
-    protected Uap m_uap = new Uap(56);
+    static final public int UAP_BITS = 56;
 
     int m_category = 21;
 
@@ -73,20 +73,6 @@ public class C021Ver2_6 implements UapBasedParent {
     public final Ci021_RE_1_5_ReservedExpansionField RE = new Ci021_RE_1_5_ReservedExpansionField();
     public final CSpecialPurpose SP = new CSpecialPurpose();
 
-    final Vector<DataItemAndUapIndex> dataItems = new Vector<>(List.of( new DataItemAndUapIndex(i010, 0),new DataItemAndUapIndex(i040, 1),
-        new DataItemAndUapIndex(i161, 2),new DataItemAndUapIndex(i015, 3),new DataItemAndUapIndex(i071, 4),new DataItemAndUapIndex(i130, 5),
-        new DataItemAndUapIndex(i131, 6),new DataItemAndUapIndex(i072, 8),new DataItemAndUapIndex(i150, 9),new DataItemAndUapIndex(i151, 10),
-        new DataItemAndUapIndex(i080, 11),new DataItemAndUapIndex(i073, 12),new DataItemAndUapIndex(i074, 13),new DataItemAndUapIndex(i075, 14),
-        new DataItemAndUapIndex(i076, 16),new DataItemAndUapIndex(i140, 17),new DataItemAndUapIndex(i090, 18),new DataItemAndUapIndex(i210, 19),
-        new DataItemAndUapIndex(i070, 20),new DataItemAndUapIndex(i230, 21),new DataItemAndUapIndex(i145, 22),new DataItemAndUapIndex(i152, 24),
-        new DataItemAndUapIndex(i200, 25),new DataItemAndUapIndex(i155, 26),new DataItemAndUapIndex(i157, 27),new DataItemAndUapIndex(i160, 28),
-        new DataItemAndUapIndex(i165, 29),new DataItemAndUapIndex(i077, 30),new DataItemAndUapIndex(i170, 32),new DataItemAndUapIndex(i020, 33),
-        new DataItemAndUapIndex(i220, 34),new DataItemAndUapIndex(i146, 35),new DataItemAndUapIndex(i148, 36),new DataItemAndUapIndex(i110, 37),
-        new DataItemAndUapIndex(i016, 38),new DataItemAndUapIndex(i008, 40),new DataItemAndUapIndex(i271, 41),new DataItemAndUapIndex(i132, 42),
-        new DataItemAndUapIndex(i250, 43),new DataItemAndUapIndex(i260, 44),new DataItemAndUapIndex(i400, 45),new DataItemAndUapIndex(i295, 46),
-        new DataItemAndUapIndex(RE, 53),new DataItemAndUapIndex(SP, 54)
-                                                                      ));
-
     //////////////////////////////////////////////////////////////////////////
     /**
      * @brief class constructor
@@ -94,6 +80,21 @@ public class C021Ver2_6 implements UapBasedParent {
      */
     public C021Ver2_6() {
 
+        super(false);
+        dataItems = new Vector<>(List.of( new DataItemAndUapIndex(i010, 0),new DataItemAndUapIndex(i040, 1),new DataItemAndUapIndex(i161, 2),
+                                          new DataItemAndUapIndex(i015, 3),new DataItemAndUapIndex(i071, 4),new DataItemAndUapIndex(i130, 5),new DataItemAndUapIndex(i131, 6),
+                                          new DataItemAndUapIndex(i072, 8),new DataItemAndUapIndex(i150, 9),new DataItemAndUapIndex(i151, 10),new DataItemAndUapIndex(i080, 11),
+                                          new DataItemAndUapIndex(i073, 12),new DataItemAndUapIndex(i074, 13),new DataItemAndUapIndex(i075, 14),new DataItemAndUapIndex(i076, 16),
+                                          new DataItemAndUapIndex(i140, 17),new DataItemAndUapIndex(i090, 18),new DataItemAndUapIndex(i210, 19),new DataItemAndUapIndex(i070, 20),
+                                          new DataItemAndUapIndex(i230, 21),new DataItemAndUapIndex(i145, 22),new DataItemAndUapIndex(i152, 24),new DataItemAndUapIndex(i200, 25),
+                                          new DataItemAndUapIndex(i155, 26),new DataItemAndUapIndex(i157, 27),new DataItemAndUapIndex(i160, 28),new DataItemAndUapIndex(i165, 29),
+                                          new DataItemAndUapIndex(i077, 30),new DataItemAndUapIndex(i170, 32),new DataItemAndUapIndex(i020, 33),new DataItemAndUapIndex(i220, 34),
+                                          new DataItemAndUapIndex(i146, 35),new DataItemAndUapIndex(i148, 36),new DataItemAndUapIndex(i110, 37),new DataItemAndUapIndex(i016, 38),
+                                          new DataItemAndUapIndex(i008, 40),new DataItemAndUapIndex(i271, 41),new DataItemAndUapIndex(i132, 42),new DataItemAndUapIndex(i250, 43),
+                                          new DataItemAndUapIndex(i260, 44),new DataItemAndUapIndex(i400, 45),new DataItemAndUapIndex(i295, 46),new DataItemAndUapIndex(RE, 53),
+                                          new DataItemAndUapIndex(SP, 54)
+                                        ));
+        m_uap = new Uap(UAP_BITS);
         // SET_UAP_FIXED
         for (DataItemAndUapIndex item : dataItems) {
             item.dataItem.setUAPFRN(this, item.uapIndex);
@@ -108,6 +109,22 @@ public class C021Ver2_6 implements UapBasedParent {
      */
     public C021Ver2_6( final C021Ver2_6 other ) {
 
+        super(false);
+        dataItems = new Vector<>(List.of( new DataItemAndUapIndex(i010, 0),new DataItemAndUapIndex(i040, 1),new DataItemAndUapIndex(i161, 2),
+                                          new DataItemAndUapIndex(i015, 3),new DataItemAndUapIndex(i071, 4),new DataItemAndUapIndex(i130, 5),new DataItemAndUapIndex(i131, 6),
+                                          new DataItemAndUapIndex(i072, 8),new DataItemAndUapIndex(i150, 9),new DataItemAndUapIndex(i151, 10),new DataItemAndUapIndex(i080, 11),
+                                          new DataItemAndUapIndex(i073, 12),new DataItemAndUapIndex(i074, 13),new DataItemAndUapIndex(i075, 14),new DataItemAndUapIndex(i076, 16),
+                                          new DataItemAndUapIndex(i140, 17),new DataItemAndUapIndex(i090, 18),new DataItemAndUapIndex(i210, 19),new DataItemAndUapIndex(i070, 20),
+                                          new DataItemAndUapIndex(i230, 21),new DataItemAndUapIndex(i145, 22),new DataItemAndUapIndex(i152, 24),new DataItemAndUapIndex(i200, 25),
+                                          new DataItemAndUapIndex(i155, 26),new DataItemAndUapIndex(i157, 27),new DataItemAndUapIndex(i160, 28),new DataItemAndUapIndex(i165, 29),
+                                          new DataItemAndUapIndex(i077, 30),new DataItemAndUapIndex(i170, 32),new DataItemAndUapIndex(i020, 33),new DataItemAndUapIndex(i220, 34),
+                                          new DataItemAndUapIndex(i146, 35),new DataItemAndUapIndex(i148, 36),new DataItemAndUapIndex(i110, 37),new DataItemAndUapIndex(i016, 38),
+                                          new DataItemAndUapIndex(i008, 40),new DataItemAndUapIndex(i271, 41),new DataItemAndUapIndex(i132, 42),new DataItemAndUapIndex(i250, 43),
+                                          new DataItemAndUapIndex(i260, 44),new DataItemAndUapIndex(i400, 45),new DataItemAndUapIndex(i295, 46),new DataItemAndUapIndex(RE, 53),
+                                          new DataItemAndUapIndex(SP, 54)
+                                        ));
+
+        m_uap = new Uap(UAP_BITS);
         // copy the UAP
         m_uap.set(other.m_uap);
 
@@ -234,74 +251,6 @@ public class C021Ver2_6 implements UapBasedParent {
 
         return this;
 
-    }
-
-    /**
-     * @brief write the class data into an output string
-     *
-     * @param output_stream: string where the object shall written to
-     *
-     * @return
-     *         0 ok
-     *         -1 max_length reached writing the output string
-     */
-    public int serialize( AtxjArrayOutputStream output_stream ) {
-
-        if ( isEmpty() )
-            return 0; // no data available
-
-        int marked_position = output_stream.count();
-
-        if ( m_uap.serialize(output_stream) < 0 ) {
-            output_stream.rollback(marked_position);
-            return -1;
-        }
-
-        // serialize all the remaining fields
-        for (DataItemAndUapIndex item : dataItems) {
-            if (item.dataItem.serialize(output_stream) < 0) {
-                output_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        return ( output_stream.count() - marked_position );
-    }
-
-    //////////////////////////////////////////////////////////////////////////
-
-    /**
-     * @brief read the class data from an input string
-     *
-     * @param input_stream:     string containing the input data
-     *
-     * @return
-     *          >=0        : number of bytes red from the input stream
-     *         -1 Overflow: reached the end of input string
-     */
-    public int unserialize( AtxjArrayInputStream input_stream ) {
-
-        int marked_position = input_stream.count();
-
-        clear();
-
-        if ( m_uap.unserialize(input_stream) < 0 ) {
-            // no space left ==> rollback
-            input_stream.rollback(marked_position);
-            return -1;
-        }
-
-        // unserialize all the remaining fields
-        for (DataItemAndUapIndex item : dataItems) {
-            if (item.dataItem.unserialize(input_stream) < 0) {
-                // no space left ==> rollback
-                input_stream.rollback(marked_position);
-                return -1;
-            }
-        }
-
-        // return the number of consumed octets
-        return ( input_stream.count() - marked_position );
     }
 
     //////////////////////////////////////////////////////////////////////////
